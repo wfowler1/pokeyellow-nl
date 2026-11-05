@@ -210,9 +210,9 @@ OaksLabChoseStarterScript:
 
 .RivalPushesPlayerAwayFromEeveeBall
 	db NPC_MOVEMENT_DOWN
-	db $07
-	db $07
-	db $07
+	db NPC_MOVEMENT_RIGHT_FAST
+	db NPC_MOVEMENT_RIGHT_FAST
+	db NPC_MOVEMENT_RIGHT_FAST
 	db -1 ; end
 
 OaksLabRivalTakesPokeballScript:
@@ -428,11 +428,11 @@ OaksLabRivalStartsExitScript:
 .RivalExitMovement
 	db NPC_CHANGE_FACING
 	db NPC_MOVEMENT_DOWN
-	db $04
-	db $04
-	db $04
-	db $04
-	db $04
+	db NPC_MOVEMENT_DOWN_FAST
+	db NPC_MOVEMENT_DOWN_FAST
+	db NPC_MOVEMENT_DOWN_FAST
+	db NPC_MOVEMENT_DOWN_FAST
+	db NPC_MOVEMENT_DOWN_FAST
 	db -1 ; end
 
 OaksLabPlayerWatchRivalExitScript:
@@ -473,7 +473,7 @@ OaksLabPikachuEscapesPokeballScript:
 ; Pikachu comes out
 	ld a, SPRITE_FACING_UP
 	ld [wSpritePlayerStateData1FacingDirection], a
-	ld a, $2
+	ld a, PIKACHU_SPAWN_OFFSET_FACING
 	ld [wPikachuSpawnState], a
 	farcall SchedulePikachuSpawnForAfterText
 	call EnablePikachuOverworldSpriteDrawing
@@ -1018,7 +1018,7 @@ OaksLabRivalTakesText5:
 
 OaksLabPlayerReceivedMonText:
 	text_asm
-	ld a, STARTER_PIKACHU
+	ld a, STARTER
 	ld [wPlayerStarter], a
 	ld [wNamedObjectIndex], a
 	call GetMonName
@@ -1032,7 +1032,7 @@ OaksLabPlayerReceivedMonText:
 	ld [wMonDataLocation], a
 	ld a, 5
 	ld [wCurEnemyLevel], a
-	ld a, STARTER_PIKACHU
+	ld a, STARTER
 	ld [wPokedexNum], a
 	ld [wCurPartySpecies], a
 	call AddPartyMon

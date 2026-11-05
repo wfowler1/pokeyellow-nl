@@ -93,7 +93,7 @@ OverworldLoopLessDelay::
 	and a
 	jp z, OverworldLoop ; jump if a hidden event or bookshelf was found, but not if a card key door was found
 	xor a
-	ld [wd435], a ; new yellow address
+	ld [wPlayerIsTalkingToPikachu], a
 	call IsSpriteOrSignInFrontOfPlayer
 	call IsPlayerTalkingToPikachu
 	ldh a, [hTextID]
@@ -228,7 +228,7 @@ OverworldLoopLessDelay::
 .noCollision
 	ld a, $08
 	ld [wWalkCounter], a
-	callfar Func_fcc08
+	callfar QueuePikachuFollowCommand
 	jr .moveAhead2
 
 .moveAhead
@@ -647,7 +647,7 @@ CheckMapConnections::
 .loadNewMap ; load the connected map that was entered
 	ld hl, wPikachuOverworldStateFlags
 	set 4, [hl]
-	ld a, $2
+	ld a, PIKACHU_SPAWN_OFFSET_FACING
 	ld [wPikachuSpawnState], a
 	call LoadMapHeader
 	call PlayDefaultMusicFadeOutCurrent
@@ -1168,8 +1168,8 @@ IsSpriteInFrontOfPlayer2::
 	ldh a, [hSpriteIndex] ; possible useless read because a already has the value of the read address
 	cp PIKACHU_SPRITE_INDEX
 	jr nz, .dontwritetowd436
-	ld a, $FF
-	ld [wd435], a
+	ld a, $FF ; true
+	ld [wPlayerIsTalkingToPikachu], a
 .dontwritetowd436
 	scf
 	ret
@@ -1693,7 +1693,7 @@ CollisionCheckOnWater::
 	jr nz, .noCollision ; keep surfing if it's not the boarding platform tile
 	jr .stopSurfing ; if it is the boarding platform tile, stop surfing
 .stopSurfing ; based game freak
-	ld a, $3
+	ld a, PIKACHU_SPAWN_DELAYED
 	ld [wPikachuSpawnState], a
 	ld hl, wPikachuOverworldStateFlags
 	set 5, [hl]

@@ -7,7 +7,7 @@ on:
     branches: [ master ]
 
 env:
-  rgbds_version: v1.0.3
+  rgbds_version: v1.0.4
 
 jobs:
   build:
@@ -43,19 +43,12 @@ jobs:
       - name: Make
         run: |
           make -j$(nproc)
-          
+
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: pokeyellow
           path: pokeyellow.gbc
-
-      # - name: Discord webhook
-      #  if: ${{ github.event_name == 'push' && github.repository_owner == 'pret' }}
-      #  env:
-      #    DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-      #  run: |
-      #    .github/webhook.sh
 
       # - name: Checkout symbols
       #  if: ${{ github.repository_owner == 'pret' && github.event_name == 'push' }}

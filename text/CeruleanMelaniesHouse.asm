@@ -1,4 +1,4 @@
-MelanieText1::
+_MelanieText1::
 	text "Ik zorg voor" ; "I take care of"
 	line "gewonde #MON." ; "injured #MON."
 
@@ -11,36 +11,36 @@ MelanieText1::
 	cont "nodig.@" ; "care of it now.@"
 	text_end
 
-MelanieText2::
+_MelanieText2::
 	text "Ik weet wat!" ; "I know! Would you"
 	line "Wil jij voor" ; "take care of this"
 	cont "BULBASAUR zorgen?" ; "BULBASAUR?"
 	done
 
-MelanieText3::
+_MelanieText3::
 	text "Zorg goed voor" ; "Please take care"
 	line "BULBASAUR!@" ; "of BULBASAUR!@"
 	text_end
 
-MelanieText4::
+_MelanieText4::
 	text "Gaat het goed met" ; "Is BULBASAUR"
 	line "BULBASAUR?@" ; "doing well?@"
 	text_end
 
-MelanieText5::
+_MelanieText5::
 	text "Oh..." ; "Oh..."
 	line "Jammer...@" ; "That's too bad...@"
 	text_end
 
-MelanieBulbasaurText::
+_CeruleanMelaniesHouseBulbasaurText::
 	text "BULBASAUR: Bubba!" ; "BULBASAUR: Bubba!"
 	line "Saur!@" ; "Zoar!@"
 	text_end
 
-MelanieOddishText::
+_CeruleanMelaniesHouseOddishText::
 	text "ODDISH: Oddissh!@" ; "ODDISH: Orddissh!@"
 	text_end
 
-MelanieSandshrewText::
+_CeruleanMelaniesHouseSandshrewText::
 	text "SANDSHREW: Pikii!@" ; "SANDSHREW: Pikii!@"
 	text_end
