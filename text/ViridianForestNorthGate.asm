@@ -15,7 +15,7 @@ _ViridianForestNorthGateGrampsText::
 	line "bosjes langs de" ; "the bushes on the"
 	cont "weg gezien?" ; "roadside?"
 
-	para "Je hakt ze weg met" ; "They can be cut"
-	line "een speciale" ; "down by a special"
+	para "Je snijdt ze weg" ; "They can be cut"
+	line "met een speciale" ; "down by a special"
 	cont "#MON-aanval." ; "#MON move."
 	done

@@ -303,21 +303,21 @@ BeedrillDexEntry:
 	text_end
 
 PidgeyDexEntry:
-	db "TINY BIRD@"
+	db "VOGELTJE@" ; "TINY BIRD@"
 	db 1,0
 	dw 40
 	text_far _PidgeyDexEntry
 	text_end
 
 PidgeottoDexEntry:
-	db "BIRD@"
+	db "VOGEL@" ; "BIRD@"
 	db 3,7
 	dw 660
 	text_far _PidgeottoDexEntry
 	text_end
 
 PidgeotDexEntry:
-	db "BIRD@"
+	db "VOGEL@" ; "BIRD@"
 	db 4,11
 	dw 870
 	text_far _PidgeotDexEntry
@@ -338,7 +338,7 @@ RaticateDexEntry:
 	text_end
 
 SpearowDexEntry:
-	db "TINY BIRD@"
+	db "VOGELTJE@" ; "TINY BIRD@"
 	db 1,0
 	dw 40
 	text_far _SpearowDexEntry
@@ -366,70 +366,70 @@ ArbokDexEntry:
 	text_end
 
 PikachuDexEntry:
-	db "MOUSE@"
+	db "MUIS@" ; "MOUSE@"
 	db 1,4
 	dw 130
 	text_far _PikachuDexEntry
 	text_end
 
 RaichuDexEntry:
-	db "MOUSE@"
+	db "MUIS@" ; "MOUSE@"
 	db 2,7
 	dw 660
 	text_far _RaichuDexEntry
 	text_end
 
 SandshrewDexEntry:
-	db "MOUSE@"
+	db "MUIS@" ; "MOUSE@"
 	db 2,0
 	dw 260
 	text_far _SandshrewDexEntry
 	text_end
 
 SandslashDexEntry:
-	db "MOUSE@"
+	db "MUIS@" ; "MOUSE@"
 	db 3,3
 	dw 650
 	text_far _SandslashDexEntry
 	text_end
 
 NidoranFDexEntry:
-	db "POISON PIN@"
+	db "GIFPUNT@" ; "POISON PIN@"
 	db 1,4
 	dw 150
 	text_far _NidoranFDexEntry
 	text_end
 
 NidorinaDexEntry:
-	db "POISON PIN@"
+	db "GIFPUNT@" ; "POISON PIN@"
 	db 2,7
 	dw 440
 	text_far _NidorinaDexEntry
 	text_end
 
 NidoqueenDexEntry:
-	db "DRILL@"
+	db "BOOR@" ; "DRILL@"
 	db 4,3
 	dw 1320
 	text_far _NidoqueenDexEntry
 	text_end
 
 NidoranMDexEntry:
-	db "POISON PIN@"
+	db "GIFPUNT@" ; "POISON PIN@"
 	db 1,8
 	dw 200
 	text_far _NidoranMDexEntry
 	text_end
 
 NidorinoDexEntry:
-	db "POISON PIN@"
+	db "GIFPUNT@" ; "POISON PIN@"
 	db 2,11
 	dw 430
 	text_far _NidorinoDexEntry
 	text_end
 
 NidokingDexEntry:
-	db "DRILL@"
+	db "BOOR@" ; "DRILL@"
 	db 4,7
 	dw 1370
 	text_far _NidokingDexEntry
@@ -450,77 +450,77 @@ ClefableDexEntry:
 	text_end
 
 VulpixDexEntry:
-	db "FOX@"
+	db "VOS@" ; "FOX@"
 	db 2,0
 	dw 220
 	text_far _VulpixDexEntry
 	text_end
 
 NinetalesDexEntry:
-	db "FOX@"
+	db "VOS@" ; "FOX@"
 	db 3,7
 	dw 440
 	text_far _NinetalesDexEntry
 	text_end
 
 JigglypuffDexEntry:
-	db "BALLOON@"
+	db "BALLON@" ; "BALLOON@"
 	db 1,8
 	dw 120
 	text_far _JigglypuffDexEntry
 	text_end
 
 WigglytuffDexEntry:
-	db "BALLOON@"
+	db "BALLON@" ; "BALLOON@"
 	db 3,3
 	dw 260
 	text_far _WigglytuffDexEntry
 	text_end
 
 ZubatDexEntry:
-	db "BAT@"
+	db "VLEERMUIS@" ; "BAT@"
 	db 2,7
 	dw 170
 	text_far _ZubatDexEntry
 	text_end
 
 GolbatDexEntry:
-	db "BAT@"
+	db "VLEERMUIS@" ; "BAT@"
 	db 5,3
 	dw 1210
 	text_far _GolbatDexEntry
 	text_end
 
 OddishDexEntry:
-	db "WEED@"
+	db "ONKRUID@" ; "WEED@"
 	db 1,8
 	dw 120
 	text_far _OddishDexEntry
 	text_end
 
 GloomDexEntry:
-	db "WEED@"
+	db "ONKRUID@" ; "WEED@"
 	db 2,7
 	dw 190
 	text_far _GloomDexEntry
 	text_end
 
 VileplumeDexEntry:
-	db "FLOWER@"
+	db "BLOEM@" ; "FLOWER@"
 	db 3,11
 	dw 410
 	text_far _VileplumeDexEntry
 	text_end
 
 ParasDexEntry:
-	db "MUSHROOM@"
+	db "PADDENSTOEL@" ; "MUSHROOM@"
 	db 1,0
 	dw 120
 	text_far _ParasDexEntry
 	text_end
 
 ParasectDexEntry:
-	db "MUSHROOM@"
+	db "PADDENSTOEL@" ; "MUSHROOM@"
 	db 3,3
 	dw 650
 	text_far _ParasectDexEntry
@@ -534,7 +534,7 @@ VenonatDexEntry:
 	text_end
 
 VenomothDexEntry:
-	db "POISONMOTH@"
+	db "GIFMOT@" ; "POISONMOTH@"
 	db 4,11
 	dw 280
 	text_far _VenomothDexEntry
@@ -555,42 +555,42 @@ DugtrioDexEntry:
 	text_end
 
 MeowthDexEntry:
-	db "SCRATCHCAT@"
+	db "KRABKAT@" ; "SCRATCHCAT@"
 	db 1,4
 	dw 90
 	text_far _MeowthDexEntry
 	text_end
 
 PersianDexEntry:
-	db "CLASSY CAT@"
+	db "KLASSEKAT@" ; "CLASSY CAT@"
 	db 3,3
 	dw 710
 	text_far _PersianDexEntry
 	text_end
 
 PsyduckDexEntry:
-	db "DUCK@"
+	db "EEND@" ; "DUCK@"
 	db 2,7
 	dw 430
 	text_far _PsyduckDexEntry
 	text_end
 
 GolduckDexEntry:
-	db "DUCK@"
+	db "EEND@" ; "DUCK@"
 	db 5,7
 	dw 1690
 	text_far _GolduckDexEntry
 	text_end
 
 MankeyDexEntry:
-	db "PIG MONKEY@"
+	db "VARKENSAAP@" ; "PIG MONKEY@"
 	db 1,8
 	dw 620
 	text_far _MankeyDexEntry
 	text_end
 
 PrimeapeDexEntry:
-	db "PIG MONKEY@"
+	db "BIGAAP@" ; "PIG MONKEY@"
 	db 3,3
 	dw 710
 	text_far _PrimeapeDexEntry
@@ -611,21 +611,21 @@ ArcanineDexEntry:
 	text_end
 
 PoliwagDexEntry:
-	db "TADPOLE@"
+	db "KIKKERVIS@" ; "TADPOLE@"
 	db 2,0
 	dw 270
 	text_far _PoliwagDexEntry
 	text_end
 
 PoliwhirlDexEntry:
-	db "TADPOLE@"
+	db "KIKKERVIS@" ; "TADPOLE@"
 	db 3,3
 	dw 440
 	text_far _PoliwhirlDexEntry
 	text_end
 
 PoliwrathDexEntry:
-	db "TADPOLE@"
+	db "KIKKERVIS@" ; "TADPOLE@"
 	db 4,3
 	dw 1190
 	text_far _PoliwrathDexEntry
@@ -653,21 +653,21 @@ AlakazamDexEntry:
 	text_end
 
 MachopDexEntry:
-	db "SUPERPOWER@"
+	db "SUPERKRACHT@" ; "SUPERPOWER@"
 	db 2,7
 	dw 430
 	text_far _MachopDexEntry
 	text_end
 
 MachokeDexEntry:
-	db "SUPERPOWER@"
+	db "SUPERKRCHT@" ; "SUPERPOWER@"
 	db 4,11
 	dw 1550
 	text_far _MachokeDexEntry
 	text_end
 
 MachampDexEntry:
-	db "SUPERPOWER@"
+	db "SUPERKRACHT@" ; "SUPERPOWER@"
 	db 5,3
 	dw 2870
 	text_far _MachampDexEntry
@@ -695,28 +695,28 @@ VictreebelDexEntry:
 	text_end
 
 TentacoolDexEntry:
-	db "JELLYFISH@"
+	db "KWAL@" ; "JELLYFISH@"
 	db 2,11
 	dw 1000
 	text_far _TentacoolDexEntry
 	text_end
 
 TentacruelDexEntry:
-	db "JELLYFISH@"
+	db "KWAL@" ; "JELLYFISH@"
 	db 5,3
 	dw 1210
 	text_far _TentacruelDexEntry
 	text_end
 
 GeodudeDexEntry:
-	db "ROCK@"
+	db "ROTS@" ; "ROCK@"
 	db 1,4
 	dw 440
 	text_far _GeodudeDexEntry
 	text_end
 
 GravelerDexEntry:
-	db "ROCK@"
+	db "ROTS@" ; "ROCK@"
 	db 3,3
 	dw 2320
 	text_far _GravelerDexEntry
@@ -730,42 +730,42 @@ GolemDexEntry:
 	text_end
 
 PonytaDexEntry:
-	db "FIRE HORSE@"
+	db "VUURPAARD@" ; "FIRE HORSE@"
 	db 3,3
 	dw 660
 	text_far _PonytaDexEntry
 	text_end
 
 RapidashDexEntry:
-	db "FIRE HORSE@"
+	db "VUURPAARD@" ; "FIRE HORSE@"
 	db 5,7
 	dw 2090
 	text_far _RapidashDexEntry
 	text_end
 
 SlowpokeDexEntry:
-	db "DOPEY@"
+	db "DOMMIG@" ; "DOPEY@"
 	db 3,11
 	dw 790
 	text_far _SlowpokeDexEntry
 	text_end
 
 SlowbroDexEntry:
-	db "HERMITCRAB@"
+	db "HERMIET@" ; "HERMITCRAB@"
 	db 5,3
 	dw 1730
 	text_far _SlowbroDexEntry
 	text_end
 
 MagnemiteDexEntry:
-	db "MAGNET@"
+	db "MAGNEET@" ; "MAGNET@"
 	db 1,0
 	dw 130
 	text_far _MagnemiteDexEntry
 	text_end
 
 MagnetonDexEntry:
-	db "MAGNET@"
+	db "MAGNEET@" ; "MAGNET@"
 	db 3,3
 	dw 1320
 	text_far _MagnetonDexEntry
@@ -793,7 +793,7 @@ DodrioDexEntry:
 	text_end
 
 SeelDexEntry:
-	db "SEA LION@"
+	db "ZEELEEUW@" ; "SEA LION@"
 	db 3,7
 	dw 1980
 	text_far _SeelDexEntry
@@ -807,21 +807,21 @@ DewgongDexEntry:
 	text_end
 
 GrimerDexEntry:
-	db "SLUDGE@"
+	db "SLIB@" ; "SLUDGE@"
 	db 2,11
 	dw 660
 	text_far _GrimerDexEntry
 	text_end
 
 MukDexEntry:
-	db "SLUDGE@"
+	db "SLIB@" ; "SLUDGE@"
 	db 3,11
 	dw 660
 	text_far _MukDexEntry
 	text_end
 
 ShellderDexEntry:
-	db "BIVALVE@"
+	db "TWEEKLEP@" ; "BIVALVE@"
 	db 1,0
 	dw 90
 	text_far _ShellderDexEntry
@@ -849,14 +849,14 @@ HaunterDexEntry:
 	text_end
 
 GengarDexEntry:
-	db "SHADOW@"
+	db "SCHADUW@" ; "SHADOW@"
 	db 4,11
 	dw 890
 	text_far _GengarDexEntry
 	text_end
 
 OnixDexEntry:
-	db "ROCK SNAKE@"
+	db "ROTSSLANG@" ; "ROCK SNAKE@"
 	db 28,10
 	dw 4630
 	text_far _OnixDexEntry
@@ -877,21 +877,21 @@ HypnoDexEntry:
 	text_end
 
 KrabbyDexEntry:
-	db "RIVER CRAB@"
+	db "RIVIERKRAB@" ; "RIVER CRAB@"
 	db 1,4
 	dw 140
 	text_far _KrabbyDexEntry
 	text_end
 
 KinglerDexEntry:
-	db "PINCER@"
+	db "TANG@" ; "PINCER@"
 	db 4,3
 	dw 1320
 	text_far _KinglerDexEntry
 	text_end
 
 VoltorbDexEntry:
-	db "BALL@"
+	db "BAL@" ; "BALL@"
 	db 1,8
 	dw 230
 	text_far _VoltorbDexEntry
@@ -933,49 +933,49 @@ MarowakDexEntry:
 	text_end
 
 HitmonleeDexEntry:
-	db "KICKING@"
+	db "SCHOP@" ; "KICKING@"
 	db 4,11
 	dw 1100
 	text_far _HitmonleeDexEntry
 	text_end
 
 HitmonchanDexEntry:
-	db "PUNCHING@"
+	db "SLAG@" ; "PUNCHING@"
 	db 4,7
 	dw 1110
 	text_far _HitmonchanDexEntry
 	text_end
 
 LickitungDexEntry:
-	db "LICKING@"
+	db "LIKKER@" ; "LICKING@"
 	db 3,11
 	dw 1440
 	text_far _LickitungDexEntry
 	text_end
 
 KoffingDexEntry:
-	db "POISON GAS@"
+	db "GIFGAS@" ; "POISON GAS@"
 	db 2,0
 	dw 20
 	text_far _KoffingDexEntry
 	text_end
 
 WeezingDexEntry:
-	db "POISON GAS@"
+	db "GIFGAS@" ; "POISON GAS@"
 	db 3,11
 	dw 210
 	text_far _WeezingDexEntry
 	text_end
 
 RhyhornDexEntry:
-	db "SPIKES@"
+	db "STEKELS@" ; "SPIKES@"
 	db 3,3
 	dw 2540
 	text_far _RhyhornDexEntry
 	text_end
 
 RhydonDexEntry:
-	db "DRILL@"
+	db "BOOR@" ; "DRILL@"
 	db 6,3
 	dw 2650
 	text_far _RhydonDexEntry
@@ -989,77 +989,77 @@ ChanseyDexEntry:
 	text_end
 
 TangelaDexEntry:
-	db "VINE@"
+	db "RANK@" ; "VINE@"
 	db 3,3
 	dw 770
 	text_far _TangelaDexEntry
 	text_end
 
 KangaskhanDexEntry:
-	db "PARENT@"
+	db "OUDER@" ; "PARENT@"
 	db 7,3
 	dw 1760
 	text_far _KangaskhanDexEntry
 	text_end
 
 HorseaDexEntry:
-	db "DRAGON@"
+	db "DRAAK@" ; "DRAGON@"
 	db 1,4
 	dw 180
 	text_far _HorseaDexEntry
 	text_end
 
 SeadraDexEntry:
-	db "DRAGON@"
+	db "DRAAK@" ; "DRAGON@"
 	db 3,11
 	dw 550
 	text_far _SeadraDexEntry
 	text_end
 
 GoldeenDexEntry:
-	db "GOLDFISH@"
+	db "GOUDVIS@" ; "GOLDFISH@"
 	db 2,0
 	dw 330
 	text_far _GoldeenDexEntry
 	text_end
 
 SeakingDexEntry:
-	db "GOLDFISH@"
+	db "GOUDVIS@" ; "GOLDFISH@"
 	db 4,3
 	dw 860
 	text_far _SeakingDexEntry
 	text_end
 
 StaryuDexEntry:
-	db "STARSHAPE@"
+	db "STERVORM@" ; "STARSHAPE@"
 	db 2,7
 	dw 760
 	text_far _StaryuDexEntry
 	text_end
 
 StarmieDexEntry:
-	db "MYSTERIOUS@"
+	db "MYSTERIEUS@" ; "MYSTERIOUS@"
 	db 3,7
 	dw 1760
 	text_far _StarmieDexEntry
 	text_end
 
 MrMimeDexEntry:
-	db "BARRIER@"
+	db "BARRIERE@" ; "BARRIER@"
 	db 4,3
 	dw 1200
 	text_far _MrMimeDexEntry
 	text_end
 
 ScytherDexEntry:
-	db "MANTIS@"
+	db "SPRINKHAAN@" ; "MANTIS@"
 	db 4,11
 	dw 1230
 	text_far _ScytherDexEntry
 	text_end
 
 JynxDexEntry:
-	db "HUMANSHAPE@"
+	db "MENSVORM@" ; "HUMANSHAPE@"
 	db 4,7
 	dw 900
 	text_far _JynxDexEntry
@@ -1073,35 +1073,35 @@ ElectabuzzDexEntry:
 	text_end
 
 MagmarDexEntry:
-	db "SPITFIRE@"
+	db "SPUUGVUUR@" ; "SPITFIRE@"
 	db 4,3
 	dw 980
 	text_far _MagmarDexEntry
 	text_end
 
 PinsirDexEntry:
-	db "STAGBEETLE@"
+	db "VLIEGHERT@" ; "STAGBEETLE@"
 	db 4,11
 	dw 1210
 	text_far _PinsirDexEntry
 	text_end
 
 TaurosDexEntry:
-	db "WILD BULL@"
+	db "WILDESTIER@" ; "WILD BULL@"
 	db 4,7
 	dw 1950
 	text_far _TaurosDexEntry
 	text_end
 
 MagikarpDexEntry:
-	db "FISH@"
+	db "VIS@" ; "FISH@"
 	db 2,11
 	dw 220
 	text_far _MagikarpDexEntry
 	text_end
 
 GyaradosDexEntry:
-	db "ATROCIOUS@"
+	db "AFSCHUW@" ; "ATROCIOUS@"
 	db 21,4
 	dw 5180
 	text_far _GyaradosDexEntry
@@ -1150,42 +1150,42 @@ FlareonDexEntry:
 	text_end
 
 PorygonDexEntry:
-	db "VIRTUAL@"
+	db "VIRTUEEL@" ; "VIRTUAL@"
 	db 2,7
 	dw 800
 	text_far _PorygonDexEntry
 	text_end
 
 OmanyteDexEntry:
-	db "SPIRAL@"
+	db "SPIRAAL@" ; "SPIRAL@"
 	db 1,4
 	dw 170
 	text_far _OmanyteDexEntry
 	text_end
 
 OmastarDexEntry:
-	db "SPIRAL@"
+	db "SPIRAAL@" ; "SPIRAL@"
 	db 3,3
 	dw 770
 	text_far _OmastarDexEntry
 	text_end
 
 KabutoDexEntry:
-	db "SHELLFISH@"
+	db "SCHAALDIER@" ; "SHELLFISH@"
 	db 1,8
 	dw 250
 	text_far _KabutoDexEntry
 	text_end
 
 KabutopsDexEntry:
-	db "SHELLFISH@"
+	db "SCHAALDIER@" ; "SHELLFISH@"
 	db 4,3
 	dw 890
 	text_far _KabutopsDexEntry
 	text_end
 
 AerodactylDexEntry:
-	db "FOSSIL@" ; "FOSSIL@"
+	db "FOSSIEL@" ; "FOSSIL@"
 	db 5,11
 	dw 1300
 	text_far _AerodactylDexEntry

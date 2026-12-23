@@ -441,11 +441,11 @@ DebugCalcAndPrintStats:
 	ret
 
 DebugStatsJP:
-	db   "たいりき"  ; hp
-	next "こうげき"  ; attack
-	next "ぼうぎょ"  ; defense
-	next "すばやさ"  ; speed
-	next "とくしゅ@" ; special
+	db   "たいりき" ; "たいりき" hp
+	next "こうげき" ; "こうげき" attack
+	next "ぼうぎょ" ; "ぼうぎょ" defense
+	next "すばやさ" ; "すばやさ" speed
+	next "とくしゅ@" ; "とくしゅ@" special
 
 DebugSendMonToBox:
 	ld a, [wCurEnemyLevel]

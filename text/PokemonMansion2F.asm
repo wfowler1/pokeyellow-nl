@@ -1,47 +1,49 @@
 _PokemonMansion2FSuperNerdBattleText::
-	text "I can't get out!"
-	line "This old place is"
-	cont "one big puzzle!"
+	text "Ik kom hier niet" ; "I can't get out!"
+	line "uit! Deze plek is" ; "This old place is"
+	cont "één grote puzzel!" ; "one big puzzle!"
 	done
 
 _PokemonMansion2FSuperNerdEndBattleText::
-	text "Oh no!"
-	line "My bag of loot!"
+	text "Oh nee! Mijn" ; "Oh no!"
+	line "tas met buit!" ; "My bag of loot!"
 	prompt
 
 _PokemonMansion2FSuperNerdAfterBattleText::
-	text "Switches open and"
-	line "close alternating"
-	cont "sets of doors!"
+	text "Schakelaars doen" ; "Switches open and"
+	line "afwisselende sets" ; "close alternating"
+	cont "deuren open en" ; "sets of doors!"
+	cont "dicht!"
 	done
 
 _PokemonMansion2FDiary1Text::
-	text "Diary: July 5"
+	text "Dagboek: 5 juli" ; "Diary: July 5"
 	line "Guyana," ; "Guyana,"
-	cont "South America"
+	cont "Zuid-Amerika" ; "South America"
 
-	para "A new #MON was"
-	line "discovered deep"
-	cont "in the jungle."
+	para "In de jungle is" ; "A new #MON was"
+	line "een nieuwe #-" ; "discovered deep"
+	cont "MON ontdekt." ; "in the jungle."
 	done
 
 _PokemonMansion2FDiary2Text::
-	text "Diary: July 10"
-	line "We christened the"
-	cont "newly discovered"
-	cont "#MON, MEW."
+	text "Dagboek: 10 juli" ; "Diary: July 10"
+	line "We hebben de" ; "We christened the"
+	cont "nieuwe #MON" ; "newly discovered"
+	cont "MEW genoemd." ; "#MON, MEW."
 	done
 
 _PokemonMansion2FSwitchText::
-	text "A secret switch!"
+	text "Een geheime" ; "A secret switch!"
+	line "schakelaar!"
 
-	para "Press it?"
+	para "Erop drukken?" ; "Press it?"
 	done
 
 _PokemonMansion2FSwitchPressedText::
-	text "Who wouldn't?"
+	text "Wie niet?" ; "Who wouldn't?"
 	prompt
 
 _PokemonMansion2FSwitchNotPressedText::
-	text "Not quite yet!"
+	text "Nu nog niet!" ; "Not quite yet!"
 	done

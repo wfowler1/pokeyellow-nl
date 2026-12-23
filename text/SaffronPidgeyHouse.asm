@@ -1,10 +1,10 @@
 _SaffronPidgeyHouseBrunetteGirlText::
-	text "Thank you for"
-	line "writing. I hope"
-	cont "to see you soon!"
+	text "Dank dat je" ; "Thank you for"
+	line "schrijft! Ik hoop" ; "writing. I hope"
+	cont "je snel te zien!" ; "to see you soon!"
 
-	para "Hey! Don't look"
-	line "at my letter!"
+	para "He! Niet naar mijn" ; "Hey! Don't look"
+	line "brief kijken!" ; "at my letter!"
 	done
 
 _SaffronPidgeyHousePidgeyText::
@@ -12,16 +12,16 @@ _SaffronPidgeyHousePidgeyText::
 	text_end
 
 _SaffronPidgeyHouseYoungsterText::
-	text "The COPYCAT is"
-	line "cute! I'm getting"
-	cont "her a # DOLL!"
+	text "De NA-APER is zo" ; "The COPYCAT is"
+	line "schattig! Ik geef" ; "cute! I'm getting"
+	cont "haar een #POP!" ; "her a # DOLL!"
 	done
 
 _SaffronPidgeyHousePaperText::
-	text "I was given a PP"
-	line "UP as a gift."
+	text "Ik heb een AP-PLUS" ; "I was given a PP"
+	line "gekregen." ; "UP as a gift."
 
-	para "It's used for"
-	line "increasing the PP"
-	cont "of techniques!"
+	para "Met AP-PLUS kan je" ; "It's used for"
+	line "de AP van tech-" ; "increasing the PP"
+	cont "nieken verhogen!" ; "of techniques!"
 	done

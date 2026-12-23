@@ -64,7 +64,7 @@ StartMenuPokemonText:
 	db "#MON@" ; "#MON@"
 
 StartMenuItemText:
-	db "VOORW.@" ; "ITEM@"
+	db "TAS@" ; "ITEM@"
 
 StartMenuSaveText:
 	db "OPSLAAN@" ; "SAVE@"

@@ -1,56 +1,56 @@
 _SilphCo8FSilphWorkerMSilphIsFinishedText::
-	text "I wonder if SILPH"
-	line "is finished..."
+	text "Zou het gedaan" ; "I wonder if SILPH"
+	line "zijn met SILPH..." ; "is finished..."
 	done
 
 _SilphCo8FSilphWorkerMThanksForSavingUsText::
-	text "Thanks for saving"
-	line "us!"
+	text "Bedankt dat je ons" ; "Thanks for saving"
+	line "hebt gered!" ; "us!"
 	done
 
 _SilphCo8FRocket1BattleText::
-	text "That's as far as"
-	line "you'll go!"
+	text "Tot hier en niet" ; "That's as far as"
+	line "verder!" ; "you'll go!"
 	done
 
 _SilphCo8FRocket1EndBattleText::
-	text "Not"
-	line "enough grit!"
+	text "Niet genoeg" ; "Not"
+	line "doorgezet!" ; "enough grit!"
 	prompt
 
 _SilphCo8FRocket1AfterBattleText::
-	text "If you don't turn"
-	line "back, I'll call"
-	cont "for backup!"
+	text "Als je niet terug-" ; "If you don't turn"
+	line "gaat, roep ik om" ; "back, I'll call"
+	cont "versterking!" ; "for backup!"
 	done
 
 _SilphCo8FScientistBattleText::
-	text "You're causing us"
-	line "problems!"
+	text "Je brengt ons in" ; "You're causing us"
+	line "de problemen!" ; "problems!"
 	done
 
 _SilphCo8FScientistEndBattleText::
 	text "Huh?" ; "Huh?"
-	line "I lost?"
+	line "Ik heb verloren?" ; "I lost?"
 	prompt
 
 _SilphCo8FScientistAfterBattleText::
-	text "So, what do you"
-	line "think of SILPH"
-	cont "BUILDING's maze?"
+	text "Dus, wat vind je" ; "So, what do you"
+	line "van 't doolhof in" ; "think of SILPH"
+	cont "het SILPH-GEBOUW?" ; "BUILDING's maze?"
 	done
 
 _SilphCo8FRocket2BattleText::
-	text "I am one of the 4"
-	line "ROCKET BROTHERS!"
+	text "Ik ben een van de" ; "I am one of the 4"
+	line "4 ROCKET-BROERS!" ; "ROCKET BROTHERS!"
 	done
 
 _SilphCo8FRocket2EndBattleText::
-	text "Whoo!"
-	line "Oh brothers!"
+	text "Whèèè!" ; "Whoo!"
+	line "Oh broers!" ; "Oh brothers!"
 	prompt
 
 _SilphCo8FRocket2AfterBattleText::
-	text "I'll leave you up"
-	line "to my brothers!"
+	text "Ik laat je aan" ; "I'll leave you up"
+	line "mijn broers over!" ; "to my brothers!"
 	done

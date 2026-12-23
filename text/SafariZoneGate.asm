@@ -1,124 +1,129 @@
 _SafariZoneGateSafariZoneWorker1Text::
-	text "Welcome to the"
-	line "SAFARI ZONE!" ; "SAFARI ZONE!"
+	text "Welkom in de" ; "Welcome to the"
+	line "SAFARIZONE!" ; "SAFARI ZONE!"
 	done
 
 _SafariZoneGateSafariZoneWorker1LeavingEarlyText::
-	text "Leaving early?@"
+	text "Ga je vroeg weg?@" ; "Leaving early?@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1ReturnSafariBallsText::
-	text "Please return any"
-	line "SAFARI BALLs you"
-	cont "have left."
+	text "Retourneer alle" ; "Please return any"
+	line "SAFARIBALLEN die" ; "SAFARI BALLs you"
+	cont "je over hebt." ; "have left."
 	done
 
 _SafariZoneGateSafariZoneWorker1GoodLuckText::
-	text "Good Luck!"
+	text "Succes!" ; "Good Luck!"
 	done
 
 _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText::
-	text "Did you get a"
-	line "good haul?"
-	cont "Come again!"
+	text "Heb je een" ; "Did you get a"
+	line "goede vangst? Tot" ; "good haul?"
+	cont "de volgende keer!" ; "Come again!"
 	done
 
 _SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText::
-	text "For just ¥500,"
-	line "you can catch all"
-	cont "the #MON you"
-	cont "want in the park!"
+	text "Voor slechts ¥500" ; "For just ¥500,"
+	line "kun je alle" ; "you can catch all"
+	cont "#MON die je" ; "the #MON you"
+	cont "wil, vangen in" ; "want in the park!"
+	cont "het park!"
 
-	para "Would you like to"
-	line "join the hunt?@"
+	para "Wil je" ; "Would you like to"
+	line "meedoen?@" ; "join the hunt?@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText::
-	text "That'll be ¥@"
+	text "Dat is dan" ; "That'll be ¥@"
+	line "¥@"
 	text_bcd wPriceTemp, $c3
 	text "," ; ","
-	line "please!"
+	cont "alsjeblieft!" ; "please!"
 
-	para "We only use a"
-	line "special # BALL"
-	cont "here."
+	para "We gebruiken enkel" ; "We only use a"
+	line "een speciale" ; "special # BALL"
+	cont "#BAL hier." ; "here."
 
-	para "<PLAYER> received"
-	line "30 SAFARI BALLs!@"
+	para "<PLAYER> ontving" ; "<PLAYER> received"
+	line "30 SAFARIBALLEN!@" ; "30 SAFARI BALLs!@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1CallYouOnThePAText::
 	text_start
 
-	para "We'll call you on"
-	line "the PA when you"
-	cont "run out of time"
-	cont "or SAFARI BALLs!"
+	para "We roepen je om" ; "We'll call you on"
+	line "als je geen tijd" ; "the PA when you"
+	cont "of SAFARIBALLEN" ; "run out of time"
+	cont "meer hebt!" ; "or SAFARI BALLs!"
 	done
 
 _SafariZoneGateSafariZoneWorker1PleaseComeAgainText::
-	text "OK! Please come"
-	line "again!"
+	text "Oké! Tot de" ; "OK! Please come"
+	line "volgende keer!" ; "again!"
 	done
 
 _SafariZoneGateSafariZoneWorker1NotEnoughMoneyText::
-	text "Oops! Not enough"
-	line "money!"
+	text "Oeps! Niet genoeg" ; "Oops! Not enough"
+	line "geld!" ; "money!"
 	done
 
 _SafariZoneGateSafariZoneWorker2FirstTimeHereText::
-	text "Hi! Is it your"
-	line "first time here?"
+	text "Hoi! Is het je" ; "Hi! Is it your"
+	line "eerste keer?" ; "first time here?"
 	done
 
 _SafariZoneGateSafariZoneWorker2SafariZoneExplanationText::
-	text "SAFARI ZONE has 4"
-	line "zones in it."
+	text "SAFARIZONE heeft 4" ; "SAFARI ZONE has 4"
+	line "gebieden." ; "zones in it."
 
-	para "Each zone has"
-	line "different kinds"
-	cont "of #MON. Use"
-	cont "SAFARI BALLs to"
-	cont "catch them!"
+	para "Elk gebied heeft" ; "Each zone has"
+	line "verschillende" ; "different kinds"
+	cont "soorten #MON." ; "of #MON. Use"
+	cont "Gebruik SAFARI-" ; "SAFARI BALLs to"
+	cont "BALLEN om ze" ; "catch them!"
+	cont "te vangen!"
 
-	para "When you run out"
-	line "of time or SAFARI"
-	cont "BALLs, it's game"
-	cont "over for you!"
+	para "Als je geen tijd" ; "When you run out"
+	line "of SAFARIBALLEN" ; "of time or SAFARI"
+	cont "meer hebt, is het" ; "BALLs, it's game"
+	cont "game over!" ; "over for you!"
 
-	para "Before you go,"
-	line "open an unused"
-	cont "#MON BOX so"
-	cont "there's room for"
-	cont "new #MON!"
+	para "Voordat je gaat," ; "Before you go,"
+	line "open een onge-" ; "open an unused"
+	cont "bruikte #MON-" ; "#MON BOX so"
+	cont "BOX zodat er" ; "there's room for"
+	cont "ruimte is voor" ; "new #MON!"
+	cont "nieuwe #MON!"
 	done
 
 _SafariZoneGateSafariZoneWorker2YoureARegularHereText::
-	text "Sorry, you're a"
-	line "regular here!"
+	text "Sorry, je bent 'n" ; "Sorry, you're a"
+	line "stamgast hier!" ; "regular here!"
 	done
 
 _SafariZoneLowCostText1::
 	text_start
 
-	para "Oh, all right, pay"
-	line "me what you have."
+	para "Oh, vooruit, geef" ; "Oh, all right, pay"
+	line "me wat je hebt." ; "me what you have."
 	prompt
 
 _SafariZoneLowCostText2::
-	text "But, I can't give"
-	line "you all 30 BALLs."
+	text "Maar ik kan je" ; "But, I can't give"
+	line "niet alle 30" ; "you all 30 BALLs."
+	cont "BALLEN geven."
 	done
 
 _SafariZoneLowCostText3::
 	text_start
 
-	para "You're persistent,"
-	line "aren't you?"
+	para "Je bent een" ; "You're persistent,"
+	line "doorzetter hè?" ; "aren't you?"
 
-	para "OK, you can go in"
-	line "for free, but"
-	cont "just this once!@"
+	para "Oké, je kan er" ; "OK, you can go in"
+	line "gratis in, maar" ; "for free, but"
+	cont "alleen deze keer!@" ; "just this once!@"
 	text_end
 
 _SafariZoneLowCostText4::
@@ -126,22 +131,23 @@ _SafariZoneLowCostText4::
 	done
 
 _SafariZoneLowCostText5::
-	text "I'm sorry, but you"
-	line "have to pay to"
-	cont "enter."
+	text "Sorry, maar je" ; "I'm sorry, but you"
+	line "moet betalen" ; "have to pay to"
+	cont "voor toegang." ; "enter."
 	done
 
 _SafariZoneLowCostText6::
-	text "You can't enter"
-	line "without paying!"
+	text "Je kan niet naar" ; "You can't enter"
+	line "binnen zonder" ; "without paying!"
+	cont "betalen!"
 	done
 
 _SafariZoneLowCostText7::
-	text "I said, no money,"
-	line "no entry!"
+	text "Ik zei, geen geld," ; "I said, no money,"
+	line "geen toegang!" ; "no entry!"
 	done
 
 _SafariZoneLowCostText8::
-	text "Read my lips, NO!"
-	line "Get it?"
+	text "Hoor je me, NEE!" ; "Read my lips, NO!"
+	line "Snap je?" ; "Get it?"
 	done

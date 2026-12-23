@@ -1,151 +1,151 @@
 _CardKeySuccessText1::
-	text "Bingo!@"
+	text "Bingo!@" ; "Bingo!@"
 	text_end
 
 _CardKeySuccessText2::
 	text_start
-	line "The CARD KEY"
-	cont "opened the door!"
+	line "De SLEUTELKAART" ; "The CARD KEY"
+	cont "opende de deur!" ; "opened the door!"
 	done
 
 _CardKeyFailText::
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "Hè! Het heeft een" ; "Darn! It needs a"
+	line "SLEUTELKAART" ; "CARD KEY!"
+	cont "nodig!"
 	done
 
 _TrainerNameText::
 	text_ram wNameBuffer ; MaxLength MaxTrainerClassNameLength
-	text ": @"
+	text ": @" ; ": @"
 	text_end
 
 _NoNibbleText::
-	text "Not even a nibble!"
+	text "Zelfs geen hapje!" ; "Not even a nibble!"
 	prompt
 
 _NothingHereText::
-	text "Looks like there's"
-	line "nothing here."
+	text "Zo te zien is" ; "Looks like there's"
+	line "er hier niets." ; "nothing here."
 	prompt
 
 _ItsABiteText::
-	text "Oh!"
-	line "It's a bite!"
+	text "Oh!" ; "Oh!"
+	line "Hebbes!" ; "It's a bite!"
 	prompt
 
 _ExclamationText::
-	text "!"
+	text "!" ; "!"
 	done
 
 _GroundRoseText::
-	text "Ground rose up"
-	line "somewhere!"
+	text "De grond kwam" ; "Ground rose up"
+	line "ergens omhoog!" ; "somewhere!"
 	done
 
 _BoulderText::
-	text "This requires"
-	line "STRENGTH to move!"
+	text "Dit vereist KRACHT" ; "This requires"
+	line "om te bewegen!" ; "STRENGTH to move!"
 	done
 
 _MartSignText::
-	text "All your item"
-	line "needs fulfilled!"
-	cont "#MON MART"
+	text "Al je wensen voor" ; "All your item"
+	line "voorwerpen!" ; "needs fulfilled!"
+	cont "#MONMARKT" ; "#MON MART"
 	done
 
 _PokeCenterSignText::
-	text "Heal Your #MON!"
-	line "#MON CENTER"
+	text "Genees je #MON!" ; "Heal Your #MON!"
+	line "#MONCENTRUM" ; "#MON CENTER"
 	done
 
 _FoundItemText::
-	text "<PLAYER> found"
+	text "<PLAYER> vond" ; "<PLAYER> found"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _NoMoreRoomForItemText::
-	text "No more room for"
-	line "items!"
+	text "Geen plek voor" ; "No more room for"
+	line "voorwerpen!" ; "items!"
 	done
 
 _OaksAideHiText::
-	text "Hi! Remember me?"
-	line "I'm PROF.OAK's"
-	cont "AIDE!"
+	text "Hoi! Ken je mij" ; "Hi! Remember me?"
+	line "nog? Ik help" ; "I'm PROF.OAK's"
+	cont "PROF.OAK!" ; "AIDE!"
 
-	para "If you caught @"
+	para "Als je @" ; "If you caught @"
 	text_decimal hOaksAideRequirement, 1, 3
 	text_start
-	line "kinds of #MON,"
-	cont "I'm supposed to"
-	cont "give you an"
+	line "soorten #MON" ; "kinds of #MON,"
+	cont "hebt gevangen," ; "I'm supposed to"
+	cont "geef ik je een" ; "give you an"
 	cont "@"
 	text_ram wOaksAideRewardItemName
-	text "!"
+	text "!" ; "!"
 
-	para "So, <PLAYER>! Have"
-	line "you caught at"
-	cont "least @"
+	para "Dus, <PLAYER>! Heb" ; "So, <PLAYER>! Have"
+	line "je minstens @" ; "you caught at"
 	text_decimal hOaksAideRequirement, 1, 3
-	text " kinds of"
-	cont "#MON?"
+	text "" ; " kinds of"
+	cont "soorten #MON" ; "#MON?"
+	cont "gevangen?"
 	done
 
 _OaksAideUhOhText::
-	text "Let's see..."
-	line "Uh-oh! You have"
-	cont "caught only @"
+	text "Eens zien..." ; "Let's see..."
+	line "Uh-oh! Je hebt" ; "Uh-oh! You have"
+	cont "slechts @" ; "caught only @"
 	text_decimal hOaksAideNumMonsOwned, 1, 3
 	text_start
-	cont "kinds of #MON!"
+	cont "soorten #MON!" ; "kinds of #MON!"
 
-	para "You need @"
+	para "Je hebt er @" ; "You need @"
 	text_decimal hOaksAideRequirement, 1, 3
-	text " kinds"
-	line "if you want the"
+	text "" ; " kinds"
+	line "nodig als je" ; "if you want the"
 	cont "@"
 	text_ram wOaksAideRewardItemName
-	text "."
+	text " wil." ; "."
 	done
 
 _OaksAideComeBackText::
-	text "Oh. I see."
+	text "Ah. Ik snap het." ; "Oh. I see."
 
-	para "When you get @"
+	para "Als je er @" ; "When you get @"
 	text_decimal hOaksAideRequirement, 1, 3
 	text_start
-	line "kinds, come back"
-	cont "for @"
+	line "hebt, komt dan" ; "kinds, come back"
+	cont "voor @" ; "for @"
 	text_ram wOaksAideRewardItemName
-	text "."
+	text "." ; "."
 	done
 
 _OaksAideHereYouGoText::
-	text "Great! You have"
-	line "caught @"
+	text "Top! Je hebt @" ; "Great! You have"
 	text_decimal hOaksAideNumMonsOwned, 1, 3
-	text " kinds "
-	cont "of #MON!"
-	cont "Congratulations!"
+	text "" ; " kinds "
+	line "#MON gevangen!" ; "of #MON!"
+	cont "Gefeliciteerd!" ; "Congratulations!"
 
-	para "Here you go!"
+	para "Alsjeblieft!" ; "Here you go!"
 	prompt
 
 _OaksAideGotItemText::
-	text "<PLAYER> got the"
+	text "<PLAYER> kreeg het" ; "<PLAYER> got the"
 	line "@"
 	text_ram wOaksAideRewardItemName
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _OaksAideNoRoomText::
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for the"
+	text "Oh! Je hebt zo te" ; "Oh! I see you"
+	line "zien geen plek" ; "don't have any"
+	cont "voor een" ; "room for the"
 	cont "@"
 	text_ram wOaksAideRewardItemName
-	text "."
+	text "." ; "."
 	done
 
 _NurseChanseyText::

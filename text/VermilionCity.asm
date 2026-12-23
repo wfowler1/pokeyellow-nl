@@ -1,170 +1,169 @@
 _VermilionCityBeautyText::
-	text "We're careful"
-	line "about pollution!"
+	text "We passen op met" ; "We're careful"
+	line "vervuiling!" ; "about pollution!"
 
-	para "We've heard GRIMER"
-	line "multiplies in"
-	cont "toxic sludge!"
+	para "GRIMER schijnt in" ; "We've heard GRIMER"
+	line "giftig slib te" ; "multiplies in"
+	cont "vermenigvuldigen!" ; "toxic sludge!"
 	done
 
 _VermilionCityGambler1DidYouSeeText::
-	text "Did you see S.S."
-	line "ANNE moored in"
-	cont "the harbor?"
+	text "Zag je ST. ANNE" ; "Did you see S.S."
+	line "aangemeerd in de" ; "ANNE moored in"
+	cont "haven?" ; "the harbor?"
 	done
 
 _VermilionCityGambler1SSAnneDepartedText::
-	text "So, S.S.ANNE has"
-	line "departed!"
+	text "Dus, ST. Anne is" ; "So, S.S.ANNE has"
+	line "vertrokken!" ; "departed!"
 
-	para "She'll be back in"
-	line "about a year."
+	para "Ze is met ongeveer" ; "She'll be back in"
+	line "een jaar terug." ; "about a year."
 	done
 
 _VermilionCitySailor1WelcomeToSSAnneText::
-	text "Welcome to S.S."
-	line "ANNE!"
+	text "Welkom op ST." ; "Welcome to S.S."
+	line "ANNE!" ; "ANNE!"
 	done
 
 _VermilionCitySailor1DoYouHaveATicketText::
-	text "Welcome to S.S."
-	line "ANNE!"
+	text "Welkom op ST." ; "Welcome to S.S."
+	line "ANNE!" ; "ANNE!"
 
-	para "Excuse me, do you"
-	line "have a ticket?"
+	para "Pardon, heeft u" ; "Excuse me, do you"
+	line "een kaartje?" ; "have a ticket?"
 	prompt
 
 _VermilionCitySailor1FlashedTicketText::
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET!"
+	text "<PLAYER> liet het" ; "<PLAYER> flashed"
+	line "BOOTKAARTJE zien!" ; "the S.S.TICKET!"
 
-	para "Great! Welcome to"
-	line "S.S.ANNE!"
+	para "Geweldig! Welkom" ; "Great! Welcome to"
+	line "op ST. ANNE!" ; "S.S.ANNE!"
 	done
 
 _VermilionCitySailor1YouNeedATicketText::
-	text "<PLAYER> doesn't"
-	line "have the needed"
-	cont "S.S.TICKET."
+	text "<PLAYER> heeft niet" ; "<PLAYER> doesn't"
+	line "het benodigde" ; "have the needed"
+	cont "BOOTKAARTJE." ; "S.S.TICKET."
 
-	para "Sorry!"
+	para "Sorry!" ; "Sorry!"
 
-	para "You need a ticket"
-	line "to get aboard."
+	para "Je hebt een ticket" ; "You need a ticket"
+	line "nodig." ; "to get aboard."
 	done
 
 _VermilionCitySailor1ShipSetSailText::
-	text "The ship set sail."
+	text "Het schip is weg." ; "The ship set sail."
 	done
 
 _VermilionCityGambler2Text::
-	text "I'm putting up a"
-	line "building on this"
-	cont "plot of land."
+	text "Ik ben een huis" ; "I'm putting up a"
+	line "aan het bouwen op" ; "building on this"
+	cont "dit kavel." ; "plot of land."
 
-	para "My #MON is"
-	line "tamping the land."
+	para "Mijn #MON maakt" ; "My #MON is"
+	line "de fundering." ; "tamping the land."
 	done
 
 _VermilionCityMachopText::
-	text "MACHOP: Guoh!"
-	line "Gogogoh!@"
+	text "MACHOP: Guoh!" ; "MACHOP: Guoh!"
+	line "Gogogoh!@" ; "Gogogoh!@"
 	text_end
 
 _VermilionCityMachopStompingTheLandFlatText::
 	text_start
 
-	para "A MACHOP is"
-	line "stomping the land"
-	cont "flat."
+	para "Een MACHOP stampt" ; "A MACHOP is"
+	line "de grond plat." ; "stomping the land"
 	done
 
 _VermilionCitySailor2Text::
-	text "S.S.ANNE is a"
-	line "famous luxury"
-	cont "cruise ship."
+	text "ST. ANNE is een" ; "S.S.ANNE is a"
+	line "beroemd, luxe" ; "famous luxury"
+	cont "cruiseschip." ; "cruise ship."
 
-	para "We visit VERMILION"
-	line "once a year."
+	para "Ieder jaar zijn we" ; "We visit VERMILION"
+	line "in VERMILION." ; "once a year."
 	done
 
 _OfficerJennyText1::
-	text "I just caught a"
-	line "SQUIRTLE that was"
-	cont "always getting"
-	cont "into mischief."
+	text "Ik ving net een" ; "I just caught a"
+	line "SQUIRTLE die" ; "SQUIRTLE that was"
+	cont "steeds streken" ; "always getting"
+	cont "uithaalde." ; "into mischief."
 
-	para "I think it needs a"
-	line "good trainer to"
-	cont "set it straight."
+	para "Een trainer brengt" ; "I think it needs a"
+	line "het hopelijk op" ; "good trainer to"
+	cont "het rechte pad." ; "set it straight."
 	done
 
 _OfficerJennyText2::
-	text "You have the"
-	line "THUNDERBADGE!?"
+	text "Je hebt een" ; "You have the"
+	line "DONDERBADGE!?" ; "THUNDERBADGE!?"
 
-	para "You must be a"
-	line "good trainer!"
+	para "Jij bent vast een" ; "You must be a"
+	line "goede trainer!" ; "good trainer!"
 
-	para "I just caught a"
-	line "SQUIRTLE that was"
-	cont "always getting"
-	cont "into mischief."
+	para "Ik ving net een" ; "I just caught a"
+	line "SQUIRTLE die" ; "SQUIRTLE that was"
+	cont "steeds streken" ; "always getting"
+	cont "uithaalde." ; "into mischief."
 
-	para "Would you take"
-	line "good care of it?"
+	para "Wil jij er goed" ; "Would you take"
+	line "voor zorgen?" ; "good care of it?"
 	done
 
 _OfficerJennyText3::
-	text "OK! Please treat"
-	line "SQUIRTLE right!@"
+	text "OK! Behandel het" ; "OK! Please treat"
+	line "alsjeblieft goed!@" ; "SQUIRTLE right!@"
 	text_end
 
 _OfficerJennyText4::
-	text "Oh... What am I"
-	line "to do now?"
+	text "Oh... wat moet ik" ; "Oh... What am I"
+	line "nu doen?" ; "to do now?"
 	done
 
 _OfficerJennyText5::
-	text "How is SQUIRTLE"
-	line "doing?"
+	text "Hoe gaat het met" ; "How is SQUIRTLE"
+	line "SQUIRTLE?" ; "doing?"
 	done
 
 _VermilionCitySignText::
 	text "VERMILION CITY"
-	line "The Port of"
-	cont "Exquisite Sunsets"
+	line "Haven van" ; "The Port of"
+	cont "Zonsondergangen" ; "Exquisite Sunsets"
 	done
 
 _VermilionCityNoticeSignText::
-	text "NOTICE!"
+	text "OPGELET!" ; "NOTICE!"
 
-	para "ROUTE 12 may be"
-	line "blocked off by a"
-	cont "sleeping #MON."
+	para "ROUTE 12 mogelijk" ; "ROUTE 12 may be"
+	line "geblokkeerd door" ; "blocked off by a"
+	cont "slapende #MON." ; "sleeping #MON."
 
-	para "Detour through"
-	line "ROCK TUNNEL to"
-	cont "LAVENDER TOWN."
+	para "Omleiding door" ; "Detour through"
+	line "ROTSTUNNEl naar" ; "ROCK TUNNEL to"
+	cont "LAVENDER TOWN." ; "LAVENDER TOWN."
 
-	para "VERMILION POLICE"
+	para "VERMILION POLITIE" ; "VERMILION POLICE"
 	done
 
 _VermilionCityPokemonFanClubSignText::
-	text "#MON FAN CLUB"
-	line "All #MON fans"
-	cont "welcome!"
+	text "#MON-FANCLUB" ; "#MON FAN CLUB"
+	line "Alle #MON-fans" ; "All #MON fans"
+	cont "welkom!" ; "welcome!"
 	done
 
 _VermilionCityGymSignText::
-	text "VERMILION CITY"
-	line "#MON GYM"
-	cont "LEADER: LT.SURGE"
+	text "VERMILION CITY" ; "VERMILION CITY"
+	line "#MON-GYM-" ; "#MON GYM"
+	cont "LEIDER: LT.SURGE" ; "LEADER: LT.SURGE"
 
-	para "The Lightning "
-	line "American!"
+	para "De Bliksem-" ; "The Lightning "
+	line "Amerikaan!" ; "American!"
 	done
 
 _VermilionCityHarborSignText::
-	text "VERMILION HARBOR"
+	text "VERMILION HAVEN" ; "VERMILION HARBOR"
 	done

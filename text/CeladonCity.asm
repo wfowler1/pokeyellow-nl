@@ -1,154 +1,154 @@
 _CeladonCityLittleGirlText::
-	text "I got my KOFFING"
-	line "from my friend!"
+	text "Mijn vriend gaf me" ; "I got my KOFFING"
+	line "deze KOFFING!" ; "from my friend!"
 
-	para "We get along now,"
-	line "because I was"
-	cont "very nice to it!"
+	para "We zijn nu goede" ; "We get along now,"
+	line "vriendjes, want" ; "because I was"
+	cont "ik was ook lief!" ; "very nice to it!"
 	done
 
 _CeladonCityGramps1Text::
-	text "Heheh! This GYM"
-	line "is great! It's"
-	cont "full of women!"
+	text "Heheh! Deze GYM" ; "Heheh! This GYM"
+	line "is te gek! Zit er" ; "is great! It's"
+	cont "vol met vrouwen!" ; "full of women!"
 	done
 
 _CeladonCityGirlText::
-	text "The GAME CORNER"
-	line "is bad for our"
-	cont "city's image!"
+	text "De SPELHOEK is" ; "The GAME CORNER"
+	line "slecht voor het" ; "is bad for our"
+	cont "imago van de stad!" ; "city's image!"
 	done
 
 _CeladonCityGramps2Text::
-	text "Moan! I blew it"
-	line "all at the slots!"
+	text "Kreun! Ik ben al" ; "Moan! I blew it"
+	line "mijn geld kwijt!" ; "all at the slots!"
 
-	para "I knew I should"
-	line "have cashed in my"
-	cont "coins for prizes!"
+	para "Ik had mijn munten" ; "I knew I should"
+	line "moeten inwisselen" ; "have cashed in my"
+	cont "voor die prijzen!" ; "coins for prizes!"
 	done
 
 _CeladonCityGramps3Text::
-	text "Hello, there!"
+	text "Hallo daar!" ; "Hello, there!"
 
-	para "I've seen you,"
-	line "but I never had a"
-	cont "chance to talk!"
+	para "Ik heb je weleens" ; "I've seen you,"
+	line "gezien, maar kon" ; "but I never had a"
+	cont "je nooit spreken!" ; "chance to talk!"
 
-	para "Here's a gift for"
-	line "dropping by!"
+	para "Hier is een cadeau" ; "Here's a gift for"
+	line "voor je bezoekje!" ; "dropping by!"
 	prompt
 
 _CeladonCityGramps3ReceivedTM41Text::
-	text "<PLAYER> received"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
 	text "!@" ; "!@"
 	text_end
 
 _CeladonCityGramps3TM41ExplanationText::
-	text "TM41 teaches"
-	line "SOFTBOILED!"
+	text "TM41 leert je" ; "TM41 teaches"
+	line "#MON HALFGAAR!" ; "SOFTBOILED!"
 
-	para "Only one #MON"
-	line "can use it!"
+	para "Maar één #MON" ; "Only one #MON"
+	line "kan 't gebruiken!" ; "can use it!"
 
-	para "That #MON is"
+	para "Die #MON is" ; "That #MON is"
 	line "CHANSEY!" ; "CHANSEY!"
 	done
 
 _CeladonCityGramps3TM41NoRoomText::
-	text "Oh, your pack is"
-	line "full of items!"
+	text "Oh, je tas zit al" ; "Oh, your pack is"
+	line "vol met spullen!" ; "full of items!"
 	done
 
 _CeladonCityFisherText::
-	text "This is my trusted"
-	line "pal, POLIWRATH!"
+	text "Dit is mijn grote" ; "This is my trusted"
+	line "vriend POLIWRATH!" ; "pal, POLIWRATH!"
 
-	para "It evolved from"
-	line "POLIWHIRL when I"
-	cont "used WATER STONE!"
+	para "Een WATERSTEEN" ; "It evolved from"
+	line "evolueerde het" ; "POLIWHIRL when I"
+	cont "van een POLIWHIRL!" ; "used WATER STONE!"
 	done
 
 _CeladonCityPoliwrathText::
-	text "POLIWRATH: Ribi"
-	line "ribit!@"
+	text "POLIWRATH: Kwakwa" ; "POLIWRATH: Ribi"
+	line "kwaak!@" ; "ribit!@"
 	text_end
 
 _CeladonCityRocket1Text::
-	text "What are you"
-	line "staring at?"
+	text "Waar zit jij nu" ; "What are you"
+	line "naar te staren?" ; "staring at?"
 	done
 
 _CeladonCityRocket2Text::
-	text "Keep out of TEAM"
-	line "ROCKET's way!"
+	text "Blijf uit de weg" ; "Keep out of TEAM"
+	line "van TEAM ROCKET!" ; "ROCKET's way!"
 	done
 
 _CeladonCitySignText::
 	text "CELADON CITY" ; "CELADON CITY"
-	line "The City of"
-	cont "Rainbow Dreams"
+	line "De Stad van" ; "The City of"
+	cont "Regenboogdromen" ; "Rainbow Dreams"
 	done
 
 _CeladonCityGymSignText::
 	text "CELADON CITY" ; "CELADON CITY"
 	line "#MON GYM" ; "#MON GYM"
-	cont "LEADER: ERIKA"
+	cont "LEIDER: ERIKA" ; "LEADER: ERIKA"
 
-	para "The Nature-Loving"
-	line "Princess!"
+	para "De Prinses Die" ; "The Nature-Loving"
+	line "Natuur Liefhebt!" ; "Princess!"
 	done
 
 _CeladonCityMansionSignText::
-	text "CELADON MANSION"
+	text "CELADON-FLAT" ; "CELADON MANSION"
 	done
 
 _CeladonCityDeptStoreSignText::
-	text "Find what you"
-	line "need at CELADON"
-	cont "DEPT. STORE!"
+	text "Vind wat je nodig" ; "Find what you"
+	line "hebt in het" ; "need at CELADON"
+	cont "CELADON-WARENHUIS!" ; "DEPT. STORE!"
 	done
 
 _CeladonCityTrainerTips2Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "GUARD SPEC."
-	line "protects #MON"
-	cont "against SPECIAL"
-	cont "attacks such as"
-	cont "fire and water!"
+	para "STATWACHT" ; "GUARD SPEC."
+	line "beschermt #MON" ; "protects #MON"
+	cont "tegen SPECIALE" ; "against SPECIAL"
+	cont "aanvallen zoals" ; "attacks such as"
+	cont "vuur en water!" ; "fire and water!"
 
-	para "Get your items at"
-	line "CELADON DEPT."
-	cont "STORE!"
+	para "Koop nu je voor-" ; "Get your items at"
+	line "werpen in het" ; "CELADON DEPT."
+	cont "CELADON WARENHUIS!" ; "STORE!"
 	done
 
 _CeladonCityPrizeExchangeSignText::
-	text "Coins exchanged"
-	line "for prizes!"
-	cont "PRIZE EXCHANGE"
+	text "Ruil nu je munten" ; "Coins exchanged"
+	line "in voor prijzen!" ; "for prizes!"
+	cont "PRIJZENRUIL" ; "PRIZE EXCHANGE"
 	done
 
 _CeladonCityGameCornerSignText::
-	text "ROCKET GAME CORNER"
-	line "The playground"
-	cont "for grownups!"
+	text "ROCKET-SPELHOEK" ; "ROCKET GAME CORNER"
+	line "Dé speeltuin voor" ; "The playground"
+	cont "volwassenen!" ; "for grownups!"
 	done
 
 _CeladonCityTrainerTips1Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "X ACCURACY boosts"
-	line "the accuracy of"
-	cont "techniques!"
+	para "X-TREFFER verhoogt" ; "X ACCURACY boosts"
+	line "de precisie van" ; "the accuracy of"
+	cont "aanvallen!" ; "techniques!"
 
-	para "DIRE HIT jacks up"
-	line "the likelihood of"
-	cont "critical hits!"
+	para "SUPERAANVALLEN" ; "DIRE HIT jacks up"
+	line "maken voltreffers" ; "the likelihood of"
+	cont "zeer betrouwbaar!" ; "critical hits!"
 
-	para "Get your items at"
-	line "CELADON DEPT."
-	cont "STORE!"
+	para "Koop nu je voor-" ; "Get your items at"
+	line "werpen in het" ; "CELADON DEPT."
+	cont "CELADON WARENHUIS!" ; "STORE!"
 	done

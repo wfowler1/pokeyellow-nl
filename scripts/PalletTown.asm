@@ -300,7 +300,7 @@ IF DEF(_DEBUG)
 
 .Text:
 	text_decimal wWhichPewterGuy, 1, 3
-	text "bit"
+	text "bit" ; "bit"
 	done
 ELSE
 	text_far _PalletTownSignText

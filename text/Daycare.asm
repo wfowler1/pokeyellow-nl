@@ -1,97 +1,97 @@
 _DaycareGentlemanIntroText::
-	text "I run a DAYCARE."
-	line "Would you like me"
-	cont "to raise one of"
-	cont "your #MON?"
+	text "Ik run een DAGVER-" ; "I run a DAYCARE."
+	line "BLIJF. Zal ik een" ; "Would you like me"
+	cont "van je #MON" ; "to raise one of"
+	cont "opvoeden?" ; "your #MON?"
 	done
 
 _DaycareGentlemanWhichMonText::
-	text "Which #MON"
-	line "should I raise?"
+	text "Welke #MON" ; "Which #MON"
+	line "zal ik opvoeden?" ; "should I raise?"
 	prompt
 
 _DaycareGentlemanWillLookAfterMonText::
-	text "Fine, I'll look"
-	line "after @"
+	text "Prima, ik zal even" ; "Fine, I'll look"
+	line "op @" ; "after @"
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
 	text_start
-	cont "for a while."
+	cont "letten." ; "for a while."
 	prompt
 
 _DaycareGentlemanComeSeeMeInAWhileText::
-	text "Come see me in"
-	line "a while."
+	text "Kom over een" ; "Come see me in"
+	line "tijdje terug." ; "a while."
 	done
 
 _DaycareGentlemanMonHasGrownText::
-	text "Your @"
+	text "Jouw @" ; "Your @"
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
 	text_start
-	line "has grown a lot!"
+	line "is veel gegroeid!" ; "has grown a lot!"
 
-	para "By level, it's"
-	line "grown by @"
+	para "Het level is ge-" ; "By level, it's"
+	line "stegen met @" ; "grown by @"
 	text_decimal wDayCareNumLevelsGrown, 1, 3
-	text "!"
+	text "!" ; "!"
 
-	para "Aren't I great?"
+	para "Ik ben goed, he?" ; "Aren't I great?"
 	prompt
 
 _DaycareGentlemanOweMoneyText::
-	text "You owe me ¥@"
+	text "Ik krijg nog ¥@" ; "You owe me ¥@"
 	text_bcd wDayCareTotalCost, 2 | LEADING_ZEROES | LEFT_ALIGN
 	text_start
-	line "for the return"
-	cont "of this #MON."
+	line "van je voor" ; "for the return"
+	cont "deze #MON." ; "of this #MON."
 	done
 
 _DaycareGentlemanGotMonBackText::
-	text "<PLAYER> got"
+	text "<PLAYER> kreeg" ; "<PLAYER> got"
 	line "@"
 	text_ram wDayCareMonName
-	text " back!"
+	text " terug!" ; " back!"
 	done
 
 _DaycareGentlemanMonNeedsMoreTimeText::
-	text "Back already?"
-	line "Your @"
+	text "Alweer terug?" ; "Back already?"
+	line "Jouw @" ; "Your @"
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
 	text_start
-	cont "needs some more"
-	cont "time with me."
+	cont "heeft meer tijd" ; "needs some more"
+	cont "met mij nodig." ; "time with me."
 	prompt
 
 _DaycareGentlemanAllRightThenText::
-	text "All right then,"
+	text "Oké dan," ; "All right then,"
 	line "@"
 	text_end
 
 _DaycareGentlemanComeAgainText::
-	text "Come again."
+	text "Tot ziens." ; "Come again."
 	done
 
 _DaycareGentlemanNoRoomForMonText::
-	text "You have no room"
-	line "for this #MON!"
+	text "Je hebt geen ruim-" ; "You have no room"
+	line "te voor #MON!" ; "for this #MON!"
 	done
 
 _DaycareGentlemanOnlyHaveOneMonText::
-	text "You only have one"
-	line "#MON with you."
+	text "Je hebt maar één" ; "You only have one"
+	line "#MON bij je." ; "#MON with you."
 	done
 
 _DaycareGentlemanCantAcceptMonWithHMText::
-	text "I can't accept a"
-	line "#MON that"
-	cont "knows an HM move."
+	text "Ik kan geen #-" ; "I can't accept a"
+	line "MON aannemen die" ; "#MON that"
+	cont "een VM-aanval kan." ; "knows an HM move."
 	done
 
 _DaycareGentlemanHeresYourMonText::
-	text "Thank you! Here's"
-	line "your #MON!"
+	text "Bedankt! Hier is" ; "Thank you! Here's"
+	line "je #MON!" ; "your #MON!"
 	prompt
 
 _DaycareGentlemanNotEnoughMoneyText::
-	text "Hey, you don't"
-	line "have enough ¥!"
+	text "Hey, je hebt niet" ; "Hey, you don't"
+	line "genoeg ¥!" ; "have enough ¥!"
 	done

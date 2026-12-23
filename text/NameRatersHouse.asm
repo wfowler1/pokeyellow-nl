@@ -1,59 +1,59 @@
 _NameRatersHouseNameRaterWantMeToRateText::
-	text "Hello, hello!"
-	line "I am the official"
-	cont "NAME RATER!"
+	text "Hallo, hallo! Ik" ; "Hello, hello!"
+	line "ben de officiële" ; "I am the official"
+	cont "NAAM-BEOORDELER!" ; "NAME RATER!"
 
-	para "Want me to rate"
-	line "the nicknames of"
-	cont "your #MON?"
+	para "Wil je dat ik de" ; "Want me to rate"
+	line "bijnaam van een" ; "the nicknames of"
+	cont "#MON beoordeel?" ; "your #MON?"
 	done
 
 _NameRatersHouseNameRaterWhichPokemonText::
-	text "Which #MON"
-	line "should I look at?"
+	text "Welke #MON zal" ; "Which #MON"
+	line "ik naar kijken?" ; "should I look at?"
 	prompt
 
 _NameRatersHouseNameRaterGiveItANiceNameText::
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text ", is it?"
-	line "That is a decent"
-	cont "nickname!"
+	text ", hmm?" ; ", is it?"
+	line "Dat is een rede-" ; "That is a decent"
+	cont "lijke bijnaam!" ; "nickname!"
 
-	para "But, would you"
-	line "like me to give"
-	cont "it a nicer name?"
+	para "Maar, wil je dat" ; "But, would you"
+	line "ik je #MON een" ; "like me to give"
+	cont "betere naam geef?" ; "it a nicer name?"
 
-	para "How about it?"
+	para "Nou?" ; "How about it?"
 	done
 
 _NameRatersHouseNameRaterWhatShouldWeNameItText::
-	text "Fine! What should"
-	line "we name it?"
+	text "Akkoord! Wat moet" ; "Fine! What should"
+	line "het worden?" ; "we name it?"
 	prompt
 
 _NameRatersHouseNameRaterPokemonHasBeenRenamedText::
-	text "OK! This #MON"
-	line "has been renamed"
+	text "Oké! Deze #MON" ; "OK! This #MON"
+	line "heet vanaf nu" ; "has been renamed"
 	cont "@"
 	text_ram wBuffer ; MaxLength MaxPokemonNameLength
 	text "!" ; "!"
 
-	para "That's a better"
-	line "name than before!"
+	para "Dat is een betere" ; "That's a better"
+	line "naam dan het was!" ; "name than before!"
 	done
 
 _NameRatersHouseNameRaterComeAnyTimeYouLikeText::
-	text "Fine! Come any-"
-	line "time you like!"
+	text "Akkoord! Kom voor-" ; "Fine! Come any-"
+	line "al nog eens terug!" ; "time you like!"
 	done
 
 _NameRatersHouseNameRaterATrulyImpeccableNameText::
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text ", is it?"
-	line "That is a truly"
-	cont "impeccable name!"
+	text ", hmm?" ; ", is it?"
+	line "Dat is echt een" ; "That is a truly"
+	cont "geweldige naam!" ; "impeccable name!"
 
-	para "Take good care of"
+	para "Zorg goed voor" ; "Take good care of"
 	line "@"
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
 	text "!" ; "!"

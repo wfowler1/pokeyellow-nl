@@ -580,7 +580,7 @@ GBPrinter_UpdateStatusMessage:
 	ret
 
 .PressBToCancel:
-	db "Press B to Cancel@"
+	db "Stoppen met B@" ; "Press B to Cancel@"
 
 .PrinterStatusMessages:
 	dw .Blank
@@ -597,36 +597,36 @@ GBPrinter_UpdateStatusMessage:
 	db   "@"
 .CheckingLink:
 	db   ""
-	next " CHECKING LINK...@"
+	next "LINK CHECKEN...@" ; " CHECKING LINK...@"
 .Transmitting:
 	db   ""
-	next "  TRANSMITTING...@"
+	next "VERZENDEN...@" ; "  TRANSMITTING...@"
 .Printing:
 	db   ""
-	next "    PRINTING...@"
+	next "PRINTEN...@" ; "    PRINTING...@"
 .Error1:
-	db   " Printer Error 1"
+	db   "Drukker Fout 1" ; " Printer Error 1"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Bekijk handleiding" ; "Check the Game Boy"
+	next "Game Boy Printer.@" ; "Printer Manual.@"
 .Error2:
-	db   " Printer Error 2"
+	db   "Drukker Fout 2" ; " Printer Error 2"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Bekijk handleiding" ; "Check the Game Boy"
+	next "Game Boy Printer.@" ; "Printer Manual.@"
 .Error3:
-	db   " Printer Error 3"
+	db   "Drukker Fout 3" ; " Printer Error 3"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Bekijk handleiding" ; "Check the Game Boy"
+	next "Game Boy Printer.@" ; "Printer Manual.@"
 .Error4:
-	db   " Printer Error 4"
+	db   "Drukker Fout 4" ; " Printer Error 4"
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual.@"
+	next "Bekijk handleiding" ; "Check the Game Boy"
+	next "Game Boy Printer.@" ; "Printer Manual.@"
 .WrongDevice:
-	db   "This is not the"
-	next "Game Boy Printer!@"
+	db   "Dit is niet de" ; "This is not the"
+	next "Game Boy Printer!@" ; "Game Boy Printer!@"
 
 Printer_PrepareSurfingMinigameHighScoreTileMap::
 	call GBPalWhiteOutWithDelay3
@@ -725,11 +725,11 @@ INCBIN "gfx/surfing_pikachu/high_score_1.tilemap"
 INCBIN "gfx/surfing_pikachu/high_score_2.tilemap"
 
 .PikachusBeachString:
-	db "Pikachu's Beach@"
+	db "Pikachu's Strand@" ; "Pikachu's Beach@"
 .HiScoreString:
-	db "'s Hi-Score@"
+	db "'s Hi-Score@" ; "'s Hi-Score@"
 .PointsString:
-	db "Points@"
+	db "Punten@" ; "Points@"
 
 Diploma_Surfing_CopyBox:
 .y
@@ -809,8 +809,8 @@ PrintPCBox_DrawPage1:
 	call PrintPCBox_PlaceBoxMonInfo
 	ret
 
-.PokemonListString: db "POKéMON LIST@"
-.BoxString: db "BOX@"
+.PokemonListString: db "#MON-LIJST@" ; "POKéMON LIST@"
+.BoxString: db "BOX@" ; "BOX@"
 
 PrintPCBox_DrawPage2:
 	call ClearScreen
@@ -976,4 +976,4 @@ PrintPCBox_PlaceHorizontalLines:
 	ret
 
 .HorizontalLineString:
-	db "----------@"
+	db "----------@" ; "----------@"

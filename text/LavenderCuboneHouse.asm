@@ -3,23 +3,23 @@ _LavenderCuboneHouseCuboneText::
 	text_end
 
 _LavenderCuboneHouseBrunetteGirlPoorCubonesMotherText::
-	text "I hate those"
-	line "horrible ROCKETs!"
+	text "Ik haat niets zo" ; "I hate those"
+	line "erg als ROCKETs!" ; "horrible ROCKETs!"
 
-	para "That poor CUBONE's"
-	line "mother..."
+	para "Die arme moeder" ; "That poor CUBONE's"
+	line "van CUBONE..." ; "mother..."
 
-	para "It was killed"
-	line "trying to escape"
-	cont "from TEAM ROCKET!"
+	para "Ze werd vermoord" ; "It was killed"
+	line "toen ze van hun" ; "trying to escape"
+	cont "wilde ontsnappen!" ; "from TEAM ROCKET!"
 	done
 
 _LavenderCuboneHouseBrunetteGirlGhostIsGoneText::
-	text "The GHOST of"
-	line "#MON TOWER is"
-	cont "gone!"
+	text "De GEEST van" ; "The GHOST of"
+	line "de #MONTOREN" ; "#MON TOWER is"
+	cont "is verdwenen!" ; "gone!"
 
-	para "Someone must have"
-	line "soothed its"
-	cont "restless soul!"
+	para "Iemand moet die" ; "Someone must have"
+	line "arme ziel rust" ; "soothed its"
+	cont "hebben gegeven!" ; "restless soul!"
 	done

@@ -1,39 +1,39 @@
 _PokemonMansionB1FBurglarBattleText::
-	text "Uh-oh. Where am"
-	line "I now?"
+	text "Oh-oh. Waar ben ik" ; "Uh-oh. Where am"
+	line "nu dan weer?" ; "I now?"
 	done
 
 _PokemonMansionB1FBurglarEndBattleText::
-	text "Awooh!"
+	text "Awoo!" ; "Awooh!"
 	prompt
 
 _PokemonMansionB1FBurglarAfterBattleText::
-	text "You can find stuff"
-	line "lying around."
+	text "Er liggen hier" ; "You can find stuff"
+	line "overal dingen." ; "lying around."
 	done
 
 _PokemonMansionB1FScientistBattleText::
-	text "This place is"
-	line "ideal for a lab."
+	text "Deze plek is ide-" ; "This place is"
+	line "aal voor een lab." ; "ideal for a lab."
 	done
 
 _PokemonMansionB1FScientistEndBattleText::
-	text "What"
-	line "was that for?"
+	text "Waar was dat" ; "What"
+	line "voor nodig?" ; "was that for?"
 	prompt
 
 _PokemonMansionB1FScientistAfterBattleText::
-	text "I like it here!"
-	line "It's conducive to"
-	cont "my studies!"
+	text "Ik vind het hier" ; "I like it here!"
+	line "leuk! Het helpt" ; "It's conducive to"
+	cont "met mijn studies!" ; "my studies!"
 	done
 
 _PokemonMansionB1FDiaryText::
-	text "Diary; Sept. 1"
-	line "MEWTWO is far too"
-	cont "powerful."
+	text "Dagboek: 1 sept." ; "Diary; Sept. 1"
+	line "MEWTWO is veel te" ; "MEWTWO is far too"
+	cont "sterk." ; "powerful."
 
-	para "We have failed to"
-	line "curb its vicious"
-	cont "tendencies..."
+	para "We konden de ge-" ; "We have failed to"
+	line "welddadige aanleg" ; "curb its vicious"
+	cont "niet intomen..." ; "tendencies..."
 	done

@@ -4,111 +4,117 @@ _SSAnneB1FRoomsMachokeText::
 	text_end
 
 _SSAnneB1FRoomsSailor1BattleText::
-	text "You know what they"
-	line "say about sailors"
-	cont "and fighting!"
+	text "Je weet wat ze" ; "You know what they"
+	line "zeggen over" ; "say about sailors"
+	cont "matrozen en" ; "and fighting!"
+	cont "vechten!"
 	done
 
 _SSAnneB1FRoomsSailor1EndBattleText::
-	text "Right!"
-	line "Good fight, mate!"
+	text "Juist! Goed" ; "Right!"
+	line "gevecht, maat!" ; "Good fight, mate!"
 	prompt
 
 _SSAnneB1FRoomsSailor1AfterBattleText::
-	text "Haha! Want to be"
-	line "a sailor, mate?"
+	text "Haha! Wil je een" ; "Haha! Want to be"
+	line "matroos worden," ; "a sailor, mate?"
+	cont "maat?"
 	done
 
 _SSAnneB1FRoomsSailor2BattleText::
-	text "My sailor's pride"
-	line "is at stake!"
+	text "Mijn trots als" ; "My sailor's pride"
+	line "matroos staat op" ; "is at stake!"
+	cont "het spel!"
 	done
 
 _SSAnneB1FRoomsSailor2EndBattleText::
-	text "Your"
-	line "spirit sank me!"
+	text "Je energie deed" ; "Your"
+	line "me zinken!" ; "spirit sank me!"
 	prompt
 
 _SSAnneB1FRoomsSailor2AfterBattleText::
-	text "Did you see the"
-	line "FISHING GURU in"
-	cont "VERMILION CITY?"
+	text "Heb je de" ; "Did you see the"
+	line "VISGOEROE in" ; "FISHING GURU in"
+	cont "VERMILION CITY" ; "VERMILION CITY?"
+	cont "ontmoet?"
 	done
 
 _SSAnneB1FRoomsSailor3BattleText::
-	text "Us sailors have"
-	line "#MON too!"
+	text "Wij matrozen heb-" ; "Us sailors have"
+	line "ben ook #MON!" ; "#MON too!"
 	done
 
 _SSAnneB1FRoomsSailor3EndBattleText::
-	text "OK, "
-	line "you're not bad."
+	text "Oké, je bent" ; "OK, "
+	line "niet slecht." ; "you're not bad."
 	prompt
 
 _SSAnneB1FRoomsSailor3AfterBattleText::
-	text "We caught all our"
-	line "#MON while"
-	cont "out at sea!"
+	text "We vingen al onze" ; "We caught all our"
+	line "#MON toen we" ; "#MON while"
+	cont "op zee waren!" ; "out at sea!"
 	done
 
 _SSAnneB1FRoomsSailor4BattleText::
-	text "I like feisty"
-	line "kids like you!@"
+	text "Ik hou van pittige" ; "I like feisty"
+	line "koters als jij!@" ; "kids like you!@"
 	text_end
 
 _SSAnneB1FRoomsSailor4EndBattleText::
 	text "Argh!" ; "Argh!"
-	line "Lost it!"
+	line "Verloren!" ; "Lost it!"
 	prompt
 
 _SSAnneB1FRoomsSailor4AfterBattleText::
-	text "Sea #MON live"
-	line "in deep water."
-	cont "You'll need a ROD!"
+	text "Zee-#MON leven" ; "Sea #MON live"
+	line "diep in 't water." ; "in deep water."
+	cont "Je hebt een" ; "You'll need a ROD!"
+	cont "HENGEL nodig!"
 	done
 
 _SSAnneB1FRoomsSailor5BattleText::
-	text "Matey, you're"
-	line "walking the plank"
-	cont "if you lose!"
+	text "Maatje, je loopt" ; "Matey, you're"
+	line "over de plank als" ; "walking the plank"
+	cont "je verliest!" ; "if you lose!"
 	done
 
 _SSAnneB1FRoomsSailor5EndBattleText::
-	text "Argh!"
-	line "Beaten by a kid!"
+	text "Argh! Verslagen" ; "Argh!"
+	line "door een kind!" ; "Beaten by a kid!"
 	prompt
 
 _SSAnneB1FRoomsSailor5AfterBattleText::
-	text "Jellyfish some-"
-	line "times drift into"
-	cont "the ship."
+	text "Kwallen drijven" ; "Jellyfish some-"
+	line "soms het schip" ; "times drift into"
+	cont "binnen." ; "the ship."
 	done
 
 _SSAnneB1FRoomsFisherBattleText::
-	text "Hello stranger!"
-	line "Stop and chat!"
+	text "Dag vreemdeling!" ; "Hello stranger!"
+	line "Kom babbelen!" ; "Stop and chat!"
 
-	para "All my #MON"
-	line "are from the sea!"
+	para "Al mijn #MON" ; "All my #MON"
+	line "komen uit de zee!" ; "are from the sea!"
 	done
 
 _SSAnneB1FRoomsFisherEndBattleText::
-	text "Darn!"
-	line "I let that one"
-	cont "get away!"
+	text "Verdorie! Ik" ; "Darn!"
+	line "liet die" ; "I let that one"
+	cont "ontsnappen!" ; "get away!"
 	prompt
 
 _SSAnneB1FRoomsFisherAfterBattleText::
-	text "I was going to"
-	line "make you my"
-	cont "assistant too!"
+	text "Ik was van plan" ; "I was going to"
+	line "om je mijn assis-" ; "make you my"
+	cont "tent te maken!" ; "assistant too!"
 	done
 
 _SSAnneB1FRoomsSuperNerdText::
-	text "My buddy, MACHOKE,"
-	line "is super strong!"
+	text "Mijn maat MACHOKE" ; "My buddy, MACHOKE,"
+	line "is supersterk!" ; "is super strong!"
 
-	para "He has enough"
-	line "STRENGTH to move"
-	cont "big rocks!"
+	para "Hij heeft genoeg" ; "He has enough"
+	line "KRACHT om grote" ; "STRENGTH to move"
+	cont "stenen te ver-" ; "big rocks!"
+	cont "plaatsen!"
 	done

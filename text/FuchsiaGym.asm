@@ -1,221 +1,221 @@
 _FuchsiaGymKogaBeforeBattleText::
-	text "KOGA: Fwahahaha!"
+	text "KOGA: Fwahahaha!" ; "KOGA: Fwahahaha!"
 
-	para "A mere child like"
-	line "you dares to"
-	cont "challenge me?"
+	para "Een klein kind als" ; "A mere child like"
+	line "jij durft mij uit" ; "you dares to"
+	cont "te dagen?" ; "challenge me?"
 
-	para "Very well, I"
-	line "shall show you"
-	cont "true terror as a"
-	cont "ninja master!"
+	para "Prima, ik zal je" ; "Very well, I"
+	line "als ninjameester" ; "shall show you"
+	cont "ware angst" ; "true terror as a"
+	cont "inboezemen!" ; "ninja master!"
 
-	para "You shall feel"
-	line "the despair of"
-	cont "poison and sleep"
-	cont "techniques!"
+	para "Je zult de wanhoop" ; "You shall feel"
+	line "voelen van gif-" ; "the despair of"
+	cont "en slaap-" ; "poison and sleep"
+	cont "technieken!" ; "techniques!"
 	done
 
 _FuchsiaGymKogaReceivedSoulBadgeText::
-	text "Humph!"
-	line "You have proven"
-	cont "your worth!"
+	text "Humf!" ; "Humph!"
+	line "Je hebt je waar-" ; "You have proven"
+	cont "digheid bewezen!" ; "your worth!"
 
-	para "Here! Take the"
-	line "SOULBADGE!"
+	para "Hier, neem de" ; "Here! Take the"
+	line "ZIELBADGE!" ; "SOULBADGE!"
 	prompt
 
 _FuchsiaGymKogaPostBattleAdviceText::
-	text "When afflicted by"
-	line "TOXIC, #MON"
-	cont "suffer more and"
-	cont "more as battle"
-	cont "progresses!"
+	text "Wanneer #MON" ; "When afflicted by"
+	line "door VERGIFTIG" ; "TOXIC, #MON"
+	cont "worden geraakt," ; "suffer more and"
+	cont "lijden ze hoe" ; "more as battle"
+	cont "langer hoe erger!" ; "progresses!"
 
-	para "It will surely"
-	line "terrorize foes!"
+	para "Het jaagt vijanden" ; "It will surely"
+	line "zeker schrik aan!" ; "terrorize foes!"
 	done
 
 _FuchsiaGymKogaSoulBadgeInfoText::
-	text "Now that you have"
-	line "the SOULBADGE,"
-	cont "the DEFENSE of"
-	cont "your #MON"
-	cont "increases!"
+	text "Nu je de ZIELBADGE" ; "Now that you have"
+	line "hebt, wordt" ; "the SOULBADGE,"
+	cont "de AFWEER van" ; "the DEFENSE of"
+	cont "je #MON" ; "your #MON"
+	cont "sterker!" ; "increases!"
 
-	para "It also lets you"
-	line "SURF outside of"
-	cont "battle!"
+	para "Het laat je ook" ; "It also lets you"
+	line "SURFEN buiten" ; "SURF outside of"
+	cont "gevechten!" ; "battle!"
 
-	para "Ah! Take this"
-	line "too!"
+	para "Ah! Neem dit ook" ; "Ah! Take this"
+	line "mee!" ; "too!"
 	done
 
 _FuchsiaGymKogaReceivedTM06Text::
-	text "<PLAYER> received"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _FuchsiaGymKogaTM06ExplanationText::
 	text_start
-	para "TM06 contains"
-	line "TOXIC!"
+	para "TM06 bevat" ; "TM06 contains"
+	line "VERGIFTIG!" ; "TOXIC!"
 
-	para "It is a secret"
-	line "technique over"
-	cont "400 years old!"
+	para "Het is een geheime" ; "It is a secret"
+	line "techniek van meer" ; "technique over"
+	cont "dan 400 jaar oud!" ; "400 years old!"
 	done
 
 _FuchsiaGymKogaTM06NoRoomText::
-	text "Make space for"
-	line "this, child!"
+	text "Maak ruimte hier-" ; "Make space for"
+	line "voor, kind!" ; "this, child!"
 	done
 
 _FuchsiaGymRocker1BattleText::
-	text "Strength isn't"
-	line "the key for"
-	cont "#MON!"
+	text "Kracht is niet de" ; "Strength isn't"
+	line "sleutel voor" ; "the key for"
+	cont "#MON!" ; "#MON!"
 
-	para "It's strategy!"
+	para "Dat is strategie!" ; "It's strategy!"
 
-	para "I'll show you how"
-	line "strategy can beat"
-	cont "brute strength!"
+	para "Ik laat zien hoe" ; "I'll show you how"
+	line "strategie brute" ; "strategy can beat"
+	cont "kracht verslaat!" ; "brute strength!"
 	done
 
 _FuchsiaGymRocker1EndBattleText::
-	text "What?"
-	line "Extraordinary!"
+	text "Wat?" ; "What?"
+	line "Uitzonderlijk!" ; "Extraordinary!"
 	prompt
 
 _FuchsiaGymRocker1AfterBattleText::
-	text "So, you mix brawn"
-	line "with brains?"
-	cont "Good strategy!"
+	text "Zo, jij mixt ver-" ; "So, you mix brawn"
+	line "stand met kracht?" ; "with brains?"
+	cont "Goede strategie!" ; "Good strategy!"
 	done
 
 _FuchsiaGymRocker2BattleText::
-	text "I wanted to become"
-	line "a ninja, so I"
-	cont "joined this GYM!"
+	text "Ik wilde een ninja" ; "I wanted to become"
+	line "worden, dus ging" ; "a ninja, so I"
+	cont "ik bij deze GYM!" ; "joined this GYM!"
 	done
 
 _FuchsiaGymRocker2EndBattleText::
-	text "I'm done"
-	line "for!"
+	text "Ik ben er" ; "I'm done"
+	line "geweest!" ; "for!"
 	prompt
 
 _FuchsiaGymRocker2AfterBattleText::
-	text "I will keep on"
-	line "training under"
-	cont "KOGA, my ninja"
-	cont "master!"
+	text "Ik zal blijven" ; "I will keep on"
+	line "trainen onder" ; "training under"
+	cont "KOGA, mijn ninja-" ; "KOGA, my ninja"
+	cont "meester!" ; "master!"
 	done
 
 _FuchsiaGymRocker3BattleText::
-	text "Let's see you"
-	line "beat my special"
-	cont "techniques!"
+	text "Zie mijn speciale" ; "Let's see you"
+	line "technieken maar" ; "beat my special"
+	cont "te verslaan!" ; "techniques!"
 	done
 
 _FuchsiaGymRocker3EndBattleText::
-	text "You"
-	line "had me fooled!"
+	text "Ik ben er" ; "You"
+	line "ingetrapt!" ; "had me fooled!"
 	prompt
 
 _FuchsiaGymRocker3AfterBattleText::
-	text "I like poison and"
-	line "sleep techniques,"
-	cont "as they linger"
-	cont "after battle!"
+	text "Ik hou van gif- en" ; "I like poison and"
+	line "slaaptechnieken," ; "sleep techniques,"
+	cont "die na gevechten" ; "as they linger"
+	cont "blijven hangen!" ; "after battle!"
 	done
 
 _FuchsiaGymRocker4BattleText::
-	text "Stop right there!"
+	text "Staan blijven!" ; "Stop right there!"
 
-	para "Our invisible"
-	line "walls have you"
-	cont "frustrated?"
+	para "Gefrustreerd door" ; "Our invisible"
+	line "onze onzichtbare" ; "walls have you"
+	cont "muren?" ; "frustrated?"
 	done
 
 _FuchsiaGymRocker4EndBattleText::
-	text "Whoa!"
-	line "He's got it!"
+	text "Wow!" ; "Whoa!"
+	line "Hij heeft het!" ; "He's got it!"
 	prompt
 
 _FuchsiaGymRocker4AfterBattleText::
-	text "You impressed me!"
-	line "Here's a hint!"
+	text "Je maakt indruk!" ; "You impressed me!"
+	line "Hier is een hint!" ; "Here's a hint!"
 
-	para "Look very closely"
-	line "for gaps in the"
-	cont "invisible walls!"
+	para "Kijk goed naar" ; "Look very closely"
+	line "gaten in de on-" ; "for gaps in the"
+	cont "zichtbare muren!" ; "invisible walls!"
 	done
 
 _FuchsiaGymRocker5BattleText::
-	text "I also study the"
-	line "way of the ninja"
-	cont "with master KOGA!"
+	text "Ik volg ook het" ; "I also study the"
+	line "pad van de ninja" ; "way of the ninja"
+	cont "met meester KOGA." ; "with master KOGA!"
 
-	para "Ninja have a long"
-	line "history of using"
-	cont "animals!"
+	para "Historisch maakten" ; "Ninja have a long"
+	line "ninja's gebruik" ; "history of using"
+	cont "van dieren!" ; "animals!"
 	done
 
 _FuchsiaGymRocker5EndBattleText::
-	text "Awoo!"
+	text "Awoo!" ; "Awoo!"
 	prompt
 
 _FuchsiaGymRocker5AfterBattleText::
-	text "I still have much"
-	line "to learn!"
+	text "Ik heb nog veel" ; "I still have much"
+	line "te leren!" ; "to learn!"
 	done
 
 _FuchsiaGymRocker6BattleText::
-	text "Master KOGA comes"
-	line "from a long line"
-	cont "of ninjas!"
+	text "Meester KOGA komt" ; "Master KOGA comes"
+	line "uit een lange" ; "from a long line"
+	cont "lijn ninja's!" ; "of ninjas!"
 
-	para "What did you"
-	line "descend from?"
+	para "Waarvan stam jij" ; "What did you"
+	line "af?" ; "descend from?"
 	done
 
 _FuchsiaGymRocker6EndBattleText::
-	text "Dropped"
-	line "my balls!"
+	text "Heb m'n ballen" ; "Dropped"
+	line "laten vallen!" ; "my balls!"
 	prompt
 
 _FuchsiaGymRocker6AfterBattleText::
-	text "Where there is"
-	line "light, there is"
-	cont "shadow!"
+	text "Waar er licht" ; "Where there is"
+	line "is, is er ook" ; "light, there is"
+	cont "schaduw!" ; "shadow!"
 
-	para "Light and shadow!"
-	line "Which do you"
-	cont "choose?"
+	para "Licht en schaduw!" ; "Light and shadow!"
+	line "Welke kies" ; "Which do you"
+	cont "jij?" ; "choose?"
 	done
 
 _FuchsiaGymGymGuideChampInMakingText::
-	text "Yo! Champ in"
-	line "making!"
+	text "Yo! Kampioen" ; "Yo! Champ in"
+	line "in wording!" ; "making!"
 
-	para "FUCHSIA GYM is"
-	line "riddled with"
-	cont "invisible walls!"
+	para "FUCHSIA-GYM zit" ; "FUCHSIA GYM is"
+	line "vol met onzicht-" ; "riddled with"
+	cont "bare muren!" ; "invisible walls!"
 
-	para "KOGA might appear"
-	line "close, but he's"
-	cont "blocked off!"
+	para "KOGA lijkt dicht-" ; "KOGA might appear"
+	line "bij, maar hij is" ; "close, but he's"
+	cont "afgeschermd!" ; "blocked off!"
 
-	para "You have to find"
-	line "gaps in the walls"
-	cont "to reach him!"
+	para "Je bereikt hem" ; "You have to find"
+	line "door gaten in de" ; "gaps in the walls"
+	cont "muur te vinden!" ; "to reach him!"
 	done
 
 _FuchsiaGymGymGuideBeatKogaText::
-	text "It's amazing how"
-	line "ninja can terrify"
-	cont "even now!"
+	text "Verbazend hoe" ; "It's amazing how"
+	line "ninja's nu nog" ; "ninja can terrify"
+	cont "angst aanjagen!" ; "even now!"
 	done

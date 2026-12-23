@@ -1,104 +1,105 @@
 _Route6CooltrainerM1BattleText::
-	text "I'm doing this"
-	line "out of love."
-	cont "Leave me alone!"
+	text "Ik doe dit uit" ; "I'm doing this"
+	line "liefde. Laat me" ; "out of love."
+	cont "met rust!" ; "Leave me alone!"
 	done
 
 _Route6CooltrainerM1EndBattleText::
-	text "No,"
-	line "this can't be..."
+	text "Nee," ; "No,"
+	line "dit kan niet..." ; "this can't be..."
 	prompt
 
 _Route6CooltrainerM1AfterBattleText::
-	text "My love will leave"
-	line "me in disgust."
+	text "Mijn schatje walgt" ; "My love will leave"
+	line "straks van me." ; "me in disgust."
 	done
 
 _Route6CooltrainerF1BattleText::
-	text "I'm training for"
-	line "my love. Don't"
-	cont "bother me!"
+	text "Ik train voor mijn" ; "I'm training for"
+	line "schatje. Laat me" ; "my love. Don't"
+	cont "met rust!" ; "bother me!"
 	done
 
 _Route6CooltrainerF1EndBattleText::
-	text "My"
-	line "textbook never..."
+	text "Mijn" ; "My"
+	line "boek zei nooit..." ; "textbook never..."
 	prompt
 
 _Route6CooltrainerF1AfterBattleText::
-	text "Now I understand,"
-	line "#MON isn't"
-	cont "about calculated"
-	cont "numbers."
+	text "Ik snap nu dat" ; "Now I understand,"
+	line "#MON niet" ; "#MON isn't"
+	cont "alleen maar om de" ; "about calculated"
+	cont "cijfers draait." ; "numbers."
 	done
 
 _Route6Youngster1BattleText::
-	text "There aren't many"
-	line "bugs out here."
+	text "Er zitten hier" ; "There aren't many"
+	line "weinig insecten." ; "bugs out here."
 	done
 
 _Route6Youngster1EndBattleText::
-	text "No!"
-	line "You're kidding!"
+	text "Nee!" ; "No!"
+	line "Wat een grap!" ; "You're kidding!"
 	prompt
 
 _Route6Youngster1AfterBattleText::
-	text "I like bugs, so"
-	line "I'm going back to"
-	cont "VIRIDIAN FOREST."
+	text "Ik houd van" ; "I like bugs, so"
+	line "insecten, dus ga" ; "I'm going back to"
+	cont "terug naar" ; "VIRIDIAN FOREST."
+	cont "VIRIDIAN-WOUD."
 	done
 
 _Route6CooltrainerM2BattleText::
-	text "Huh? You want"
-	line "to talk to me?"
+	text "Huh? Wil je met" ; "Huh? You want"
+	line "mij praten?" ; "to talk to me?"
 	done
 
 _Route6CooltrainerM2EndBattleText::
-	text "I"
-	line "didn't start it!"
+	text "Ik" ; "I"
+	line "begon niet!" ; "didn't start it!"
 	prompt
 
 _Route6CooltrainerM2AfterBattleText::
-	text "I should carry"
-	line "more #MON with"
-	cont "me for safety."
+	text "Had ik maar meer" ; "I should carry"
+	line "#MON bij me" ; "more #MON with"
+	cont "ter bescherming." ; "me for safety."
 	done
 
 _Route6CooltrainerF2BattleText::
-	text "Me? Well, OK."
-	line "I'll play!"
+	text "Ik? Nou, oké. Ik" ; "Me? Well, OK."
+	line "wil wel spelen!" ; "I'll play!"
 	done
 
 _Route6CooltrainerF2EndBattleText::
-	text "Just"
-	line "didn't work!"
+	text "Helaas" ; "Just"
+	line "niet gelukt!" ; "didn't work!"
 	prompt
 
 _Route6CooltrainerF2AfterBattleText::
-	text "I want to get"
-	line "stronger! What's"
-	cont "your secret?"
+	text "Ik wil sterker" ; "I want to get"
+	line "worden! Wat is" ; "stronger! What's"
+	cont "jouw geheim?" ; "your secret?"
 	done
 
 _Route6Youngster2BattleText::
-	text "I've never seen"
-	line "you around!"
-	cont "Are you good?"
+	text "Jou zag ik niet" ; "I've never seen"
+	line "eerder hier! Ben" ; "you around!"
+	cont "je goed?" ; "Are you good?"
 	done
 
 _Route6Youngster2EndBattleText::
-	text "You"
-	line "are too good!"
+	text "Jij" ; "You"
+	line "bent te goed!" ; "are too good!"
 	prompt
 
 _Route6Youngster2AfterBattleText::
-	text "Are my #MON"
-	line "weak? Or, am I"
-	cont "just bad?"
+	text "Zijn mijn #MON" ; "Are my #MON"
+	line "zwak? Of ben ik" ; "weak? Or, am I"
+	cont "gewoon slecht?" ; "just bad?"
 	done
 
 _Route6UndergroundPathSignText::
-	text "UNDERGROUND PATH"
-	line "CERULEAN CITY -"
-	cont "VERMILION CITY"
+	text "ONDERGRONDS PAD" ; "UNDERGROUND PATH"
+	line "CERULEAN CITY -" ; "CERULEAN CITY -"
+	cont "VERMILION CITY" ; "VERMILION CITY"
 	done

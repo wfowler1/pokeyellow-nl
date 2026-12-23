@@ -336,20 +336,20 @@ DrawPokedexVerticalLine:
 	ret
 
 PokedexSeenText:
-	db "SEEN@"
+	db "GEZIEN@" ; "SEEN@"
 
 PokedexOwnText:
-	db "OWN@"
+	db "BEZIT@" ; "OWN@"
 
 PokedexContentsText:
-	db "CONTENTS@"
+	db "INHOUD@" ; "CONTENTS@"
 
 PokedexMenuItemsText:
-	db   "DATA"
-	next "CRY"
-	next "AREA"
-	next "PRNT"
-	next "QUIT@"
+	db   "DATA" ; "DATA"
+	next "GIL" ; "CRY"
+	next "GBD" ; "AREA"
+	next "PRNT" ; "PRNT"
+	next "SLUIT@" ; "QUIT@"
 
 Pokedex_PlacePokemonList:
 	xor a
@@ -400,7 +400,7 @@ Pokedex_PlacePokemonList:
 	ld de, .dashedLine ; print a dashed line in place of the name if the player hasn't seen the pokemon
 	jr .skipGettingName
 .dashedLine ; for unseen pokemon in the list
-	db "----------@"
+	db "----------@" ; "----------@"
 .getPokemonName
 	call PokedexToIndex
 	call GetMonName
@@ -481,12 +481,12 @@ ShowPokedexDataInternal:
 	ret
 
 HeightWeightText:
-	db   "HT  ?′??″"
-	next "WT   ???lb@"
+	db   "HT  ?′??″" ; "HT  ?′??″"
+	next "WT   ???lb@" ; "WT   ???lb@"
 
 ; leftover from JPN Pokedex, where species have the suffix "Pokemon"
 PokeText: ; unreferenced
-	db "#@"
+	db "#@" ; "#@"
 
 ; horizontal line that divides the pokedex text description from the rest of the data
 PokedexDataDividerLine:

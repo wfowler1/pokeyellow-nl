@@ -1,42 +1,42 @@
 _LoreleisRoomLoreleiBeforeBattleText::
-	text "Welcome to"
-	line "#MON LEAGUE!"
+	text "Welkom bij de" ; "Welcome to"
+	line "#MON-LEAGUE!" ; "#MON LEAGUE!"
 
-	para "I am LORELEI of"
-	line "the ELITE FOUR!"
+	para "Ik ben LORELEI van" ; "I am LORELEI of"
+	line "de ELITE FOUR!" ; "the ELITE FOUR!"
 
-	para "No one can best"
-	line "me when it comes"
-	cont "to icy #MON!"
+	para "Niemand kan mij" ; "No one can best"
+	line "en mijn ijs-" ; "me when it comes"
+	cont "#MON verslaan!" ; "to icy #MON!"
 
-	para "Freezing moves"
-	line "are powerful!"
+	para "Bevries-aanvallen" ; "Freezing moves"
+	line "zijn erg sterk!" ; "are powerful!"
 
-	para "Your #MON will"
-	line "be at my mercy"
-	cont "when they are"
-	cont "frozen solid!"
+	para "Je #MON zullen" ; "Your #MON will"
+	line "om genade smeken" ; "be at my mercy"
+	cont "als ze muurvast" ; "when they are"
+	cont "bevroren zijn!" ; "frozen solid!"
 
-	para "Hahaha!"
-	line "Are you ready?"
+	para "Hahaha!" ; "Hahaha!"
+	line "Zullen we?" ; "Are you ready?"
 	done
 
 _LoreleisRoomLoreleiEndBattleText::
-	text "How"
-	line "dare you!"
+	text "Hoe" ; "How"
+	line "durf je!" ; "dare you!"
 	prompt
 
 _LoreleisRoomLoreleiAfterBattleText::
-	text "You're better"
-	line "than I thought!"
-	cont "Go on ahead!"
+	text "Je bent beter dan" ; "You're better"
+	line "ik dacht!" ; "than I thought!"
+	cont "Ga maar door!" ; "Go on ahead!"
 
-	para "You only got a"
-	line "taste of #MON"
-	cont "LEAGUE power!"
+	para "Dit was slechts 'n" ; "You only got a"
+	line "voorproefje van" ; "taste of #MON"
+	cont "de #MON-LEAGUE!" ; "LEAGUE power!"
 	done
 
 _LoreleisRoomLoreleiDontRunAwayText::
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "Iemands stem:" ; "Someone's voice:"
+	line "Niet wegrennen!" ; "Don't run away!"
 	done

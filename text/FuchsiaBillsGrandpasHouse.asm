@@ -1,27 +1,27 @@
 _FuchsiaBillsGrandpasHouseMiddleAgedWomanText::
-	text "SAFARI ZONE's"
-	line "WARDEN is old,"
-	cont "but still active!"
+	text "De SAFARIZONE-" ; "SAFARI ZONE's"
+	line "OPZICHTER is oud," ; "WARDEN is old,"
+	cont "maar nog actief!" ; "but still active!"
 
-	para "All his teeth are"
-	line "false, though."
+	para "Maar al zijn" ; "All his teeth are"
+	line "tanden zijn nep." ; "false, though."
 	done
 
 _FuchsiaBillsGrandpasHouseBillsGrandpaText::
-	text "Hmm? You've met"
-	line "BILL?"
+	text "Hmm? Je hebt BILL" ; "Hmm? You've met"
+	line "ontmoet?" ; "BILL?"
 
-	para "He's my grandson!"
+	para "Mijn kleinzoon!" ; "He's my grandson!"
 
-	para "He always liked"
-	line "collecting things"
-	cont "even as a child!"
+	para "Hij verzamelde" ; "He always liked"
+	line "als kind al graag" ; "collecting things"
+	cont "van alles!" ; "even as a child!"
 	done
 
 _FuchsiaBillsGrandpasHouseYoungsterText::
-	text "BILL files his"
-	line "own #MON data"
-	cont "on his PC!"
+	text "BILL bewaart zijn" ; "BILL files his"
+	line "#MON-data" ; "own #MON data"
+	cont "op zijn PC!" ; "on his PC!"
 
-	para "Did he show you?"
+	para "Heb je dat gezien?" ; "Did he show you?"
 	done

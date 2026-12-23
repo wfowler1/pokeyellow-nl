@@ -1,35 +1,37 @@
 _RocketHideoutB3FRocket1BattleText::
-	text "Stop meddling in"
+	text "Bemoei je niet met" ; "Stop meddling in"
 	line "TEAM ROCKET's" ; "TEAM ROCKET's"
-	cont "affairs!"
+	cont "zaken!" ; "affairs!"
 	done
 
 _RocketHideoutB3FRocket1EndBattleText::
-	text "Oof!"
-	line "Taken down!"
+	text "Oef!" ; "Oof!"
+	line "Neergehaald!" ; "Taken down!"
 	prompt
 
 _RocketHideoutB3FRocket1AfterBattleText::
-	text "SILPH SCOPE?"
-	line "The machine the"
-	cont "BOSS stole. It's"
-	cont "here somewhere."
+	text "SILPHKIJKER?" ; "SILPH SCOPE?"
+	line "De machine die de" ; "The machine the"
+	cont "BAAS heeft ge-" ; "BOSS stole. It's"
+	cont "stolen. Het is" ; "here somewhere."
+	cont "hier ergens."
 	done
 
 _RocketHideout3BattleText::
-	text "We got word from"
-	line "upstairs that you"
-	cont "were coming!"
+	text "We hoorden van" ; "We got word from"
+	line "boven dat je" ; "upstairs that you"
+	cont "er aankwam!" ; "were coming!"
 	done
 
 _RocketHideout3EndBattleText3::
-	text "What?"
-	line "I lost? No!"
+	text "Wat?" ; "What?"
+	line "Verloren? Nee!" ; "I lost? No!"
 	prompt
 
 _RocketHide3AfterBattleText3::
-	text "Go ahead and go!"
-	line "But, you need the"
-	cont "LIFT KEY to run"
-	cont "the elevator!"
+	text "Ga je gang!" ; "Go ahead and go!"
+	line "Maar je hebt de" ; "But, you need the"
+	cont "LIFTSLEUTEL nodig" ; "LIFT KEY to run"
+	cont "om de lift te" ; "the elevator!"
+	cont "besturen!"
 	done

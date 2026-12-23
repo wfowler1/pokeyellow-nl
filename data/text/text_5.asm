@@ -1,277 +1,277 @@
 _IsEvolvingText::
-	text "What? @"
+	text "Wat? @" ; "What? @"
 	text_ram wStringBuffer ; MaxLength MaxPokemonNameLength
 	text_start
-	line "is evolving!"
+	line "evolueert!" ; "is evolving!"
 	done
 
 _FellAsleepText::
-	text "<TARGET>"
-	line "fell asleep!"
+	text "<TARGET>" ; "<TARGET>"
+	line "viel in slaap!" ; "fell asleep!"
 	prompt
 
 _AlreadyAsleepText::
-	text "<TARGET>'s"
-	line "already asleep!"
+	text "<TARGET>" ; "<TARGET>'s"
+	line "slaapt al!" ; "already asleep!"
 	prompt
 
 _PoisonedText::
-	text "<TARGET>"
-	line "was poisoned!"
+	text "<TARGET>" ; "<TARGET>"
+	line "werd vergiftigd!" ; "was poisoned!"
 	prompt
 
 _BadlyPoisonedText::
-	text "<TARGET>'s"
-	line "badly poisoned!"
+	text "<TARGET>" ; "<TARGET>'s"
+	line "werd goed ziek!" ; "badly poisoned!"
 	prompt
 
 _BurnedText::
-	text "<TARGET>"
-	line "was burned!"
+	text "<TARGET>" ; "<TARGET>"
+	line "werd verbrand!" ; "was burned!"
 	prompt
 
 _FrozenText::
-	text "<TARGET>"
-	line "was frozen solid!"
+	text "<TARGET>" ; "<TARGET>"
+	line "werd bevroren!" ; "was frozen solid!"
 	prompt
 
 _FireDefrostedText::
-	text "Fire defrosted"
-	line "<TARGET>!"
+	text "Vuur ontdooide" ; "Fire defrosted"
+	line "<TARGET>" ; "<TARGET>!"
 	prompt
 
 _MonsStatsRoseText::
-	text "<USER>'s"
+	text "<USER>'s" ; "<USER>'s"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxStatNameLength
 	text "@"
 	text_end
 
 _GreatlyRoseText::
-	text "<SCROLL>greatly@"
+	text "<SCROLL>steeg@" ; "<SCROLL>greatly@"
 	text_end
 
 _RoseText::
-	text " rose!"
+	text " flink!" ; " rose!"
 	prompt
 
 _MonsStatsFellText::
-	text "<TARGET>'s"
+	text "<TARGET>'s" ; "<TARGET>'s"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxStatNameLength
 	text "@"
 	text_end
 
 _GreatlyFellText::
-	text "<SCROLL>greatly@"
+	text "<SCROLL>daalde@" ; "<SCROLL>greatly@"
 	text_end
 
 _FellText::
-	text " fell!"
+	text " flink!" ; " fell!"
 	prompt
 
 _RanFromBattleText::
-	text "<USER>"
-	line "ran from battle!"
+	text "<USER>" ; "<USER>"
+	line "vluchtte!" ; "ran from battle!"
 	prompt
 
 _RanAwayScaredText::
-	text "<TARGET>"
-	line "ran away scared!"
+	text "<TARGET>" ; "<TARGET>"
+	line "rende bang weg!" ; "ran away scared!"
 	prompt
 
 _WasBlownAwayText::
-	text "<TARGET>"
-	line "was blown away!"
+	text "<TARGET>" ; "<TARGET>"
+	line "werd weggeblazen!" ; "was blown away!"
 	prompt
 
 _ChargeMoveEffectText::
-	text "<USER>@"
+	text "<USER>@" ; "<USER>@"
 	text_end
 
 _MadeWhirlwindText::
 	text_start
-	line "made a whirlwind!"
+	line "maakt wervelwind!" ; "made a whirlwind!"
 	prompt
 
 _TookInSunlightText::
 	text_start
-	line "took in sunlight!"
+	line "nam zonlicht op!" ; "took in sunlight!"
 	prompt
 
 _LoweredItsHeadText::
 	text_start
-	line "lowered its head!"
+	line "boog het hoofd!" ; "lowered its head!"
 	prompt
 
 _SkyAttackGlowingText::
 	text_start
-	line "is glowing!"
+	line "gloeit!" ; "is glowing!"
 	prompt
 
 _FlewUpHighText::
 	text_start
-	line "flew up high!"
+	line "vloog omhoog!" ; "flew up high!"
 	prompt
 
 _DugAHoleText::
 	text_start
-	line "dug a hole!"
+	line "groef een gat!" ; "dug a hole!"
 	prompt
 
 _BecameConfusedText::
-	text "<TARGET>"
-	line "became confused!"
+	text "<TARGET>" ; "<TARGET>"
+	line "raakte verward!" ; "became confused!"
 	prompt
 
 _MimicLearnedMoveText::
-	text "<USER>"
-	line "learned"
+	text "<USER>" ; "<USER>"
+	line "leerde" ; "learned"
 	cont "@"
 	text_ram wNameBuffer ; MaxLength MaxMoveNameLength
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _MoveWasDisabledText::
-	text "<TARGET>'s"
+	text "<TARGET>" ; "<TARGET>'s"
 	line "@"
 	text_ram wNameBuffer ; MaxLength MaxMoveNameLength
-	text " was"
-	cont "disabled!"
+	text " werd" ; " was"
+	cont "UITGESCHAKELD!" ; "disabled!"
 	prompt
 
 _NothingHappenedText::
-	text "Nothing happened!"
+	text "Er gebeurde niks!" ; "Nothing happened!"
 	prompt
 
 _NoEffectText::
-	text "No effect!"
+	text "Geen effect!" ; "No effect!"
 	prompt
 
 _ButItFailedText::
-	text "But, it failed! "
+	text "Het mislukte!" ; "But, it failed! "
 	prompt
 
 _DidntAffectText::
-	text "It didn't affect"
-	line "<TARGET>!"
+	text "Het deed niks bij" ; "It didn't affect"
+	line "<TARGET>!" ; "<TARGET>!"
 	prompt
 
 _IsUnaffectedText::
-	text "<TARGET>"
-	line "is unaffected!"
+	text "<TARGET>" ; "<TARGET>"
+	line "heeft geen last!" ; "is unaffected!"
 	prompt
 
 _ParalyzedMayNotAttackText::
-	text "<TARGET>'s"
-	line "paralyzed! It may"
-	cont "not attack!"
+	text "<TARGET>" ; "<TARGET>'s"
+	line "is verlamd! Kan" ; "paralyzed! It may"
+	cont "misschien niks!" ; "not attack!"
 	prompt
 
 _SubstituteText::
-	text "It created a"
-	line "SUBSTITUTE!"
+	text "Het maakte een" ; "It created a"
+	line "VERVANGER!" ; "SUBSTITUTE!"
 	prompt
 
 _HasSubstituteText::
-	text "<USER>"
-	line "has a SUBSTITUTE!"
+	text "<USER>" ; "<USER>"
+	line "heeft VERVANGER!" ; "has a SUBSTITUTE!"
 	prompt
 
 _TooWeakSubstituteText::
-	text "Too weak to make"
-	line "a SUBSTITUTE!"
+	text "Te zwak om VER-" ; "Too weak to make"
+	line "VANGER te maken!" ; "a SUBSTITUTE!"
 	prompt
 
 _WasSeededText::
-	text "<TARGET>"
-	line "was seeded!"
+	text "<TARGET>" ; "<TARGET>"
+	line "werd bezaaid!" ; "was seeded!"
 	prompt
 
 _EvadedAttackText::
-	text "<TARGET>"
-	line "evaded attack!"
+	text "<TARGET>" ; "<TARGET>"
+	line "ontweek aanval!" ; "evaded attack!"
 	prompt
 
 _HitWithRecoilText::
-	text "<USER>'s"
-	line "hit with recoil!"
+	text "<USER>" ; "<USER>'s"
+	line "kreeg ook schade!" ; "hit with recoil!"
 	prompt
 
 _ConvertedTypeText::
-	text "Converted type to"
-	line "<TARGET>'s!"
+	text "Type veranderd in" ; "Converted type to"
+	line "<TARGET>" ; "<TARGET>'s!"
 	prompt
 
 _StatusChangesEliminatedText::
-	text "All STATUS changes"
-	line "are eliminated!"
+	text "Alle STATUS-" ; "All STATUS changes"
+	line "wijzigingen weg!" ; "are eliminated!"
 	prompt
 
 _GettingPumpedText::
-	text "<USER>'s"
-	line "getting pumped!"
+	text "<USER>" ; "<USER>'s"
+	line "raakt opgewonden!" ; "getting pumped!"
 	prompt
 
 _StartedSleepingEffect::
-	text "<USER>"
-	line "started sleeping!"
+	text "<USER>" ; "<USER>"
+	line "begon met slapen!" ; "started sleeping!"
 	done
 
 _FellAsleepBecameHealthyText::
-	text "<USER>"
-	line "fell asleep and"
-	cont "became healthy!"
+	text "<USER>" ; "<USER>"
+	line "viel in slaap en" ; "fell asleep and"
+	cont "werd gezond!" ; "became healthy!"
 	done
 
 _RegainedHealthText::
-	text "<USER>"
-	line "regained health!"
+	text "<USER>" ; "<USER>"
+	line "werd weer gezond!" ; "regained health!"
 	prompt
 
 _TransformedText::
-	text "<USER>"
-	line "transformed into"
+	text "<USER>" ; "<USER>"
+	line "transformeerde in" ; "transformed into"
 	cont "@"
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _LightScreenProtectedText::
-	text "<USER>'s"
-	line "protected against"
-	cont "special attacks!"
+	text "<USER>" ; "<USER>'s"
+	line "beschermd tegen" ; "protected against"
+	cont "speciale schade!" ; "special attacks!"
 	prompt
 
 _ReflectGainedArmorText::
-	text "<USER>"
-	line "gained armor!"
+	text "<USER>" ; "<USER>"
+	line "kreeg pantser!" ; "gained armor!"
 	prompt
 
 _ShroudedInMistText::
-	text "<USER>'s"
-	line "shrouded in mist!"
+	text "<USER>" ; "<USER>'s"
+	line "zit in de MIST!" ; "shrouded in mist!"
 	prompt
 
 _CoinsScatteredText::
-	text "Coins scattered"
-	line "everywhere!"
+	text "Munten overal" ; "Coins scattered"
+	line "neergeworpen!" ; "everywhere!"
 	prompt
 
 _SuckedHealthText::
-	text "Sucked health from"
-	line "<TARGET>!"
+	text "Zoog leven van" ; "Sucked health from"
+	line "<TARGET>" ; "<TARGET>!"
 	prompt
 
 _DreamWasEatenText::
-	text "<TARGET>'s"
-	line "dream was eaten!"
+	text "<TARGET>'s" ; "<TARGET>'s"
+	line "droom opgegeten!" ; "dream was eaten!"
 	prompt
 
 _TradeCenterOpponentText::
-	text "!"
+	text "!" ; "!"
 	done
 
 _ColosseumOpponentText::
-	text "!"
+	text "!" ; "!"
 	done

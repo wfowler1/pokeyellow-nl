@@ -84,15 +84,15 @@ VendingMachineText1:
 	text_end
 
 DrinkText:
-	db   "FRESH WATER"
-	next "SODA POP"
-	next "LEMONADE"
-	next "CANCEL@"
+	db   "VERS WATER" ; "FRESH WATER"
+	next "FRISDRANK" ; "SODA POP"
+	next "LIMONADE" ; "LEMONADE"
+	next "SLUITEN@" ; "CANCEL@"
 
 DrinkPriceText:
-	db   "¥200"
-	next "¥300"
-	next "¥350"
+	db   "¥200" ; "¥200"
+	next "¥300" ; "¥300"
+	next "¥350" ; "¥350"
 	next "@"
 
 VendingMachineText4:

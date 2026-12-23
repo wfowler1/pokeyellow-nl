@@ -1,119 +1,119 @@
 _FuchsiaCityYoungster1Text::
-	text "Did you try the"
-	line "SAFARI GAME? Some"
-	cont "#MON can only"
-	cont "be caught there."
+	text "Heb je het SAFARI-" ; "Did you try the"
+	line "SPEL geprobeerd?" ; "SAFARI GAME? Some"
+	cont "Je vindt daar" ; "#MON can only"
+	cont "zeldzame #MON." ; "be caught there."
 	done
 
 _FuchsiaCityGamblerText::
-	text "SAFARI ZONE has a"
-	line "zoo in front of"
-	cont "the entrance."
+	text "SAFARIZONE heeft" ; "SAFARI ZONE has a"
+	line "een dierentuin" ; "zoo in front of"
+	cont "voor de ingang." ; "the entrance."
 
-	para "Out back is the"
-	line "SAFARI GAME for"
-	cont "catching #MON."
+	para "Hierachter is het" ; "Out back is the"
+	line "SAFARISPEL om" ; "SAFARI GAME for"
+	cont "#MON te vangen." ; "catching #MON."
 	done
 
 _FuchsiaCityErikText::
-	text "ERIK: Where's"
-	line "SARA? I said I'd"
-	cont "meet her here."
+	text "ERIK: waar is" ; "ERIK: Where's"
+	line "SARA? We hadden" ; "SARA? I said I'd"
+	cont "hier afgesproken." ; "meet her here."
 	done
 
 _FuchsiaCityYoungster2Text::
-	text "That item ball in"
-	line "there is really a"
-	cont "#MON."
+	text "Die bal daar" ; "That item ball in"
+	line "is eigenlijk een" ; "there is really a"
+	cont "#MON." ; "#MON."
 	done
 
 _FuchsiaCityPokemonText::
-	text "!"
+	text "!" ; "!"
 	done
 
 _FuchsiaCitySignText::
-	text "FUCHSIA CITY"
-	line "Behold! It's"
-	cont "Passion Pink!"
+	text "FUCHSIA CITY" ; "FUCHSIA CITY"
+	line "Aanschouw! Het is" ; "Behold! It's"
+	cont "Romantisch Roze!" ; "Passion Pink!"
 	done
 
 _FuchsiaCitySafariGameSignText::
-	text "SAFARI GAME"
-	line "#MON-U-CATCH!"
+	text "SAFARISPEL" ; "SAFARI GAME"
+	line "VANG ZE ALLEMAAL" ; "#MON-U-CATCH!"
 	done
 
 _FuchsiaCityWardensHomeSignText::
-	text "SAFARI ZONE"
-	line "WARDEN's HOME"
+	text "SAFARIZONE" ; "SAFARI ZONE"
+	line "OPZICHTERSHUIS" ; "WARDEN's HOME"
 	done
 
 _FuchsiaCitySafariZoneSignText::
-	text "#MON PARADISE"
-	line "SAFARI ZONE"
+	text "#MON-PARADIJS" ; "#MON PARADISE"
+	line "SAFARIZONE" ; "SAFARI ZONE"
 	done
 
 _FuchsiaCityGymSignText::
-	text "FUCHSIA CITY"
-	line "#MON GYM"
-	cont "LEADER: KOGA"
+	text "FUCHSIA CITY" ; "FUCHSIA CITY"
+	line "#MON-GYM-" ; "#MON GYM"
+	cont "LEIDER: KOGA" ; "LEADER: KOGA"
 
-	para "The Poisonous"
-	line "Ninja Master!"
+	para "De Giftige" ; "The Poisonous"
+	line "Ninjameester!" ; "Ninja Master!"
 	done
 
 _FuchsiaCityChanseySignText::
-	text "Name: CHANSEY"
+	text "NAAM: CHANSEY" ; "Name: CHANSEY"
 
-	para "Catching one is"
-	line "all up to chance."
+	para "Er een vangen is" ; "Catching one is"
+	line "een gok!" ; "all up to chance."
 	prompt
 
 _FuchsiaCityVoltorbSignText::
-	text "Name: VOLTORB"
+	text "Naam: VOLTORB" ; "Name: VOLTORB"
 
-	para "The very image of"
-	line "a # BALL."
+	para "Het evenbeeld van" ; "The very image of"
+	line "een #BAL." ; "a # BALL."
 	prompt
 
 _FuchsiaCityKangaskhanSignText::
-	text "Name: KANGASKHAN"
+	text "Naam: KANGASKHAN" ; "Name: KANGASKHAN"
 
-	para "A maternal #MON"
-	line "that raises its"
-	cont "young in a pouch"
-	cont "on its belly."
+	para "Een moederlijke" ; "A maternal #MON"
+	line "#MON die diens" ; "that raises its"
+	cont "jong in de buidel" ; "young in a pouch"
+	cont "grootbrengt." ; "on its belly."
 	prompt
 
 _FuchsiaCitySlowpokeSignText::
-	text "Name: SLOWPOKE"
+	text "Naam: SLOWPOKE" ; "Name: SLOWPOKE"
 
-	para "Friendly and very"
-	line "slow moving."
+	para "Vriendelijk en" ; "Friendly and very"
+	line "langzaam." ; "slow moving."
 	prompt
 
 _FuchsiaCityLaprasSignText::
-	text "Name: LAPRAS"
+	text "Naam: LAPRAS" ; "Name: LAPRAS"
 
-	para "A.K.A. the king"
-	line "of the seas."
+	para "Alias de koning" ; "A.K.A. the king"
+	line "van de zeeën." ; "of the seas."
 	prompt
 
 _FuchsiaCityFossilSignOmanyteText::
-	text "Name: OMANYTE"
+	text "Naam: OMANYTE" ; "Name: OMANYTE"
 
-	para "A #MON that"
-	line "was resurrected"
-	cont "from a fossil."
+	para "Een #MON die" ; "A #MON that"
+	line "is hersteld uit" ; "was resurrected"
+	cont "een fossiel." ; "from a fossil."
 	prompt
 
 _FuchsiaCityFossilSignKabutoText::
-	text "Name: KABUTO"
+	text "Naam: KABUTO" ; "Name: KABUTO"
 
-	para "A #MON that"
-	line "was resurrected"
-	cont "from a fossil."
+	para "Een #MON die" ; "A #MON that"
+	line "is hersteld" ; "was resurrected"
+	cont "uit een fossiel." ; "from a fossil."
 	prompt
 
 _FuchsiaCityFossilSignUndeterminedText::
-	text "..."
+	text "..." ; "..."
 	done

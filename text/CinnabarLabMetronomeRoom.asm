@@ -39,25 +39,26 @@ _CinnabarLabMetronomeRoomScientist2Text::
 	done
 
 _CinnabarLabMetronomeRoomPCText::
-	text "There's an e-mail"
-	line "message!"
+	text "Er is een" ; "There's an e-mail"
+	line "emailbericht!" ; "message!"
 
 	para "..." ; "..."
 
-	para "The 3 legendary"
-	line "bird #MON are"
-	cont "ARTICUNO, ZAPDOS"
-	cont "and MOLTRES."
+	para "De 3 legendarische" ; "The 3 legendary"
+	line "vogel-#MON" ; "bird #MON are"
+	cont "zijn ARTICUNO," ; "ARTICUNO, ZAPDOS"
+	cont "ZAPDOS en MOLTRES" ; "and MOLTRES."
 
-	para "Their whereabouts"
-	line "are unknown."
+	para "Hun locaties zijn" ; "Their whereabouts"
+	line "onbekend." ; "are unknown."
 
-	para "We plan to explore"
-	line "the cavern close"
-	cont "to CERULEAN."
+	para "We zijn van plan" ; "We plan to explore"
+	line "de grot nabij" ; "the cavern close"
+	cont "CERULEAN te" ; "to CERULEAN."
+	cont "verkennen."
 
-	para "From: #MON"
-	line "RESEARCH TEAM"
+	para "Van: #MON" ; "From: #MON"
+	line "ONDERZOEKSTEAM" ; "RESEARCH TEAM"
 
 	para "..." ; "..."
 	done

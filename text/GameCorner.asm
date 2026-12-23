@@ -1,185 +1,185 @@
 _GameCornerBeauty1Text::
-	text "Welcome!"
+	text "Welkom!" ; "Welcome!"
 
-	para "You can exchange"
-	line "your coins for"
-	cont "fabulous prizes"
-	cont "next door."
+	para "Je kunt je munten" ; "You can exchange"
+	line "hiernaast in-" ; "your coins for"
+	cont "wisselen voor" ; "fabulous prizes"
+	cont "mooie prijzen." ; "next door."
 	done
 
 _GameCornerClerkDoYouNeedSomeGameCoinsText::
-	text "Welcome to ROCKET"
-	line "GAME CORNER!"
+	text "Welkom bij de" ; "Welcome to ROCKET"
+	line "ROCKET-SPELHOEK!" ; "GAME CORNER!"
 
-	para "Do you need some"
-	line "game coins?"
+	para "Wil je munten om" ; "Do you need some"
+	line "mee te spelen?" ; "game coins?"
 
-	para "It's ¥1000 for 50"
-	line "coins. Would you"
-	cont "like some?"
+	para "Het is ¥1000 voor" ; "It's ¥1000 for 50"
+	line "50 munten. Wil je" ; "coins. Would you"
+	cont "ze kopen?" ; "like some?"
 	done
 
 _GameCornerClerkThanksHereAre50CoinsText::
-	text "Thanks! Here are"
-	line "your 50 coins!"
+	text "Bedankt! Hier zijn" ; "Thanks! Here are"
+	line "je 50 munten!" ; "your 50 coins!"
 	done
 
 _GameCornerClerkPleaseComePlaySometimeText::
-	text "No? Please come"
-	line "play sometime!"
+	text "Niet? Je bent" ; "No? Please come"
+	line "altijd welkom!" ; "play sometime!"
 	done
 
 _GameCornerClerkCantAffordTheCoinsText::
-	text "You can't afford"
-	line "the coins!"
+	text "Je kan de munten" ; "You can't afford"
+	line "niet betalen!" ; "the coins!"
 	done
 
 _GameCornerClerkCoinCaseIsFullText::
-	text "Oops! Your COIN"
-	line "CASE is full."
+	text "Oeps! Je GELD-" ; "Oops! Your COIN"
+	line "KISTJE zit al vol." ; "CASE is full."
 	done
 
 _GameCornerClerkDontHaveCoinCaseText::
-	text "You don't have a"
-	line "COIN CASE!"
+	text "Je hebt nog geen" ; "You don't have a"
+	line "GELDKISTJE!" ; "COIN CASE!"
 	done
 
 _GameCornerMiddleAgedMan1Text::
-	text "Keep this quiet."
+	text "Niemand zeggen." ; "Keep this quiet."
 
-	para "It's rumored that"
-	line "this place is run"
-	cont "by TEAM ROCKET."
+	para "Het gerucht gaat" ; "It's rumored that"
+	line "dat TEAM ROCKET" ; "this place is run"
+	cont "hier de baas is." ; "by TEAM ROCKET."
 	done
 
 _GameCornerBeauty2Text::
-	text "I think these"
-	line "machines have"
-	cont "different odds."
+	text "Deze spelautomaten" ; "I think these"
+	line "verschillen qua" ; "machines have"
+	cont "kansberekeningen." ; "different odds."
 	done
 
 _GameCornerFishingGuru1WantToPlayText::
-	text "Kid, do you want"
-	line "to play?"
+	text "Hé uk, wil je een" ; "Kid, do you want"
+	line "potje spelen?" ; "to play?"
 	prompt
 
 _GameCornerFishingGuru1Received10CoinsText::
-	text "<PLAYER> received"
-	line "10 coins!@"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
+	line "10 munten!@" ; "10 coins!@"
 	text_end
 
 _GameCornerFishingGuru1DontNeedMyCoinsText::
-	text "You don't need my"
-	line "coins!"
+	text "Jij hebt mijn" ; "You don't need my"
+	line "munten niet nodig!" ; "coins!"
 	done
 
 _GameCornerFishingGuru1WinsComeAndGoText::
-	text "Wins seem to come"
-	line "and go."
+	text "Het kan vriezen," ; "Wins seem to come"
+	line "het kan dooien." ; "and go."
 	done
 
 _GameCornerMiddleAgedWomanText::
-	text "I'm having a"
-	line "wonderful time!"
+	text "Iiiik heb een" ; "I'm having a"
+	line "topdaaaaag!" ; "wonderful time!"
 	done
 
 _GameCornerGymGuideChampInMakingText::
-	text "Hey!"
+	text "Hé!" ; "Hey!"
 
-	para "You have better"
-	line "things to do,"
-	cont "champ in making!"
+	para "Jij hebt betere" ; "You have better"
+	line "dingen te doen," ; "things to do,"
+	cont "kampioen in spé!" ; "champ in making!"
 
-	para "CELADON GYM's"
-	line "LEADER is ERIKA!"
-	cont "She uses grass-"
-	cont "type #MON!"
+	para "De GYMLEIDER van" ; "CELADON GYM's"
+	line "CELADON is ERIKA!" ; "LEADER is ERIKA!"
+	cont "Zij gebruikt" ; "She uses grass-"
+	cont "grastype-#MON!" ; "type #MON!"
 
-	para "She might appear"
-	line "docile, but don't"
-	cont "be fooled!"
+	para "Ze lijkt vrede-" ; "She might appear"
+	line "lievend, maar" ; "docile, but don't"
+	cont "vergis je niet!" ; "be fooled!"
 	done
 
 _GameCornerGymGuideTheyOfferRarePokemonText::
-	text "They offer rare"
-	line "#MON that can"
-	cont "be exchanged for"
-	cont "your coins."
+	text "Ze bieden zeldzame" ; "They offer rare"
+	line "#MON aan die" ; "#MON that can"
+	cont "je voor je munten" ; "be exchanged for"
+	cont "kunt ophalen!" ; "your coins."
 
-	para "But, I just can't"
-	line "seem to win!"
+	para "Maar winnen lijkt" ; "But, I just can't"
+	line "soms onmogelijk!" ; "seem to win!"
 	done
 
 _GameCornerGamblerText::
-	text "Games are scary!"
-	line "It's so easy to"
-	cont "get hooked!"
+	text "Deze spellen zijn" ; "Games are scary!"
+	line "zo verslavend! 't" ; "It's so easy to"
+	cont "is bijna eng!" ; "get hooked!"
 	done
 
 _GameCornerMiddleAgedMan2WantSomeCoinsText::
-	text "What's up? Want"
-	line "some coins?"
+	text "Hoe is 't? Wil je" ; "What's up? Want"
+	line "wat muntjes?" ; "some coins?"
 	prompt
 
 _GameCornerMiddleAgedMan2Received20CoinsText::
-	text "<PLAYER> received"
-	line "20 coins!@"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
+	line "20 munten!@" ; "20 coins!@"
 	text_end
 
 _GameCornerMiddleAgedMan2YouHaveLotsOfCoinsText::
-	text "You have lots of"
-	line "coins!"
+	text "Jij hebt al" ; "You have lots of"
+	line "munten genoeg!" ; "coins!"
 	done
 
 _GameCornerMiddleAgedMan2INeedMoreCoinsText::
-	text "Darn! I need more"
-	line "coins for the"
-	cont "#MON I want!"
+	text "Lap! Ik heb munten" ; "Darn! I need more"
+	line "nodig! Ik wil die" ; "coins for the"
+	cont "#MON hebben!" ; "#MON I want!"
 	done
 
 _GameCornerFishingGuru2ThrowingMeOffText::
-	text "Hey, what? You're"
-	line "throwing me off!"
-	cont "Here are some"
-	cont "coins, shoo!"
+	text "Huh, wat? Je leidt" ; "Hey, what? You're"
+	line "me echt af! Hier," ; "throwing me off!"
+	cont "pak aan en zoek" ; "Here are some"
+	cont "je eigen kast!" ; "coins, shoo!"
 	prompt
 
 _GameCornerFishingGuru2Received20CoinsText::
-	text "<PLAYER> received"
-	line "20 coins!@"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
+	line "20 munten!@" ; "20 coins!@"
 	text_end
 
 _GameCornerFishingGuru2YouGotYourOwnCoinsText::
-	text "You've got your"
-	line "own coins!"
+	text "Je hebt je eigen" ; "You've got your"
+	line "munten, wegwezen!" ; "own coins!"
 	done
 
 _GameCornerFishingGuru2CloselyWatchTheReelsText::
-	text "The trick is to"
-	line "watch the reels"
-	cont "closely!"
+	text "De truc is om drie" ; "The trick is to"
+	line "symbolen op een" ; "watch the reels"
+	cont "rij te krijgen!" ; "closely!"
 	done
 
 _GameCornerRocketImGuardingThisPosterText::
-	text "I'm guarding this"
-	line "poster!"
-	cont "Go away, or else!"
+	text "Ik bewaak deze" ; "I'm guarding this"
+	line "poster hier! Ga" ; "poster!"
+	cont "weg, of anders!" ; "Go away, or else!"
 	done
 
 _GameCornerRocketBattleEndText::
-	text "Dang!"
+	text "Verdorie!" ; "Dang!"
 	prompt
 
 _GameCornerRocketAfterBattleText::
-	text "Our hideout might"
-	line "be discovered! I"
-	cont "better tell BOSS!"
+	text "Ons hoofdkwartier" ; "Our hideout might"
+	line "is in gevaar! Ik" ; "be discovered! I"
+	cont "ga naar de BAAS!" ; "better tell BOSS!"
 	done
 
 _GameCornerPosterSwitchBehindPosterText::
-	text "Hey!"
+	text "Hé! Wat is dit?" ; "Hey!"
 
-	para "A switch behind"
-	line "the poster!?"
-	cont "Let's push it!@"
+	para "Een schakelaar" ; "A switch behind"
+	line "achter de poster?" ; "the poster!?"
+	cont "Indrukken maar!@" ; "Let's push it!@"
 	text_end

@@ -1,60 +1,60 @@
 _CeladonDinerCookText::
-	text "Hi!"
+	text "Hoi!" ; "Hi!"
 
-	para "We're taking a"
-	line "break now."
+	para "Wij nemen nu even" ; "We're taking a"
+	line "een pauze." ; "break now."
 	done
 
 _CeladonDinerMiddleAgedWomanText::
-	text "My #MON are"
-	line "weak, so I often"
-	cont "have to go to the"
-	cont "DRUG STORE."
+	text "Mijn #MON zijn" ; "My #MON are"
+	line "zwak, dus ik moet" ; "weak, so I often"
+	cont "vaak even bij de" ; "have to go to the"
+	cont "DROGIST langs." ; "DRUG STORE."
 	done
 
 _CeladonDinerMiddleAgedManText::
-	text "Psst! There's a"
-	line "basement under"
-	cont "the GAME CORNER."
+	text "Pst! Ik hoorde dat" ; "Psst! There's a"
+	line "er een kelder in" ; "basement under"
+	cont "de SPELHOEK zit." ; "the GAME CORNER."
 	done
 
 _CeladonDinerFisherText::
-	text "Munch..."
+	text "Knaag... schrok..." ; "Munch..."
 
-	para "The man at that"
-	line "table lost it all"
-	cont "at the slots."
+	para "De man aan die" ; "The man at that"
+	line "tafel heeft al z'n" ; "table lost it all"
+	cont "geld verloren." ; "at the slots."
 	done
 
 _CeladonDinerGymGuideImFlatOutBustedText::
-	text "Go ahead! Laugh!"
+	text "Lach mij maar uit!" ; "Go ahead! Laugh!"
 
-	para "I'm flat out"
-	line "busted!"
+	para "Ik heb geen cent" ; "I'm flat out"
+	line "meer te makken!" ; "busted!"
 
-	para "No more slots for"
-	line "me! I'm going"
-	cont "straight!"
+	para "Geen speelautomaat" ; "No more slots for"
+	line "meer voor mij! Ik" ; "me! I'm going"
+	cont "ga afkicken!" ; "straight!"
 
-	para "Here! I won't be"
-	line "needing this any-"
-	cont "more!"
+	para "Hier! Dit heb ik" ; "Here! I won't be"
+	line "niet meer nodig!" ; "needing this any-"
+	cont "Alsjeblieft!" ; "more!"
 	prompt
 
 _CeladonDinerGymGuideReceivedCoinCaseText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
+	line "een @" ; "a @"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
 	text "!@" ; "!@"
 	text_end
 
 _CeladonDinerGymGuideCoinCaseNoRoomText::
-	text "Make room for"
-	line "this!"
+	text "Geen ruimte? Zorg" ; "Make room for"
+	line "er dan voor!" ; "this!"
 	done
 
 _CeladonDinerGymGuideWinItBackText::
-	text "I always thought"
-	line "I was going to"
-	cont "win it back..."
+	text "Ik dacht altijd" ; "I always thought"
+	line "dat ik het terug" ; "I was going to"
+	cont "ging winnen..." ; "win it back..."
 	done

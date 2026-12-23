@@ -1,195 +1,197 @@
 _Route17Biker1BattleText::
-	text "There's no money"
-	line "in fighting kids!"
+	text "Kinderen verslaan" ; "There's no money"
+	line "levert niks op!" ; "in fighting kids!"
 	done
 
 _Route17Biker1EndBattleText::
-	text "Burned"
-	line "out!"
+	text "Uit-" ; "Burned"
+	line "gebrand!" ; "out!"
 	prompt
 
 _Route17Biker1AfterBattleText::
-	text "Good stuff is"
-	line "lying around on"
-	cont "CYCLING ROAD!"
+	text "Er liggen goeie" ; "Good stuff is"
+	line "dingen op het" ; "lying around on"
+	cont "FIETSPAD!" ; "CYCLING ROAD!"
 	done
 
 _Route17Biker2BattleText::
-	text "What do you want,"
-	line "kiddo?"
+	text "Wat mot je," ; "What do you want,"
+	line "kleuter?" ; "kiddo?"
 	done
 
 _Route17Biker2EndBattleText::
-	text "Whoo!"
+	text "Woeoe!" ; "Whoo!"
 	prompt
 
 _Route17Biker2AfterBattleText::
-	text "I could belly-"
-	line "bump you outta"
-	cont "here!"
+	text "Ik kan je met mijn" ; "I could belly-"
+	line "buik hier nog" ; "bump you outta"
+	cont "wegstoten!" ; "here!"
 	done
 
 _Route17Biker3BattleText::
-	text "You heading to"
-	line "FUCHSIA?"
+	text "Je gaat naar" ; "You heading to"
+	line "FUCHSIA?" ; "FUCHSIA?"
 	done
 
 _Route17Biker3EndBattleText::
-	text "Crash and"
-	line "burn!"
+	text "Crash en" ; "Crash and"
+	line "verbrand!" ; "burn!"
 	prompt
 
 _Route17Biker3AfterBattleText::
-	text "I love racing"
-	line "downhill!"
+	text "Ik race graag de" ; "I love racing"
+	line "heuvel af!" ; "downhill!"
 	done
 
 _Route17Biker4BattleText::
-	text "We're BIKERs!"
-	line "Highway stars!"
+	text "Wij zijn BIKERS!" ; "We're BIKERs!"
+	line "Sterren op de weg!" ; "Highway stars!"
 	done
 
 _Route17Biker4EndBattleText::
-	text "Smoked!"
+	text "Verslagen!" ; "Smoked!"
 	prompt
 
 _Route17Biker4AfterBattleText::
-	text "Are you looking"
-	line "for adventure?"
+	text "Ben je op zoek" ; "Are you looking"
+	line "naar avontuur?" ; "for adventure?"
 	done
 
 _Route17Biker5BattleText::
-	text "Let VOLTORB"
-	line "electrify you!"
+	text "Laat VOLTORB je" ; "Let VOLTORB"
+	line "elektrificeren!" ; "electrify you!"
 	done
 
 _Route17Biker5EndBattleText::
-	text "Grounded"
-	line "out!"
+	text "Uit-" ; "Grounded"
+	line "gestampt!" ; "out!"
 	prompt
 
 _Route17Biker5AfterBattleText::
-	text "I got my VOLTORB"
-	line "at the abandoned"
-	cont "POWER PLANT."
+	text "Ik ontmoette mijn" ; "I got my VOLTORB"
+	line "VOLTORB in de" ; "at the abandoned"
+	cont "ENERGIECENTRALE." ; "POWER PLANT."
 	done
 
 _Route17Biker6BattleText::
-	text "My #MON won't"
-	line "evolve! Why?"
+	text "Hoezo evolueren" ; "My #MON won't"
+	line "mijn #MON niet?" ; "evolve! Why?"
 	done
 
 _Route17Biker6EndBattleText::
-	text "Why,"
-	line "you!"
+	text "Argh," ; "Why,"
+	line "jij!" ; "you!"
 	prompt
 
 _Route17Biker6AfterBattleText::
-	text "Maybe some #MON"
-	line "need element"
-	cont "STONEs to evolve."
+	text "Misschien" ; "Maybe some #MON"
+	line "evolueren #MON" ; "need element"
+	cont "soms met" ; "STONEs to evolve."
+	cont "elementale STENEN."
 	done
 
 _Route17Biker7BattleText::
-	text "I need a little"
-	line "exercise!"
+	text "Ik heb wat bewe-" ; "I need a little"
+	line "ging nodig!" ; "exercise!"
 	done
 
 _Route17Biker7EndBattleText::
-	text "Whew!"
-	line "Good workout!"
+	text "Fiew!" ; "Whew!"
+	line "Goede workout!" ; "Good workout!"
 	prompt
 
 _Route17Biker7AfterBattleText::
-	text "I'm sure I lost"
-	line "weight there!"
+	text "Daar heb ik zeker" ; "I'm sure I lost"
+	line "gewicht verloren!" ; "weight there!"
 	done
 
 _Route17Biker8BattleText::
-	text "Be a rebel!"
+	text "Wees een rebel!" ; "Be a rebel!"
 	done
 
 _Route17Biker8EndBattleText::
-	text "Aaaargh!"
+	text "Aaaarg!" ; "Aaaargh!"
 	prompt
 
 _Route17Biker8AfterBattleText::
-	text "Be ready to fight"
-	line "for your beliefs!"
+	text "Vecht voor waar je" ; "Be ready to fight"
+	line "in gelooft!" ; "for your beliefs!"
 	done
 
 _Route17Biker9BattleText::
-	text "Nice BIKE!"
-	line "How's it handle?"
+	text "Mooie FIETS!" ; "Nice BIKE!"
+	line "Hoe fietst ie?" ; "How's it handle?"
 	done
 
 _Route17Biker9EndBattleText::
-	text "Shoot!"
+	text "Verdorie!" ; "Shoot!"
 	prompt
 
 _Route17Biker9AfterBattleText::
-	text "The slope makes"
-	line "it hard to steer!"
+	text "De helling maakt" ; "The slope makes"
+	line "sturen moeilijk!" ; "it hard to steer!"
 	done
 
 _Route17Biker10BattleText::
-	text "Get lost, kid!"
-	line "I'm bushed!"
+	text "Ga weg, jij!" ; "Get lost, kid!"
+	line "Ik ben bekaf!" ; "I'm bushed!"
 	done
 
 _Route17Biker10EndBattleText::
-	text "Are you"
-	line "satisfied?"
+	text "Nu" ; "Are you"
+	line "tevreden?" ; "satisfied?"
 	prompt
 
 _Route17Biker10AfterBattleText::
-	text "I need to catch"
-	line "a few Zs!"
+	text "Ik moet wat" ; "I need to catch"
+	line "schaapjes tellen." ; "a few Zs!"
 	done
 
 _Route17NoticeSign1Text::
-	text "It's a notice!"
+	text "Een waarschuwing!" ; "It's a notice!"
 
-	para "Watch out for"
-	line "discarded items!"
+	para "Kijk uit voor ach-" ; "Watch out for"
+	line "tergelaten" ; "discarded items!"
+	cont "voorwerpen!"
 	done
 
 _Route17TrainerTips1Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "All #MON are"
-	line "unique."
+	para "Alle #MON zijn" ; "All #MON are"
+	line "uniek." ; "unique."
 
-	para "Even #MON of"
-	line "the same type and"
-	cont "level grow at"
-	cont "different rates."
+	para "Zelfs #MON van" ; "Even #MON of"
+	line "hetzelfde type en" ; "the same type and"
+	cont "level groeien" ; "level grow at"
+	cont "niet even hard." ; "different rates."
 	done
 
 _Route17TrainerTips2Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "Press the A or B"
-	line "Button to stay in"
-	cont "place while on a"
-	cont "slope."
+	para "Druk op A of B" ; "Press the A or B"
+	line "om op een helling" ; "Button to stay in"
+	cont "op je plek te" ; "place while on a"
+	cont "blijven." ; "slope."
 	done
 
 _Route17SignText::
-	text "ROUTE 17"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "ROUTE 17" ; "ROUTE 17"
+	line "CELADON CITY -" ; "CELADON CITY -"
+	cont "FUCHSIA CITY" ; "FUCHSIA CITY"
 	done
 
 _Route17NoticeSign2Text::
-	text "It's a notice!"
+	text "Een waarschuwing!" ; "It's a notice!"
 
-	para "Don't throw the"
-	line "game, throw #"
-	cont "BALLs instead!"
+	para "Gooi geen handdoek" ; "Don't throw the"
+	line "in de ring, gooi" ; "game, throw #"
+	cont "#BALLEN!" ; "BALLs instead!"
 	done
 
 _Route17CyclingRoadEndsSignText::
-	text "CYCLING ROAD"
-	line "Slope ends here!"
+	text "FIETSPAD" ; "CYCLING ROAD"
+	line "Helling eindigt!" ; "Slope ends here!"
 	done

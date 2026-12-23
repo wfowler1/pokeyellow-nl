@@ -1,107 +1,110 @@
 _SilphCo5FSilphWorkerMThatsYouRightText::
 	text "TEAM ROCKET is" ; "TEAM ROCKET is"
-	line "in an uproar over"
-	cont "some intruder."
-	cont "That's you right?"
+	line "in opschudding" ; "in an uproar over"
+	cont "door 'n indringer." ; "some intruder."
+	cont "Dat ben jij toch?" ; "That's you right?"
 	done
 
 _SilphCo5FSilphWorkerMYoureOurHeroText::
-	text "TEAM ROCKET took"
-	line "off! You're our"
-	cont "hero! Thank you!"
+	text "TEAM ROCKET is" ; "TEAM ROCKET took"
+	line "weg! Je bent onze" ; "off! You're our"
+	cont "held! Dank je!" ; "hero! Thank you!"
 	done
 
 _SilphCo5FRocket1BattleText::
-	text "I heard a kid was"
-	line "wandering around."
+	text "Ik hoorde dat er" ; "I heard a kid was"
+	line "'n kind rondloopt." ; "wandering around."
 	done
 
 _SilphCo5FRocket1EndBattleText::
-	text "Boom!"
+	text "Boem!" ; "Boom!"
 	prompt
 
 _SilphCo5FRocket1AfterBattleText::
-	text "It's not smart"
-	line "to pick a fight"
-	cont "with TEAM ROCKET!"
+	text "Het is niet slim" ; "It's not smart"
+	line "om ruzie te" ; "to pick a fight"
+	cont "zoeken met TEAM" ; "with TEAM ROCKET!"
+	cont "ROCKET!"
 	done
 
 _SilphCo5FScientistBattleText::
-	text "We study #"
-	line "BALL technology"
-	cont "on this floor!"
+	text "We onderzoeken" ; "We study #"
+	line "#BAL-" ; "BALL technology"
+	cont "technologie op" ; "on this floor!"
+	cont "deze verdieping!"
 	done
 
 _SilphCo5FScientistEndBattleText::
-	text "Dang!"
-	line "Blast it!"
+	text "Drommels!" ; "Dang!"
+	line "Verdraaid!" ; "Blast it!"
 	prompt
 
 _SilphCo5FScientistAfterBattleText::
-	text "We worked on the"
-	line "ultimate #"
-	cont "BALL which would"
-	cont "catch anything!"
+	text "We werkten aan de" ; "We worked on the"
+	line "ultieme #BAL" ; "ultimate #"
+	cont "die alles kan" ; "BALL which would"
+	cont "vangen!" ; "catch anything!"
 	done
 
 _SilphCo5FRockerBattleText::
-	text "Whaaat? There"
-	line "shouldn't be any"
-	cont "children here!"
+	text "Waaat? Er mogen" ; "Whaaat? There"
+	line "hier geen" ; "shouldn't be any"
+	cont "kinderen zijn!" ; "children here!"
 	done
 
 _SilphCo5FRockerEndBattleText::
 	text "Oh" ; "Oh"
-	line "goodness!"
+	line "hemeltje!" ; "goodness!"
 	prompt
 
 _SilphCo5FRockerAfterBattleText::
-	text "You're only on 5F."
-	line "It's a long way"
-	cont "to my BOSS!"
+	text "Je bent pas op 4V." ; "You're only on 5F."
+	line "Het is een lange" ; "It's a long way"
+	cont "weg naar m'n BAAS!" ; "to my BOSS!"
 	done
 
 _SilphCo5FRocket2BattleText::
-	text "Show TEAM ROCKET"
-	line "a little respect!"
+	text "Geef TEAM ROCKET" ; "Show TEAM ROCKET"
+	line "'n beetje respect!" ; "a little respect!"
 	done
 
 _SilphCo5FRocket2EndBattleText::
-	text "Cough..."
-	line "Cough..."
+	text "Hoest..." ; "Cough..."
+	line "Hoest..." ; "Cough..."
 	prompt
 
 _SilphCo5FRocket2AfterBattleText::
-	text "Which reminds me."
+	text "Nu ik eraan denk." ; "Which reminds me."
 
-	para "KOFFING evolves"
-	line "into WEEZING!"
+	para "KOFFING evolueert" ; "KOFFING evolves"
+	line "in WEEZING!" ; "into WEEZING!"
 	done
 
 _SilphCo5FPokemonReport1Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "Het is een" ; "It's a #MON"
+	line "#MON-RAPPORT!" ; "REPORT!"
 
-	para "#MON LAB" ; "#MON LAB"
-	line "created PORYGON,"
-	cont "the first virtual"
-	cont "reality #MON." ; "reality #MON."
+	para "#MONLAB" ; "#MON LAB"
+	line "creëerde PORYGON," ; "created PORYGON,"
+	cont "de eerste virtual" ; "the first virtual"
+	cont "reality-#MON." ; "reality #MON."
 	done
 
 _SilphCo5FPokemonReport2Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "Het is een" ; "It's a #MON"
+	line "#MON-RAPPORT!" ; "REPORT!"
 
-	para "Over 160 #MON"
-	line "techniques have"
-	cont "been confirmed."
+	para "Er zijn meer dan" ; "Over 160 #MON"
+	line "160 #MON-" ; "techniques have"
+	cont "technieken." ; "been confirmed."
 	done
 
 _SilphCo5FPokemonReport3Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "Het is een" ; "It's a #MON"
+	line "#MON-RAPPORT!" ; "REPORT!"
 
-	para "4 #MON evolve"
-	line "only when traded"
-	cont "by link-cable."
+	para "4 #MON evolu-" ; "4 #MON evolve"
+	line "eren enkel door" ; "only when traded"
+	cont "ruilen via" ; "by link-cable."
+	cont "linksnoer."
 	done

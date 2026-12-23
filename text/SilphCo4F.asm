@@ -1,17 +1,17 @@
 _SilphCo4FSilphWorkerMImHidingText::
-	text "Sssh! Can't you"
-	line "see I'm hiding?"
+	text "Ssst! Zie je niet" ; "Sssh! Can't you"
+	line "dat ik me verstop?" ; "see I'm hiding?"
 	done
 
 _SilphCo4FSilphWorkerMTeamRocketIsGoneText::
 	text "Huh? TEAM ROCKET" ; "Huh? TEAM ROCKET"
-	line "is gone?"
+	line "is weg?" ; "is gone?"
 	done
 
 _SilphCo4FRocket1BattleText::
-	text "TEAM ROCKET has"
-	line "taken command of"
-	cont "SILPH CO.!"
+	text "TEAM ROCKET heeft" ; "TEAM ROCKET has"
+	line "SILPH B.V." ; "taken command of"
+	cont "bezet!" ; "SILPH CO.!"
 	done
 
 _SilphCo4FRocket1EndBattleText::
@@ -20,37 +20,40 @@ _SilphCo4FRocket1EndBattleText::
 
 _SilphCo4FRocket1AfterBattleText::
 	text "Fwahahaha!" ; "Fwahahaha!"
-	line "My BOSS has been"
-	cont "after this place!"
+	line "Mijn BAAS zette" ; "My BOSS has been"
+	cont "zijn zinnen op" ; "after this place!"
+	cont "deze plek!"
 	done
 
 _SilphCo4FScientistBattleText::
-	text "My #MON are my"
-	line "loyal soldiers!"
+	text "Mijn #MON zijn" ; "My #MON are my"
+	line "mijn trouwe" ; "loyal soldiers!"
+	cont "soldaten!"
 	done
 
 _SilphCo4FScientistEndBattleText::
-	text "Darn!"
-	line "You weak #MON!"
+	text "Drommels!" ; "Darn!"
+	line "Zwakke #MON!" ; "You weak #MON!"
 	prompt
 
 _SilphCo4FScientistAfterBattleText::
-	text "The doors are"
-	line "electronically"
-	cont "locked! A CARD"
-	cont "KEY opens them!"
+	text "De deuren zijn" ; "The doors are"
+	line "elektronisch" ; "electronically"
+	cont "gesloten! Een" ; "locked! A CARD"
+	cont "SLEUTELKAART kan" ; "KEY opens them!"
+	cont "ze openen!"
 	done
 
 _SilphCo4FRocket2BattleText::
-	text "Intruder spotted!"
+	text "Indringer gespot!" ; "Intruder spotted!"
 	done
 
 _SilphCo4FRocket2EndBattleText::
-	text "Who"
-	line "are you?"
+	text "Wie" ; "Who"
+	line "ben jij?" ; "are you?"
 	prompt
 
 _SilphCo4FRocket2AfterBattleText::
-	text "I better tell the"
-	line "BOSS on 11F!"
+	text "Ik moet de BAAS op" ; "I better tell the"
+	line "10V waarschuwen!" ; "BOSS on 11F!"
 	done

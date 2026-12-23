@@ -1,41 +1,42 @@
 _Route23YouDontHaveTheBadgeYetText::
-	text "You can pass here"
-	line "only if you have"
-	cont "the @"
+	text "Je mag hier alleen" ; "You can pass here"
+	line "langs met de" ; "only if you have"
+	cont "@" ; "the @"
 	text_ram wNameBuffer ; MaxLength MaxItemNameLength
-	text "!"
+	text "!" ; "!"
 
-	para "You don't have the"
-	line "@"
+	para "De @" ; "You don't have the"
 	text_ram wNameBuffer ; MaxLength MaxItemNameLength
-	text " yet!"
+	text "" ; " yet!"
 
-	para "You have to have"
-	line "it to get to"
-	cont "#MON LEAGUE!@"
+	line "heb je nog niet!" ; "You have to have"
+	para "Die is nodig voor" ; "it to get to"
+	line "het #MON-" ; "#MON LEAGUE!@"
+	cont "kampioenschap!@"
 	text_end
 
 _Route23OhThatIsTheBadgeText::
-	text "You can pass here"
-	line "only if you have"
-	cont "the @"
+	text "Je mag hier alleen" ; "You can pass here"
+	line "langs met de" ; "only if you have"
+	cont "@" ; "the @"
 	text_ram wNameBuffer ; MaxLength MaxItemNameLength
-	text "!"
+	text "!" ; "!"
 
-	para "Oh! That is the"
+	para "Oh! Dat is de" ; "Oh! That is the"
 	line "@"
 	text_ram wNameBuffer ; MaxLength MaxItemNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _Route23GoRightAheadText::
 	text_start
 
-	para "OK then! Please,"
-	line "go right ahead!"
+	para "Oké dan! Ga vooral" ; "OK then! Please,"
+	line "verder!" ; "go right ahead!"
 	done
 
 _Route23VictoryRoadGateSignText::
-	text "VICTORY ROAD GATE"
-	line "- #MON LEAGUE"
+	text "VICTORY ROAD POORT" ; "VICTORY ROAD GATE"
+	line "- #MON-" ; "- #MON LEAGUE"
+	cont "KAMPIOENSCHAP"
 	done

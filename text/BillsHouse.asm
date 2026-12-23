@@ -72,7 +72,7 @@ _SSTicketNoRoomText::
 
 _BillsHouseBillWhyDontYouGoInsteadOfMeText::
 	text "Het cruiseschip de" ; "That cruise ship,"
-	line "S.S. ANNE ligt" ; "S.S.ANNE, is in"
+	line "ST. ANNE ligt" ; "S.S.ANNE, is in"
 	cont "in de haven van" ; "VERMILION CITY."
 	cont "VERMILLION CITY." ; "Its passengers"
 	cont "En mét trainers!" ; "are all trainers!"

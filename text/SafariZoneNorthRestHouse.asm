@@ -1,27 +1,27 @@
 _SafariZoneNorthRestHouseScientistText::
-	text "You can keep any"
-	line "item you find on"
-	cont "the ground here."
+	text "Alles dat je op de" ; "You can keep any"
+	line "grond vindt, mag" ; "item you find on"
+	cont "je houden." ; "the ground here."
 
-	para "But, you'll run"
-	line "out of time if"
-	cont "you try for all"
-	cont "of them at once!"
+	para "Maar je tijd zal" ; "But, you'll run"
+	line "op zijn als je" ; "out of time if"
+	cont "ze allemaal pro-" ; "you try for all"
+	cont "beert te vinden!" ; "of them at once!"
 	done
 
 _SafariZoneNorthRestHouseSafariZoneWorkerText::
-	text "Go to the deepest"
-	line "part of the"
-	cont "SAFARI ZONE. You"
-	cont "will win a prize!"
+	text "Ga naar 't diepste" ; "Go to the deepest"
+	line "deel van de" ; "part of the"
+	cont "SAFARIZONE. Dan" ; "SAFARI ZONE. You"
+	cont "win je een prijs!" ; "will win a prize!"
 	done
 
 _SafariZoneNorthRestHouseGentlemanText::
-	text "My EEVEE evolved"
-	line "into FLAREON!"
+	text "Mijn EEVEE evolu-" ; "My EEVEE evolved"
+	line "eerde in FLAREON!" ; "into FLAREON!"
 
-	para "But, a friend's"
-	line "EEVEE turned into"
-	cont "a VAPOREON!"
-	cont "I wonder why?"
+	para "Maar de EEVEE van" ; "But, a friend's"
+	line "'n vriend werd" ; "EEVEE turned into"
+	cont "een VAPOREON!" ; "a VAPOREON!"
+	cont "Waarom is dat?" ; "I wonder why?"
 	done

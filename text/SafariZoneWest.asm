@@ -3,29 +3,31 @@ _SafariZoneWestRestHouseSignText::
 	done
 
 _SafariZoneWestFindWardensTeethSignText::
-	text "REQUEST NOTICE"
+	text "OPROEPJE" ; "REQUEST NOTICE"
 
-	para "Please find the"
-	line "SAFARI WARDEN's"
-	cont "lost GOLD TEETH."
-	cont "They're around"
-	cont "here somewhere."
+	para "Vind de SAFARI-" ; "Please find the"
+	line "OPZICHTER's" ; "SAFARI WARDEN's"
+	cont "verloren GOUDEN" ; "lost GOLD TEETH."
+	cont "TANDEN. Ze zijn" ; "They're around"
+	cont "hier ergens." ; "here somewhere."
 
-	para "Reward offered!"
-	line "Contact: WARDEN"
+	para "Beloning geboden!" ; "Reward offered!"
+	line "Contact:" ; "Contact: WARDEN"
+	cont "OPZICHTER"
 	done
 
 _SafariZoneWestTrainerTipsText::
-	text "TRAINER TIPS" ; "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "Zone Exploration"
-	line "Campaign!"
+	para "Zone Ontdekkings-" ; "Zone Exploration"
+	line "campagne!" ; "Campaign!"
 
-	para "The Search for"
-	line "the SECRET HOUSE!"
+	para "De Zoektocht naar" ; "The Search for"
+	line "het GEHEIME HUIS!" ; "the SECRET HOUSE!"
 	done
 
 _SafariZoneWestSignText::
-	text "AREA 3"
-	line "EAST: CENTER AREA"
+	text "GEBIED 3" ; "AREA 3"
+	line "OOST: CENTRAAL" ; "EAST: CENTER AREA"
+	cont "GEBIED"
 	done

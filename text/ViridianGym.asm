@@ -1,21 +1,21 @@
 _ViridianGymGiovanniPreBattleText::
-	text "Fwahahaha! This is"
-	line "my hideout!"
+	text "Fwahahaha! Dit is" ; "Fwahahaha! This is"
+	line "m'n schuilplaats!" ; "my hideout!"
 
-	para "I planned to"
-	line "resurrect TEAM"
-	cont "ROCKET here!"
+	para "Ik wou hier TEAM" ; "I planned to"
+	line "ROCKET weer tot" ; "resurrect TEAM"
+	cont "leven wekken!" ; "ROCKET here!"
 
-	para "But, you have"
-	line "caught me again!"
-	cont "So be it! This"
-	cont "time, I'm not"
-	cont "holding back!"
+	para "Maar, je hebt" ; "But, you have"
+	line "me weer betrapt!" ; "caught me again!"
+	cont "Het zij zo! Deze" ; "So be it! This"
+	cont "keer hou ik me" ; "time, I'm not"
+	cont "niet in!" ; "holding back!"
 
-	para "Once more, you"
-	line "shall face"
-	cont "GIOVANNI, the"
-	cont "greatest trainer!"
+	para "Je staat wederom" ; "Once more, you"
+	line "tegenover" ; "shall face"
+	cont "GIOVANNI, de" ; "GIOVANNI, the"
+	cont "grootste trainer!" ; "greatest trainer!"
 	done
 
 _ViridianGymGiovanniReceivedEarthBadgeText::
@@ -29,83 +29,90 @@ _ViridianGymGiovanniReceivedEarthBadgeText::
 	text_end
 
 _ViridianGymGiovanniPostBattleAdviceText::
-	text "Having lost, I"
-	line "cannot face my"
-	cont "underlings!"
-	cont "TEAM ROCKET is"
-	cont "finished forever!"
+	text "Als verliezer kan" ; "Having lost, I"
+	line "ik mijn onder-" ; "cannot face my"
+	cont "danen niet onder" ; "underlings!"
+	cont "ogen zien! Het is" ; "TEAM ROCKET is"
+	cont "voorgoed gedaan" ; "finished forever!"
+	cont "met TEAM ROCKET!"
 
-	para "I will dedicate my"
-	line "life to the study"
-	cont "of #MON!"
+	para "Ik zal mijn" ; "I will dedicate my"
+	line "leven wijden aan" ; "life to the study"
+	cont "#MON-" ; "of #MON!"
+	cont "onderzoek!"
 
-	para "Let us meet again"
-	line "someday!"
-	cont "Farewell!@"
+	para "Laten we elkaar" ; "Let us meet again"
+	line "ooit weer zien!" ; "someday!"
+	cont "Vaarwel!@" ; "Farewell!@"
 	text_end
 
 _ViridianGymGiovanniEarthBadgeInfoText::
-	text "The EARTHBADGE"
-	line "makes #MON of"
-	cont "any level obey!"
+	text "De AARDEBADGE" ; "The EARTHBADGE"
+	line "zorgt dat #MON" ; "makes #MON of"
+	cont "van elk level" ; "any level obey!"
+	cont "je gehoorzamen!"
 
-	para "It is evidence of"
-	line "your mastery as a"
-	cont "#MON trainer!"
+	para "Het bewijst je" ; "It is evidence of"
+	line "meesterschap als" ; "your mastery as a"
+	cont "een #MON-" ; "#MON trainer!"
+	cont "trainer!"
 
-	para "With it, you can"
-	line "enter the #MON"
-	cont "LEAGUE!"
+	para "Hiermee kun je" ; "With it, you can"
+	line "de #MON" ; "enter the #MON"
+	cont "LEAGUE betreden!" ; "LEAGUE!"
 
-	para "It is my gift for"
-	line "your #MON"
-	cont "LEAGUE challenge!"
+	para "Het is mijn" ; "It is my gift for"
+	line "geschenk voor" ; "your #MON"
+	cont "jouw #MON-" ; "LEAGUE challenge!"
+	cont "LEAGUE-uitdaging!"
 	done
 
 _ViridianGymGiovanniReceivedTM27Text::
-	text "<PLAYER> received"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
 	line "TM27!@" ; "TM27!@"
 	text_end
 
 _ViridianGymGiovanniTM27ExplanationText::
 	text_start
 
-	para "TM27 is FISSURE!"
-	line "It will take out"
-	cont "#MON with just"
-	cont "one hit!"
+	para "TM27 is KLOOF!" ; "TM27 is FISSURE!"
+	line "Het haalt #MON" ; "It will take out"
+	cont "neer met slechts" ; "#MON with just"
+	cont "één klap!" ; "one hit!"
 
-	para "I made it when I"
-	line "ran the GYM here,"
-	cont "too long ago..."
+	para "Ik maakte het" ; "I made it when I"
+	line "toen ik de GYM" ; "ran the GYM here,"
+	cont "hier leidde," ; "too long ago..."
+	cont "te lang geleden…"
 	done
 
 _ViridianGymGiovanniTM27NoRoomText::
-	text "You do not have"
-	line "space for this!"
+	text "Je hebt hier geen" ; "You do not have"
+	line "ruimte voor!" ; "space for this!"
 	done
 
 _ViridianGymCooltrainerM1BattleText::
-	text "Heh! You must be"
-	line "running out of"
-	cont "steam by now!"
+	text "Heh! Je raakt" ; "Heh! You must be"
+	line "nu vast" ; "running out of"
+	cont "uitgeput!" ; "steam by now!"
 	done
 
 _ViridianGymCooltrainerM1EndBattleText::
-	text "I"
-	line "ran out of gas!"
+	text "Ik heb geen" ; "I"
+	line "energie meer!" ; "ran out of gas!"
 	prompt
 
 _ViridianGymCooltrainerM1AfterBattleText::
-	text "You need power to"
-	line "keep up with our"
-	cont "GYM LEADER!"
+	text "Je hebt kracht" ; "You need power to"
+	line "nodig om onze" ; "keep up with our"
+	cont "GYMLEIDER" ; "GYM LEADER!"
+	cont "bij te benen!"
 	done
 
 _ViridianGymHiker1BattleText::
-	text "Rrrroar! I'm"
-	line "working myself"
-	cont "into a rage!"
+	text "Grrrraaa! Ik" ; "Rrrroar! I'm"
+	line "krijg een" ; "working myself"
+	cont "woedeaanval!" ; "into a rage!"
 	done
 
 _ViridianGymHiker1EndBattleText::
@@ -113,62 +120,66 @@ _ViridianGymHiker1EndBattleText::
 	prompt
 
 _ViridianGymHiker1AfterBattleText::
-	text "I'm still not"
-	line "worthy!"
+	text "Ik ben nog" ; "I'm still not"
+	line "steeds niet" ; "worthy!"
+	cont "goed genoeg!"
 	done
 
 _ViridianGymRocker1BattleText::
-	text "#MON and I, we"
-	line "make wonderful"
-	cont "music together!"
+	text "Ik maak prachtige" ; "#MON and I, we"
+	line "muziek samen" ; "make wonderful"
+	cont "met #MON!" ; "music together!"
 	done
 
 _ViridianGymRocker1EndBattleText::
-	text "You are in"
-	line "perfect harmony!"
+	text "Je bent in per-" ; "You are in"
+	line "fecte harmonie!" ; "perfect harmony!"
 	prompt
 
 _ViridianGymRocker1AfterBattleText::
-	text "Do you know the"
-	line "identity of our"
-	cont "GYM LEADER?"
+	text "Weet jij de" ; "Do you know the"
+	line "identiteit van" ; "identity of our"
+	cont "onze GYMLEIDER?" ; "GYM LEADER?"
 	done
 
 _ViridianGymHiker2BattleText::
-	text "Karate is the"
-	line "ultimate form of"
-	cont "martial arts!"
+	text "Karate is de" ; "Karate is the"
+	line "ultieme" ; "ultimate form of"
+	cont "vechtsport!" ; "martial arts!"
 	done
 
 _ViridianGymHiker2EndBattleText::
-	text "Atcho!"
+	text "Hatsjoe!" ; "Atcho!"
 	prompt
 
 _ViridianGymHiker2AfterBattleText::
-	text "If my #MON"
-	line "were as good at"
-	cont "Karate as I..."
+	text "Als mijn #MON" ; "If my #MON"
+	line "zo goed in" ; "were as good at"
+	cont "karate waren" ; "Karate as I..."
+	cont "als ik..."
 	done
 
 _ViridianGymCooltrainerM2BattleText::
-	text "The truly talented"
-	line "win with style!"
+	text "De ware talenten" ; "The truly talented"
+	line "winnen in stijl!" ; "win with style!"
 	done
 
 _ViridianGymCooltrainerM2EndBattleText::
-	text "I"
-	line "lost my grip!"
+	text "Ik verloor" ; "I"
+	line "mijn grip!" ; "lost my grip!"
 	prompt
 
 _ViridianGymCooltrainerM2AfterBattleText::
-	text "The LEADER will"
-	line "scold me!"
+	text "De LEIDER zal" ; "The LEADER will"
+	line "me een preek" ; "scold me!"
+	cont "geven!"
 	done
 
 _ViridianGymHiker3BattleText::
-	text "I'm the KARATE"
-	line "KING! Your fate"
-	cont "rests with me!"
+	text "Ik ben de" ; "I'm the KARATE"
+	line "KARATEKONING!" ; "KING! Your fate"
+	cont "Je lot ligt" ; "rests with me!"
+	cont "in mijn handen!"
 	done
 
 _ViridianGymHiker3EndBattleText::
@@ -176,66 +187,69 @@ _ViridianGymHiker3EndBattleText::
 	prompt
 
 _ViridianGymHiker3AfterBattleText::
-	text "#MON LEAGUE?" ; "#MON LEAGUE?"
-	line "You? Don't get"
-	cont "cocky!"
+	text "#MON-LEAGUE?" ; "#MON LEAGUE?"
+	line "Jij? Niet" ; "You? Don't get"
+	cont "overmoedig raken!" ; "cocky!"
 	done
 
 _ViridianGymRocker2BattleText::
-	text "Your #MON will"
-	line "cower at the"
-	cont "crack of my whip!"
+	text "Je #MON zullen" ; "Your #MON will"
+	line "sidderen bij" ; "cower at the"
+	cont "de zwiep van" ; "crack of my whip!"
+	cont "mijn zweep!"
 	done
 
 _ViridianGymRocker2EndBattleText::
-	text "Yowch!"
-	line "Whiplash!"
+	text "Au!" ; "Yowch!"
+	line "Zweepslag!" ; "Whiplash!"
 	prompt
 
 _ViridianGymRocker2AfterBattleText::
-	text "Wait! I was just"
-	line "careless!"
+	text "Wacht! Ik was" ; "Wait! I was just"
+	line "roekeloos!" ; "careless!"
 	done
 
 _ViridianGymCooltrainerM3BattleText::
-	text "VIRIDIAN GYM was" ; "VIRIDIAN GYM was"
-	line "closed for a long"
-	cont "time, but now our"
-	cont "LEADER is back!"
+	text "VIRIDIAN-GYM was" ; "VIRIDIAN GYM was"
+	line "lange tijd dicht," ; "closed for a long"
+	cont "maar nu is onze" ; "time, but now our"
+	cont "LEIDER terug!" ; "LEADER is back!"
 	done
 
 _ViridianGymCooltrainerM3EndBattleText::
-	text "I"
-	line "was beaten?"
+	text "Ik ben" ; "I"
+	line "verslagen?" ; "was beaten?"
 	prompt
 
 _ViridianGymCooltrainerM3AfterBattleText::
-	text "You can go on to"
-	line "#MON LEAGUE" ; "#MON LEAGUE"
-	cont "only by defeating"
-	cont "our GYM LEADER!"
+	text "Je kan de #MON" ; "You can go on to"
+	line "LEAGUE alleen be-" ; "#MON LEAGUE"
+	cont "treden als je de" ; "only by defeating"
+	cont "LEIDER verslaat!" ; "our GYM LEADER!"
 	done
 
 _ViridianGymGuidePreBattleText::
-	text "Yo! Champ in"
-	line "making!"
+	text "Yo! Kampioen" ; "Yo! Champ in"
+	line "in wording!" ; "making!"
 
-	para "Even I don't know"
-	line "VIRIDIAN LEADER's"
-	cont "identity!"
+	para "Zelfs ik weet" ; "Even I don't know"
+	line "niets over" ; "VIRIDIAN LEADER's"
+	cont "VIRIDIAN's LEIDER!" ; "identity!"
 
-	para "This will be the"
-	line "toughest of all"
-	cont "the GYM LEADERs!"
+	para "Dit wordt de" ; "This will be the"
+	line "sterkste van alle" ; "toughest of all"
+	cont "GYMLEIDERs!" ; "the GYM LEADERs!"
 
-	para "I heard that the"
-	line "trainers here"
-	cont "like ground-type"
-	cont "#MON!"
+	para "Ik heb gehoord" ; "I heard that the"
+	line "dat de trainers" ; "trainers here"
+	cont "hier van grond-" ; "like ground-type"
+	cont "type #MON" ; "#MON!"
+	cont "houden!"
 	done
 
 _ViridianGymGuidePostBattleText::
-	text "Blow me away!"
-	line "GIOVANNI was the"
-	cont "GYM LEADER here?"
+	text "Asjemenou!" ; "Blow me away!"
+	line "GIOVANNI was" ; "GIOVANNI was the"
+	cont "de GYMLEIDER" ; "GYM LEADER here?"
+	cont "hier?"
 	done

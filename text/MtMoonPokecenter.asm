@@ -1,19 +1,19 @@
 _MtMoonPokecenterYoungsterText::
-	text "I've 6 # BALLs"
-	line "set in my belt."
+	text "Ik heb 6 #-" ; "I've 6 # BALLs"
+	line "BALLEN op zak." ; "set in my belt."
 
-	para "At most, you can"
-	line "carry 6 #MON."
+	para "Je mag 6 #MON" ; "At most, you can"
+	line "met je mee hebben." ; "carry 6 #MON."
 	done
 
 _MtMoonPokecenterGentlemanText::
-	text "TEAM ROCKET"
-	line "attacks CERULEAN"
-	cont "citizens..."
+	text "TEAM ROCKET valt" ; "TEAM ROCKET"
+	line "mensen uit CERU-" ; "attacks CERULEAN"
+	cont "LEAN lastig..." ; "citizens..."
 
 	para "TEAM ROCKET is" ; "TEAM ROCKET is"
-	line "always in the"
-	cont "news!"
+	line "altijd op het" ; "always in the"
+	cont "nieuws!" ; "news!"
 	done
 
 _MtMoonPokecenterClipboardText::
@@ -21,28 +21,28 @@ _MtMoonPokecenterClipboardText::
 	done
 
 _MtMoonPokecenterMagikarpSalesmanIGotADealText::
-	text "MAN: Hello, there!"
-	line "Have I got a deal"
-	cont "just for you!"
+	text "MAN: Hallootjes!" ; "MAN: Hello, there!"
+	line "Ik heb hier een" ; "Have I got a deal"
+	cont "topdeal voor je!" ; "just for you!"
 
-	para "I'll let you have"
-	line "a swell MAGIKARP"
-	cont "for just ¥500!"
-	cont "What do you say?"
+	para "Je mag deze super-" ; "I'll let you have"
+	line "speciale MAGIKARP" ; "a swell MAGIKARP"
+	cont "voor ¥500 hebben!" ; "for just ¥500!"
+	cont "Wat zeg je ervan?" ; "What do you say?"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoText::
-	text "No? I'm only"
-	line "doing this as a"
-	cont "favor to you!"
+	text "Nee? Ik doe dit" ; "No? I'm only"
+	line "speciaal voor je," ; "doing this as a"
+	cont "en je zegt nee?" ; "favor to you!"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoMoneyText::
-	text "You'll need more"
-	line "money than that!"
+	text "Je zal meer geld" ; "You'll need more"
+	line "nodig hebben!" ; "money than that!"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoRefundsText::
-	text "MAN: Well, I don't"
-	line "give refunds!"
+	text "MAN: Geld terug?" ; "MAN: Well, I don't"
+	line "Ken ik jou dan?" ; "give refunds!"
 	done

@@ -1,29 +1,30 @@
 _PokemonMansion1FScientistBattleText::
-	text "Who are you? There"
-	line "shouldn't be"
-	cont "anyone here."
+	text "Wie ben jij?" ; "Who are you? There"
+	line "Hier zou niemand" ; "shouldn't be"
+	cont "moeten zijn." ; "anyone here."
 	done
 
 _PokemonMansion1FScientistEndBattleText::
-	text "Ouch!"
+	text "Auw!" ; "Ouch!"
 	prompt
 
 _PokemonMansion1FScientistAfterBattleText::
-	text "A key? I don't"
-	line "know what you're"
-	cont "talking about."
+	text "Een sleutel? Ik" ; "A key? I don't"
+	line "weet niet waar je" ; "know what you're"
+	cont "het over hebt." ; "talking about."
 	done
 
 _PokemonMansion1FSwitchText::
-	text "A secret switch!"
+	text "Een geheime" ; "A secret switch!"
+	line "schakelaar!"
 
-	para "Press it?"
+	para "Erop drukken?" ; "Press it?"
 	done
 
 _PokemonMansion1FSwitchPressedText::
-	text "Who wouldn't?"
+	text "Wie niet?" ; "Who wouldn't?"
 	prompt
 
 _PokemonMansion1FSwitchNotPressedText::
-	text "Not quite yet!"
+	text "Nu nog niet!" ; "Not quite yet!"
 	done

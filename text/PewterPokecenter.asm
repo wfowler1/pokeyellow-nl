@@ -1,24 +1,24 @@
 _PewterPokecenterGentlemanText::
-	text "What!?"
+	text "Wat!?" ; "What!?"
 
-	para "TEAM ROCKET is"
-	line "at MT.MOON? Huh?"
-	cont "I'm on the phone!"
+	para "TEAM ROCKET is op" ; "TEAM ROCKET is"
+	line "de MAANBERG? Huh?" ; "at MT.MOON? Huh?"
+	cont "Ik zit te bellen!" ; "I'm on the phone!"
 
-	para "Scram!"
+	para "Wegwezen jij!" ; "Scram!"
 	done
 
 _PewterPokecenterText3::
-	text "#MON CENTERS"
-	line "are wonderful!"
+	text "#MONCENTRA zijn" ; "#MON CENTERS"
+	line "fantastisch!" ; "are wonderful!"
 
-	para "They heal #MON"
-	line "completely."
+	para "Ze herstellen je" ; "They heal #MON"
+	line "#MON volledig." ; "completely."
 
-	para "Even conditions"
-	line "like sleep, burn,"
-	cont "poison and others"
-	cont "are cured."
+	para "Zelfs condities," ; "Even conditions"
+	line "zoals verlamming," ; "like sleep, burn,"
+	cont "gif en slaap zijn" ; "poison and others"
+	cont "geen probleem." ; "are cured."
 	done
 
 _PewterPokecenterJigglypuffText::

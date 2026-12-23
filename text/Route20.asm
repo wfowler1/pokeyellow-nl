@@ -1,155 +1,155 @@
 _Route20Swimmer1BattleText::
-	text "The water is"
-	line "shallow here."
+	text "Het water is hier" ; "The water is"
+	line "ondiep." ; "shallow here."
 	done
 
 _Route20Swimmer1EndBattleText::
-	text "Splash!"
+	text "Spetter!" ; "Splash!"
 	prompt
 
 _Route20Swimmer1AfterBattleText::
-	text "I wish I could"
-	line "ride my #MON."
+	text "Kon ik mijn #-" ; "I wish I could"
+	line "MON maar berijden." ; "ride my #MON."
 	done
 
 _Route20Swimmer2BattleText::
-	text "SEAFOAM is a"
-	line "quiet getaway!"
+	text "ZEESCHUIM is een" ; "SEAFOAM is a"
+	line "stille vakantie!" ; "quiet getaway!"
 	done
 
 _Route20Swimmer2EndBattleText::
-	text "Quit it!"
+	text "Stil!" ; "Quit it!"
 	prompt
 
 _Route20Swimmer2AfterBattleText::
-	text "There's a huge"
-	line "cavern underneath"
-	cont "this island."
+	text "Er is een giganti-" ; "There's a huge"
+	line "sche grot onder" ; "cavern underneath"
+	cont "dit eiland." ; "this island."
 	done
 
 _Route20Swimmer3BattleText::
-	text "I love floating"
-	line "with the fishes!"
+	text "Ik houd van drij-" ; "I love floating"
+	line "ven met de vissen." ; "with the fishes!"
 	done
 
 _Route20Swimmer3EndBattleText::
-	text "Yowch!"
+	text "Au!" ; "Yowch!"
 	prompt
 
 _Route20Swimmer3AfterBattleText::
-	text "Want to float"
-	line "with me?"
+	text "Wil je samen" ; "Want to float"
+	line "drijven?" ; "with me?"
 	done
 
 _Route20Swimmer4BattleText::
-	text "Are you on"
-	line "vacation too?"
+	text "Ben jij ook op" ; "Are you on"
+	line "vakantie?" ; "vacation too?"
 	done
 
 _Route20Swimmer4EndBattleText::
-	text "No"
-	line "mercy at all!"
+	text "Überhaupt geen" ; "No"
+	line "medelijden!" ; "mercy at all!"
 	prompt
 
 _Route20Swimmer4AfterBattleText::
-	text "SEAFOAM used to"
-	line "be one island!"
+	text "ZEESCHUIM was ooit" ; "SEAFOAM used to"
+	line "één eiland!" ; "be one island!"
 	done
 
 _Route20Swimmer5BattleText::
-	text "Check out my buff"
-	line "physique!"
+	text "Kijk mijn gespier-" ; "Check out my buff"
+	line "de lichaam!" ; "physique!"
 	done
 
 _Route20Swimmer5EndBattleText::
-	text "Wimpy!"
+	text "Slap!" ; "Wimpy!"
 	prompt
 
 _Route20Swimmer5AfterBattleText::
-	text "I should've been"
-	line "buffing up my"
-	cont "#MON, not me!"
+	text "Ik had mijn #-" ; "I should've been"
+	line "MON moeten trai-" ; "buffing up my"
+	cont "nen, niet mezelf!" ; "#MON, not me!"
 	done
 
 _Route20Swimmer6BattleText::
-	text "Why are you"
-	line "riding a #MON?"
-	cont "Can't you swim?"
+	text "Waarom rijd je op" ; "Why are you"
+	line "een #MON? Kun" ; "riding a #MON?"
+	cont "je niet zwemmen?" ; "Can't you swim?"
 	done
 
 _Route20Swimmer6EndBattleText::
-	text "Ouch!"
-	line "Torpedoed!"
+	text "Au!" ; "Ouch!"
+	line "Getorpedeerd!" ; "Torpedoed!"
 	prompt
 
 _Route20Swimmer6AfterBattleText::
-	text "Riding a #MON"
-	line "sure looks fun!"
+	text "Een #MON berij-" ; "Riding a #MON"
+	line "den klinkt leuk!" ; "sure looks fun!"
 	done
 
 _Route20CooltrainerMBattleText::
-	text "I rode my bird"
-	line "#MON here!"
+	text "Ik kwam hier op" ; "I rode my bird"
+	line "een vogel-#MON!" ; "#MON here!"
 	done
 
 _Route20CooltrainerMEndBattleText::
-	text "Oh"
-	line "no!"
+	text "Oh" ; "Oh"
+	line "nee!" ; "no!"
 	prompt
 
 _Route20CooltrainerMAfterBattleText::
-	text "My birds can't"
-	line "FLY me back!"
+	text "Ik kan niet terug" ; "My birds can't"
+	line "VLIEGEN!" ; "FLY me back!"
 	done
 
 _Route20Swimmer7BattleText::
-	text "My boy friend gave"
-	line "me big pearls!"
+	text "Mijn vriend gaf me" ; "My boy friend gave"
+	line "grote parels!" ; "me big pearls!"
 	done
 
 _Route20Swimmer7EndBattleText::
-	text "Don't"
-	line "touch my pearls!"
+	text "Blijf van mijn" ; "Don't"
+	line "parels af!" ; "touch my pearls!"
 	prompt
 
 _Route20Swimmer7AfterBattleText::
-	text "Will my pearls"
-	line "grow bigger"
-	cont "inside CLOYSTER?"
+	text "Kunnen mijn parels" ; "Will my pearls"
+	line "in een CLOYSTER" ; "grow bigger"
+	cont "groter groeien?" ; "inside CLOYSTER?"
 	done
 
 _Route20Swimmer8BattleText::
-	text "I swam here from"
-	line "CINNABAR ISLAND!"
+	text "Ik zwom hier van" ; "I swam here from"
+	line "CINNABAR ISLAND!" ; "CINNABAR ISLAND!"
 	done
 
 _Route20Swimmer8EndBattleText::
-	text "I'm"
-	line "so disappointed!"
+	text "Ik ben zo" ; "I'm"
+	line "teleurgesteld!" ; "so disappointed!"
 	prompt
 
 _Route20Swimmer8AfterBattleText::
-	text "#MON have"
-	line "taken over an"
-	cont "abandoned mansion"
-	cont "on CINNABAR!"
+	text "#MON hebben op" ; "#MON have"
+	line "CINNABAR een ver-" ; "taken over an"
+	cont "laten villa over-" ; "abandoned mansion"
+	cont "genomen!" ; "on CINNABAR!"
 	done
 
 _Route20Swimmer9BattleText::
-	text "CINNABAR, in the"
-	line "west, has a LAB"
-	cont "for #MON."
+	text "CINNABAR, naar het" ; "CINNABAR, in the"
+	line "westen, heeft een" ; "west, has a LAB"
+	cont "LAB voor #MON." ; "for #MON."
 	done
 
 _Route20Swimmer9EndBattleText::
-	text "Wait!"
+	text "Wacht!" ; "Wait!"
 	prompt
 
 _Route20Swimmer9AfterBattleText::
-	text "CINNABAR is a "
-	line "volcanic island!"
+	text "CINNABAR is een" ; "CINNABAR is a "
+	line "vulkanisch eiland!" ; "volcanic island!"
 	done
 
 _Route20SeafoamIslandsSignText::
-	text "SEAFOAM ISLANDS"
+	text "ZEESCHUIM-EILANDEN" ; "SEAFOAM ISLANDS"
 	done

@@ -1,130 +1,130 @@
 _MtMoonJessieJamesText1::
-	text "Stop right there!@"
+	text "Stop meteen!@" ; "Stop right there!@"
 	text_end
 
 _MtMoonJessieJamesText2::
-	text "That fossil is"
-	line "TEAM ROCKET's!"
+	text "Dat fossiel is van" ; "That fossil is"
+	line "TEAM ROCKET!" ; "TEAM ROCKET's!"
 
-	para "Surrender now, or "
-	line "prepare to fight!"
+	para "Wij zijn sneller" ; "Surrender now, or "
+	line "dan het licht!" ; "prepare to fight!"
 	done
 
 _MtMoonJessieJamesText3::
-	text "A"
-	line "brat beat us?"
+	text "Een ettertje heeft" ; "A"
+	line "ons verslagen?" ; "brat beat us?"
 	prompt
 
 _MtMoonJessieJamesText4::
-	text "TEAM ROCKET, blast"
-	line "off at the speed"
-	cont "of light!@"
+	text "TEAM ROCKET schiet" ; "TEAM ROCKET, blast"
+	line "er weer eens" ; "off at the speed"
+	cont "vandoor!@" ; "of light!@"
 	text_end
 
 _MtMoonB2FDomeFossilYouWantText::
-	text "You want the"
-	line "DOME FOSSIL?" ; "DOME FOSSIL?"
+	text "Wil je graag het" ; "You want the"
+	line "KOEPELFOSSIEL?" ; "DOME FOSSIL?"
 	done
 
 _MtMoonB2FHelixFossilYouWantText::
-	text "You want the"
-	line "HELIX FOSSIL?" ; "HELIX FOSSIL?"
+	text "Wil je graag het" ; "You want the"
+	line "HELIXFOSSIEL?" ; "HELIX FOSSIL?"
 	done
 
 _MtMoonB2FReceivedFossilText::
-	text "<PLAYER> got the"
+	text "<PLAYER> ontving" ; "<PLAYER> got the"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
 	text "!@" ; "!@"
 	text_end
 
 _MtMoonB2FYouHaveNoRoomText::
-	text "Look, you've got"
-	line "no room for this.@"
+	text "Kijk, je hebt hier" ; "Look, you've got"
+	line "geen ruimte voor.@" ; "no room for this.@"
 	text_end
 
 _MtMoonB2FSuperNerdTheyreBothMineText::
-	text "Hey, stop!"
+	text "Hé, stop!" ; "Hey, stop!"
 
-	para "I found these"
-	line "fossils! They're"
-	cont "both mine!"
+	para "Die fossielen zijn" ; "I found these"
+	line "van mij! Ik heb" ; "fossils! They're"
+	cont "ze gevonden!" ; "both mine!"
 	done
 
 _MtMoonB2FSuperNerdOkIllShareText::
-	text "OK!"
-	line "I'll share!"
+	text "Oké, vooruit!" ; "OK!"
+	line "Ik zal delen!" ; "I'll share!"
 	prompt
 
 _MtMoonB2fSuperNerdEachTakeOneText::
-	text "We'll each take"
-	line "one!"
-	cont "No being greedy!"
+	text "We nemen er alle-" ; "We'll each take"
+	line "bei eentje!" ; "one!"
+	cont "Geen hebberigheid!" ; "No being greedy!"
 	done
 
 _MtMoonB2FSuperNerdTheresAPokemonLabText::
-	text "Far away, on"
-	line "CINNABAR ISLAND,"
-	cont "there's a #MON"
-	cont "LAB."
+	text "Er is een #MON-" ; "Far away, on"
+	line "LAB op CINNABAR-" ; "CINNABAR ISLAND,"
+	cont "EILAND. Dat is" ; "there's a #MON"
+	cont "hier ver vandaan." ; "LAB."
 
-	para "They do research"
-	line "on regenerating"
-	cont "fossils."
+	para "Zij doen onderzoek" ; "They do research"
+	line "om fossielen tot" ; "on regenerating"
+	cont "leven te wekken." ; "fossils."
 	done
 
 _MtMoonB2FSuperNerdThenThisIsMineText::
-	text "All right. Then"
-	line "this is mine!@"
+	text "Prima keus. Dan is" ; "All right. Then"
+	line "dit de mijne!@" ; "this is mine!@"
 	text_end
 
 _MtMoonB2FRocket2BattleText::
-	text "We, TEAM ROCKET,"
-	line "are #MON"
+	text "Wij, TEAM ROCKET," ; "We, TEAM ROCKET,"
+	line "zijn #MON-" ; "are #MON"
 	cont "gangsters!" ; "gangsters!"
 	done
 
 _MtMoonB2FRocket2EndBattleText::
-	text "I blew"
-	line "it!"
+	text "Ik ben de lucht" ; "I blew"
+	line "in gevlogen!" ; "it!"
 	prompt
 
 _MtMoonB2FRocket2AfterBattleText::
-	text "Darn it all! My"
-	line "associates won't"
-	cont "stand for this!"
+	text "Verdorie zeg! Mijn" ; "Darn it all! My"
+	line "kameraden zullen" ; "associates won't"
+	cont "me wreken!" ; "stand for this!"
 	done
 
 _MtMoonB2FRocket3BattleText::
-	text "We're pulling a"
-	line "big job here!"
-	cont "Get lost, kid!"
+	text "Wij ondergaan hier" ; "We're pulling a"
+	line "'n grote operatie!" ; "big job here!"
+	cont "Rot op, ettertje!" ; "Get lost, kid!"
 	done
 
 _MtMoonB2FRocket3EndBattleText::
-	text "So, you"
-	line "are good."
+	text "Zo zeg, jij" ; "So, you"
+	line "bent best goed." ; "are good."
 	prompt
 
 _MtMoonB2FRocket3AfterBattleText::
-	text "If you find a"
-	line "fossil, give it"
-	cont "to me and scram!"
+	text "Mocht je 'n fossiel" ; "If you find a"
+	line "vinden, dan is ie" ; "fossil, give it"
+	cont "van TEAM ROCKET!" ; "to me and scram!"
 	done
 
 _MtMoonB2FRocket4BattleText::
-	text "Little kids"
-	line "should leave"
-	cont "grown-ups alone!"
+	text "Ettertjes moeten" ; "Little kids"
+	line "respect tonen aan" ; "should leave"
+	cont "volwassen mensen!" ; "grown-ups alone!"
 	done
 
 _MtMoonB2FRocket4EndBattleText::
-	text "I'm"
-	line "steamed!"
+	text "Ik kook werkelijk" ; "I'm"
+	line "van woede!" ; "steamed!"
 	prompt
 
 _MtMoonB2FRocket4AfterBattleText::
-	text "#MON lived"
-	line "here long before"
-	cont "people came."
+	text "#MON woonden" ; "#MON lived"
+	line "hier lang voordat" ; "here long before"
+	cont "mensen kwamen." ; "people came."
 	done

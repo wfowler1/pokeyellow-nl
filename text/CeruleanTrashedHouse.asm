@@ -1,36 +1,36 @@
 _CeruleanTrashedHouseFishingGuruTheyStoleATMText::
-	text "Those miserable"
+	text "Die ellendige" ; "Those miserable"
 	line "ROCKETs!" ; "ROCKETs!"
 
-	para "Look what they"
-	line "did here!"
+	para "Kijk dan wat ze" ; "Look what they"
+	line "gedaan hebben!" ; "did here!"
 
-	para "They stole a TM"
-	line "for teaching"
-	cont "#MON how to"
-	cont "DIG holes!"
+	para "Ze hebben een TM" ; "They stole a TM"
+	line "gestolen die" ; "for teaching"
+	cont "#MON leert ga-" ; "#MON how to"
+	cont "ten te GRAVEN!" ; "DIG holes!"
 
-	para "That cost me a"
-	line "bundle, it did!"
+	para "Kostte me een for-" ; "That cost me a"
+	line "tuin, weet je!" ; "bundle, it did!"
 	done
 
 _CeruleanTrashedHouseFishingGuruWhatsLostIsLostText::
-	text "I figure what's"
-	line "lost is lost!"
+	text "Ik denk dan:" ; "I figure what's"
+	line "weg is weg!" ; "lost is lost!"
 
-	para "I decided to teach"
-	line "DIGLETT how to"
-	cont "DIG without a TM!"
+	para "Ik heb besloten" ; "I decided to teach"
+	line "DIGLETT te leren" ; "DIGLETT how to"
+	cont "GRAVEN zonder TM!" ; "DIG without a TM!"
 	done
 
 _CeruleanTrashedHouseGirlText::
-	text "TEAM ROCKET must"
-	line "be trying to DIG"
-	cont "their way into no"
-	cont "good!"
+	text "TEAM ROCKET pro-" ; "TEAM ROCKET must"
+	line "beert vast naar" ; "be trying to DIG"
+	cont "iets akeligs te" ; "their way into no"
+	cont "GRAVEN!" ; "good!"
 	done
 
 _CeruleanTrashedHouseWallHoleText::
-	text "TEAM ROCKET left"
-	line "a way out!"
+	text "TEAM ROCKET liet" ; "TEAM ROCKET left"
+	line "een gat achter!" ; "a way out!"
 	done

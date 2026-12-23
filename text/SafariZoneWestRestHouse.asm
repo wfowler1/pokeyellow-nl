@@ -1,19 +1,21 @@
 _SafariZoneWestRestHouseScientistText::
-	text "Tossing ROCKs at"
-	line "#MON might"
-	cont "make them run,"
-	cont "but they'll be"
-	cont "easier to catch."
+	text "STENEN gooien" ; "Tossing ROCKs at"
+	line "naar #MON kan" ; "#MON might"
+	cont "ze laten vlucht-" ; "make them run,"
+	cont "en, maar ze zul-" ; "but they'll be"
+	cont "len makkelijker" ; "easier to catch."
+	cont "te vangen zijn."
 	done
 
 _SafariZoneWestRestHouseCooltrainerMText::
-	text "Using BAIT will"
-	line "make #MON"
-	cont "easier to catch."
+	text "Gebruik AAS om" ; "Using BAIT will"
+	line "#MON makke-" ; "make #MON"
+	cont "lijker te vangen." ; "easier to catch."
 	done
 
 _SafariZoneWestRestHouseSilphWorkerFText::
-	text "I hiked a lot, but"
-	line "I didn't see any"
-	cont "#MON I wanted."
+	text "Ik wandelde veel," ; "I hiked a lot, but"
+	line "maar ik zag geen" ; "I didn't see any"
+	cont "#MON die ik" ; "#MON I wanted."
+	cont "wilde hebben."
 	done

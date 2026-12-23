@@ -1,130 +1,130 @@
 _FightingDojoKarateMasterText::
-	text "Grunt!"
+	text "Grr!" ; "Grunt!"
 
-	para "I am the KARATE"
-	line "MASTER! I am the"
-	cont "LEADER here!"
+	para "Ik ben de KARATE-" ; "I am the KARATE"
+	line "MEESTER! Ik ben" ; "MASTER! I am the"
+	cont "de LEIDER hier!" ; "LEADER here!"
 
-	para "You wish to"
-	line "challenge us?"
-	cont "Expect no mercy!"
+	para "Je wil ons uit-" ; "You wish to"
+	line "dagen? Verwacht" ; "challenge us?"
+	cont "geen genade!" ; "Expect no mercy!"
 
-	para "Fwaaa!"
+	para "Hiyaa!" ; "Fwaaa!"
 	done
 
 _FightingDojoKarateMasterDefeatedText::
-	text "Hwa!"
-	line "Arrgh! Beaten!"
+	text "Huwaa!" ; "Hwa!"
+	line "Arrg! Verslagen!" ; "Arrgh! Beaten!"
 	prompt
 
 _FightingDojoKarateMasterIWillGiveYouAPokemonText::
-	text "Indeed, I have"
-	line "lost!"
+	text "Jawel, ik heb" ; "Indeed, I have"
+	line "verloren!" ; "lost!"
 
-	para "But, I beseech"
-	line "you, do not take"
-	cont "our emblem as"
-	cont "your trophy!"
+	para "Maar, alsjeblieft," ; "But, I beseech"
+	line "neem niet ons" ; "you, do not take"
+	cont "embleem als je" ; "our emblem as"
+	cont "trofee!" ; "your trophy!"
 
-	para "In return, I will"
-	line "give you a prized"
-	cont "fighting #MON!"
+	para "Ik zal je een" ; "In return, I will"
+	line "beprezen vecht-" ; "give you a prized"
+	cont "#MON geven!" ; "fighting #MON!"
 
-	para "Choose whichever"
-	line "one you like!"
+	para "Kies welke je" ; "Choose whichever"
+	line "zou willen!" ; "one you like!"
 	done
 
 _FightingDojoKarateMasterStayAndTrainWithUsText::
 	text "Ho!" ; "Ho!"
 
-	para "Stay and train at"
-	line "Karate with us!"
+	para "Blijf en train" ; "Stay and train at"
+	line "karate met ons!" ; "Karate with us!"
 	done
 
 _FightingDojoBlackbelt1BattleText::
-	text "Hoargh! Take your"
-	line "shoes off!"
+	text "Hrr! Trek je" ; "Hoargh! Take your"
+	line "schoenen uit!" ; "shoes off!"
 	done
 
 _FightingDojoBlackbelt1EndBattleText::
-	text "I give"
-	line "up!"
+	text "Ik geef" ; "I give"
+	line "op!" ; "up!"
 	prompt
 
 _FightingDojoBlackbelt1AfterBattleText::
-	text "You wait 'til you"
-	line "see our Master!"
+	text "Wacht tot je onze" ; "You wait 'til you"
+	line "Meester ziet!" ; "see our Master!"
 
-	para "I'm a small fry"
-	line "compared to him!"
+	para "Ik ben niks verge-" ; "I'm a small fry"
+	line "leken met hem!" ; "compared to him!"
 	done
 
 _FightingDojoBlackbelt2BattleText::
-	text "I hear you're"
-	line "good! Show me!"
+	text "Je schijnt goed te" ; "I hear you're"
+	line "zijn! Laat zien!" ; "good! Show me!"
 	done
 
 _FightingDojoBlackbelt2EndBattleText::
-	text "Judge!"
-	line "1 point!"
+	text "Jury!" ; "Judge!"
+	line "1 punt!" ; "1 point!"
 	prompt
 
 _FightingDojoBlackbelt2AfterBattleText::
-	text "Our Master is a"
-	line "pro fighter!"
+	text "Onze Meester is" ; "Our Master is a"
+	line "een pro-vechter." ; "pro fighter!"
 	done
 
 _FightingDojoBlackbelt3BattleText::
-	text "Nothing tough"
-	line "frightens me!"
+	text "Hij deinst nergens" ; "Nothing tough"
+	line "voor terug!" ; "frightens me!"
 
-	para "I break boulders"
-	line "for training!"
+	para "Ik breek rotsen" ; "I break boulders"
+	line "om te trainen!" ; "for training!"
 	done
 
 _FightingDojoBlackbelt3EndBattleText::
-	text "Yow!"
-	line "Stubbed fingers!"
+	text "Jij! Gekneusde" ; "Yow!"
+	line "vingers!" ; "Stubbed fingers!"
 	prompt
 
 _FightingDojoBlackbelt3AfterBattleText::
-	text "The only thing"
-	line "that frightens us"
-	cont "is psychic power!"
+	text "Alleen psychische" ; "The only thing"
+	line "krachten maken" ; "that frightens us"
+	cont "ons bang!" ; "is psychic power!"
 	done
 
 _FightingDojoBlackbelt4BattleText::
-	text "Hoohah!"
+	text "Hoehaa!" ; "Hoohah!"
 
-	para "You're trespassing"
-	line "in our FIGHTING"
-	cont "DOJO!"
+	para "Je dringt zomaar" ; "You're trespassing"
+	line "onze VECHTDOJO" ; "in our FIGHTING"
+	cont "binnen!" ; "DOJO!"
 	done
 
 _FightingDojoBlackbelt4EndBattleText::
-	text "Oof!"
-	line "I give up!"
+	text "Oef!" ; "Oof!"
+	line "Ik geef op!" ; "I give up!"
 	prompt
 
 _FightingDojoBlackbelt4AfterBattleText::
-	text "The prime fighters"
-	line "across the land"
-	cont "train here."
+	text "De beste vechters" ; "The prime fighters"
+	line "van het land" ; "across the land"
+	cont "trainen hier." ; "train here."
 	done
 
 _FightingDojoHitmonleePokeBallText::
-	text "You want the"
-	line "hard-kicking"
+	text "Je wil de" ; "You want the"
+	line "hard schoppende" ; "hard-kicking"
 	cont "HITMONLEE?" ; "HITMONLEE?"
 	done
 
 _FightingDojoHitmonchanPokeBallText::
-	text "You want the"
-	line "piston-punching"
+	text "Je wil de" ; "You want the"
+	line "hard slaande" ; "piston-punching"
 	cont "HITMONCHAN?" ; "HITMONCHAN?"
 	done
 
 _FightingDojoBetterNotGetGreedyText::
-	text "Better not get"
-	line "greedy..."
+	text "Niet hebberig" ; "Better not get"
+	line "worden..." ; "greedy..."
 	done

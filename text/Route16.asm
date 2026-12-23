@@ -1,120 +1,120 @@
 _Route16Biker1BattleText::
-	text "What do you want?"
+	text "Wat mot je?" ; "What do you want?"
 	done
 
 _Route16Biker1EndBattleText::
-	text "Don't you"
-	line "dare laugh!"
+	text "Waag het niet te" ; "Don't you"
+	line "lachen!" ; "dare laugh!"
 	prompt
 
 _Route16Biker1AfterBattleText::
-	text "We like just"
-	line "hanging here,"
-	cont "what's it to you?"
+	text "We hangen hier ge-" ; "We like just"
+	line "woon graag rond," ; "hanging here,"
+	cont "wat boeit jou dat?" ; "what's it to you?"
 	done
 
 _Route16Biker2BattleText::
-	text "Nice BIKE!"
-	line "Hand it over!"
+	text "Mooie FIETS!" ; "Nice BIKE!"
+	line "Geef hier!" ; "Hand it over!"
 	done
 
 _Route16Biker2EndBattleText::
-	text "Knock-"
-	line "out!"
+	text "Uitgeschakeld en" ; "Knock-"
+	line "wel!" ; "out!"
 	prompt
 
 _Route16Biker2AfterBattleText::
-	text "Forget it, who"
-	line "needs your BIKE!"
+	text "Laat maar, wie wil" ; "Forget it, who"
+	line "jouw FIETS nu?" ; "needs your BIKE!"
 	done
 
 _Route16Biker3BattleText::
-	text "Come out and play,"
-	line "little mouse!"
+	text "Kom tevoorschijn," ; "Come out and play,"
+	line "kleine muis!" ; "little mouse!"
 	done
 
 _Route16Biker3EndBattleText::
-	text "You"
-	line "little rat!"
+	text "Jij kleine" ; "You"
+	line "rat!" ; "little rat!"
 	prompt
 
 _Route16Biker3AfterBattleText::
-	text "I hate losing!"
-	line "Get away from me!"
+	text "Ik haat verliezen!" ; "I hate losing!"
+	line "Uit mijn ogen!" ; "Get away from me!"
 	done
 
 _Route16biker4BattleText::
-	text "Hey, you just"
-	line "bumped me!"
+	text "Hé, je stootte net" ; "Hey, you just"
+	line "tegen me aan!" ; "bumped me!"
 	done
 
 _Route16Biker4EndBattleText::
-	text "Kaboom!"
+	text "Kaboem!" ; "Kaboom!"
 	prompt
 
 _Route16Biker4AfterBattleText::
-	text "You can also get"
-	line "to FUCHSIA from"
-	cont "VERMILION using a"
-	cont "coastal road."
+	text "Je kan ook via een" ; "You can also get"
+	line "kustroute bij" ; "to FUCHSIA from"
+	cont "VERMILION naar" ; "VERMILION using a"
+	cont "FUCHSIA." ; "coastal road."
 	done
 
 _Route16Biker5BattleText::
-	text "I'm feeling"
-	line "hungry and mean!"
+	text "Ik voel me honger-" ; "I'm feeling"
+	line "ig en gemeen!" ; "hungry and mean!"
 	done
 
 _Route16Biker5EndBattleText::
-	text "Bad,"
-	line "bad, bad!"
+	text "Slecht, slecht," ; "Bad,"
+	line "slecht!" ; "bad, bad!"
 	prompt
 
 _Route16Biker5AfterBattleText::
-	text "I like my #MON"
-	line "ferocious! They"
-	cont "tear up enemies!"
+	text "Ik houd van woeste" ; "I like my #MON"
+	line "#MON! Rijten" ; "ferocious! They"
+	cont "vijanden uiteen!" ; "tear up enemies!"
 	done
 
 _Route16Biker6BattleText::
-	text "Sure, I'll go!"
+	text "Oké, ik zal gaan!" ; "Sure, I'll go!"
 	done
 
 _Route16Biker6EndBattleText::
-	text "Don't make"
-	line "me mad!"
+	text "Maak me niet" ; "Don't make"
+	line "boos!" ; "me mad!"
 	prompt
 
 _Route16Biker6AfterBattleText::
-	text "I like harassing"
-	line "people with my"
-	cont "vicious #MON!"
+	text "Ik houd van mensen" ; "I like harassing"
+	line "lastigvallen met" ; "people with my"
+	cont "woeste #MON!" ; "vicious #MON!"
 	done
 
 _Route16Text7::
-	text "A sleeping #MON"
-	line "blocks the way!"
+	text "Een #MON ligt" ; "A sleeping #MON"
+	line "in de weg!" ; "blocks the way!"
 	done
 
 _Route16SnorlaxWokeUpText::
-	text "SNORLAX woke up!"
+	text "SNORLAX ontwaakte!" ; "SNORLAX woke up!"
 
-	para "It attacked in a"
-	line "grumpy rage!"
+	para "Het viel aan met" ; "It attacked in a"
+	line "een ochtendhumeur!" ; "grumpy rage!"
 	done
 
 _Route16SnorlaxReturnedToMountainsText::
-	text "With a big yawn,"
-	line "SNORLAX returned"
-	cont "to the mountains!"
+	text "Met een gaap keer-" ; "With a big yawn,"
+	line "de SNORLAX terug" ; "SNORLAX returned"
+	cont "naar de bergen!" ; "to the mountains!"
 	done
 
 _Route16CyclingRoadSignText::
-	text "Enjoy the slope!"
-	line "CYCLING ROAD"
+	text "Heerlijke helling!" ; "Enjoy the slope!"
+	line "FIETSPAD" ; "CYCLING ROAD"
 	done
 
 _Route16SignText::
-	text "ROUTE 16"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "ROUTE 16" ; "ROUTE 16"
+	line "CELADON CITY -" ; "CELADON CITY -"
+	cont "FUCHSIA CITY" ; "FUCHSIA CITY"
 	done

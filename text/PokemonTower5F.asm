@@ -1,37 +1,37 @@
 _PokemonTower5FChanneler1Text::
-	text "Come, child! I"
-	line "sealed this space"
-	cont "with white magic!"
+	text "Kom hier, kind! Er" ; "Come, child! I"
+	line "is zuivere magie" ; "sealed this space"
+	cont "in dit gebied!" ; "with white magic!"
 
-	para "You can rest here!"
+	para "Kom even op adem!" ; "You can rest here!"
 	done
 
 _PokemonTower5FChanneler2BattleText::
-	text "Give...me..."
-	line "your...soul..."
+	text "Geef... me..." ; "Give...me..."
+	line "je... ziel..." ; "your...soul..."
 	done
 
 _PokemonTower5FChanneler2EndBattleText::
-	text "Gasp!"
+	text "Hijg!" ; "Gasp!"
 	prompt
 
 _PokemonTower5FChanneler2AfterBattleText::
-	text "I was under"
-	line "possession!"
+	text "Een GEEST nam me" ; "I was under"
+	line "te grazen!" ; "possession!"
 	done
 
 _PokemonTower5FChanneler3BattleText::
-	text "You...shall..."
-	line "join...us..."
+	text "Sluit... je..." ; "You...shall..."
+	line "aan..." ; "join...us..."
 	done
 
 _PokemonTower5FChanneler3EndBattleText::
-	text "What"
-	line "a nightmare!"
+	text "Wat een" ; "What"
+	line "nachtmerrie!" ; "a nightmare!"
 	prompt
 
 _PokemonTower5FChanneler3AfterBattleText::
-	text "I was possessed!"
+	text "Ik was bezeten!" ; "I was possessed!"
 	done
 
 _PokemonTower5FChanneler4BattleText::
@@ -39,12 +39,12 @@ _PokemonTower5FChanneler4BattleText::
 	done
 
 _PokemonTower5FChanneler4EndBattleText::
-	text "Ha?"
+	text "Hu?" ; "Ha?"
 	prompt
 
 _PokemonTower5FChanneler4AfterBattleText::
-	text "I regained my"
-	line "senses!"
+	text "Ik was mijn zin-" ; "I regained my"
+	line "tuigen kwijt!" ; "senses!"
 	done
 
 _PokemonTower5FChanneler5BattleText::
@@ -53,19 +53,19 @@ _PokemonTower5FChanneler5BattleText::
 	done
 
 _PokemonTower5FChanneler5EndBattleText::
-	text "Whoo!"
+	text "Woeoe!" ; "Whoo!"
 	prompt
 
 _PokemonTower5FChanneler5AfterBattleText::
-	text "I fell to evil"
-	line "spirits despite"
-	cont "my training!"
+	text "Zelfs met training" ; "I fell to evil"
+	line "waren de zielen" ; "spirits despite"
+	cont "me te slim af!" ; "my training!"
 	done
 
 _PokemonTower5FPurifiedZoneText::
-	text "Entered purified,"
-	line "protected zone!"
+	text "Betrad beschermd" ; "Entered purified,"
+	line "gebied!" ; "protected zone!"
 
-	para "<PLAYER>'s #MON"
-	line "are fully healed!"
+	para "<PLAYER>s #MON" ; "<PLAYER>'s #MON"
+	line "zijn hersteld!" ; "are fully healed!"
 	done

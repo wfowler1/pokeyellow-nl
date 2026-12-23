@@ -1,180 +1,180 @@
 _PokemonFanClubClefairyFanNormalText::
-	text "Won't you admire"
-	line "my CLEFAIRY's"
-	cont "adorable tail?"
+	text "Wil je niet het" ; "Won't you admire"
+	line "snoezige staartje" ; "my CLEFAIRY's"
+	cont "van CLEFAIRY zien?" ; "adorable tail?"
 	done
 
 _PokemonFanClubClefairyFanBetterText::
-	text "Humph! My CLEFAIRY"
-	line "is twice as cute"
-	cont "as that one!"
+	text "Pff! Mijn CLEFAIRY" ; "Humph! My CLEFAIRY"
+	line "is ruim twee keer" ; "is twice as cute"
+	cont "zo snoezig!" ; "as that one!"
 	done
 
 _PokemonFanClubClefairyFanText::
-	text "Our CHAIRMAN's new"
-	line "hobby is taking"
-	cont "#MON photos."
+	text "Onze VOORZITTER" ; "Our CHAIRMAN's new"
+	line "maakt als hobby" ; "hobby is taking"
+	cont "#MON-foto's." ; "#MON photos."
 
-	para "He gave me a nice"
-	line "PRINT of my cute"
-	cont "CLEFAIRY."
+	para "Hij heeft me een" ; "He gave me a nice"
+	line "leuk CLEAFAIRY-" ; "PRINT of my cute"
+	cont "PRINTje gegeven." ; "CLEFAIRY."
 	done
 
 _PokemonFanClubSeelFanNormalText::
-	text "I just love my"
-	line "SEEL!"
+	text "Ik hou heel erg" ; "I just love my"
+	line "van mijn SEEL!" ; "SEEL!"
 
-	para "It squeals when I"
-	line "hug it!"
+	para "Het piept als ik" ; "It squeals when I"
+	line "ermee knuffel!" ; "hug it!"
 	done
 
 _PokemonFanClubSeelFanBetterText::
-	text "Oh dear!"
+	text "Och jeetje!" ; "Oh dear!"
 
-	para "My SEEL is far"
-	line "more attractive!"
+	para "Maar mijn SEEL is" ; "My SEEL is far"
+	line "nog veel liever!" ; "more attractive!"
 	done
 
 _PokemonFanClubSeelFanText::
-	text "I'm going to hook"
-	line "up the cable to"
-	cont "get a photo PRINT"
-	cont "of my SEEL!"
+	text "Ik ga nu de kabel" ; "I'm going to hook"
+	line "aansluiten om een" ; "up the cable to"
+	cont "PRINT van m'n SEEL" ; "get a photo PRINT"
+	cont "te maken!" ; "of my SEEL!"
 	done
 
 _PokemonFanClubClefairyText::
-	text "CLEFAIRY: Pippii!"
+	text "CLEFAIRY: Pippii!" ; "CLEFAIRY: Pippii!"
 	done
 
 _PokemonFanClubSeelText::
-	text "SEEL: Kyuoo!"
+	text "SEEL: Kyuoo!" ; "SEEL: Kyuoo!"
 	done
 
 _PokemonFanClubChairmanIntroText::
-	text "I chair the"
-	line "#MON Fan Club!"
+	text "Ik beheer hier de" ; "I chair the"
+	line "#MON-fanclub!" ; "#MON Fan Club!"
 
-	para "I have more than"
-	line "100 #MON. I"
-	cont "love them all!"
+	para "Ik heb meer dan" ; "I have more than"
+	line "100 #MON. Ik" ; "100 #MON. I"
+	cont "vind ze geweldig!" ; "love them all!"
 
-	para "I'm very fussy"
-	line "when it comes to"
-	cont "#MON!"
+	para "Ik ben erg kies-" ; "I'm very fussy"
+	line "keurig als het op" ; "when it comes to"
+	cont "#MON aankomt!" ; "#MON!"
 
-	para "So..."
+	para "Dus..." ; "So..."
 
-	para "Did you come to"
-	line "hear me brag"
-	cont "about my #MON?"
+	para "Wil je me horen" ; "Did you come to"
+	line "pochen over mijn" ; "hear me brag"
+	cont "geliefde #MON?" ; "about my #MON?"
 	done
 
 _PokemonFanClubChairmanStoryText::
-	text "Good!"
-	line "Then listen up!"
+	text "Mooi!" ; "Good!"
+	line "Luister dan goed!" ; "Then listen up!"
 
-	para "My favorite"
-	line "RAPIDASH..."
+	para "Mijn favoriete" ; "My favorite"
+	line "RAPIDASH..." ; "RAPIDASH..."
 
-	para "It...cute..."
-	line "lovely...smart..."
-	cont "plus...amazing..."
-	cont "you think so?..."
-	cont "oh yes...it..."
-	cont "stunning..."
-	cont "kindly..."
-	cont "love it!"
+	para "Het... schattig..." ; "It...cute..."
+	line "slim... lief..." ; "lovely...smart..."
+	cont "plus... mooi..." ; "plus...amazing..."
+	cont "vind je dat?..." ; "you think so?..."
+	cont "oh ja... het..." ; "oh yes...it..."
+	cont "spetterend..." ; "stunning..."
+	cont "vriendelijk..." ; "kindly..."
+	cont "ik hou ervan!" ; "love it!"
 
-	para "Hug it...when..."
-	line "sleeping...warm"
-	cont "and cuddly..."
-	cont "spectacular..."
-	cont "ravishing..."
-	cont "...Oops! Look at"
-	cont "the time! I kept"
-	cont "you too long!"
+	para "Knuffel... het..." ; "Hug it...when..."
+	line "slapend...warm" ; "sleeping...warm"
+	cont "en knuffelbaar..." ; "and cuddly..."
+	cont "spectaculair..." ; "spectacular..."
+	cont "betoverend..." ; "ravishing..."
+	cont "...Oeps! Het is" ; "...Oops! Look at"
+	cont "al laat! Ik heb" ; "the time! I kept"
+	cont "te lang gerateld!" ; "you too long!"
 
-	para "Thanks for hearing"
-	line "me out! I want"
-	cont "you to have this!"
+	para "Bedankt voor het" ; "Thanks for hearing"
+	line "luisteren! Ik wil" ; "me out! I want"
+	cont "je dit geven!" ; "you to have this!"
 	prompt
 
 _PokemonFanClubReceivedBikeVoucherText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
+	line "een @" ; "a @"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _PokemonFanClubExplainBikeVoucherText::
 	text_start
 
-	para "Exchange that for"
-	line "a BICYCLE!"
+	para "Ruil dit om voor" ; "Exchange that for"
+	line "een FIETS!" ; "a BICYCLE!"
 
-	para "Don't worry, my"
-	line "FEAROW will FLY"
-	cont "me anywhere!"
+	para "Geen zorgen, mijn" ; "Don't worry, my"
+	line "FEAROW VLIEGT me" ; "FEAROW will FLY"
+	cont "overal naartoe!" ; "me anywhere!"
 
-	para "So, I don't need a"
-	line "BICYCLE!"
+	para "Ik heb dus geen" ; "So, I don't need a"
+	line "FIETS nodig!" ; "BICYCLE!"
 
-	para "I hope you like"
-	line "cycling!"
+	para "Hopelijk vind je" ; "I hope you like"
+	line "fietsen leuk!" ; "cycling!"
 	done
 
 _PokemonFanClubNoStoryText::
-	text "Oh. Come back"
-	line "when you want to"
-	cont "hear my story!"
+	text "Oh. Kom maar langs" ; "Oh. Come back"
+	line "als je m'n verhaal" ; "when you want to"
+	cont "wil horen!" ; "hear my story!"
 	done
 
 _PokemonFanClubChairFinalText::
-	text "Hello, <PLAYER>!"
+	text "Hoihoi, <PLAYER>!" ; "Hello, <PLAYER>!"
 
-	para "Did you come see"
-	line "me about my"
-	cont "#MON again?"
+	para "Wil je weer dat ik" ; "Did you come see"
+	line "wat vertel over" ; "me about my"
+	cont "mijn #MON?" ; "#MON again?"
 
-	para "No? Too bad!"
+	para "Nee? Jammer dan!" ; "No? Too bad!"
 	done
 
 _PokemonFanClubBagFullText::
-	text "Make room for"
-	line "this!"
+	text "Geen ruimte? Zorg" ; "Make room for"
+	line "er dan voor!" ; "this!"
 	done
 
 FanClubChairPrintText1::
-	text "Hi there, <PLAYER>!"
-	line "Have you seen my"
-	cont "#MON photos?"
+	text "Hoihoi, <PLAYER>!" ; "Hi there, <PLAYER>!"
+	line "Heb je mijn #-" ; "Have you seen my"
+	cont "MON-foto's gezien?" ; "#MON photos?"
 
-	para "I have them framed"
-	line "up on that wall."
+	para "Ze hangen op die" ; "I have them framed"
+	line "muur, ingelijst!" ; "up on that wall."
 
-	para "Ah, I know!"
+	para "Ah, ik heb het!" ; "Ah, I know!"
 
-	para "Would you like me"
-	line "to take a photo"
-	cont "of your #MON?"
+	para "Wil je dat ik een" ; "Would you like me"
+	line "foto neem van je" ; "to take a photo"
+	cont "favoriete #MON?" ; "of your #MON?"
 	done
 
 FanClubChairPrintText2::
-	text "No? That's really"
-	line "disappointing."
+	text "Nee? Ach, dat is" ; "No? That's really"
+	line "erg jammer." ; "disappointing."
 	done
 
 FanClubChairPrintText3::
-	text "OK, I'm done."
+	text "Oké, ik ben klaar." ; "OK, I'm done."
 	done
 
 FanClubChairPrintText4::
-	text "Maybe we won't"
-	line "PRINT this now."
+	text "We PRINTen dit" ; "Maybe we won't"
+	line "later wel uit." ; "PRINT this now."
 	done
 
 _PokemonFanClubReceptionistText::
-	text "Our CHAIRMAN is"
-	line "very vocal about"
-	cont "#MON."
+	text "Onze VOORZITTER" ; "Our CHAIRMAN is"
+	line "praat heel graag" ; "very vocal about"
+	cont "over zijn #MON." ; "#MON."
 	done

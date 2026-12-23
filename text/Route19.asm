@@ -1,157 +1,157 @@
 _Route19CooltrainerM1BattleText::
-	text "Have to warm up"
-	line "before my swim!"
+	text "Voor het zwemmen" ; "Have to warm up"
+	line "moet ik opwarmen!" ; "before my swim!"
 	done
 
 _Route19CooltrainerM1EndBattleText::
-	text "All"
-	line "warmed up!"
+	text "Helemaal" ; "All"
+	line "warm!" ; "warmed up!"
 	prompt
 
 _Route19CooltrainerM1AfterBattleText::
-	text "Thanks, kid! I'm"
-	line "ready for a swim!"
+	text "Dank je, maat! Nu" ; "Thanks, kid! I'm"
+	line "kan ik zwemmen!" ; "ready for a swim!"
 	done
 
 _Route19CooltrainerM2BattleText::
-	text "Wait! You'll have"
-	line "a heart attack!"
+	text "Wacht! Je krijgt" ; "Wait! You'll have"
+	line "een hartaanval!" ; "a heart attack!"
 	done
 
 _Route19CooltrainerM2EndBattleText::
-	text "Ooh!"
-	line "That's chilly!"
+	text "Oei!" ; "Ooh!"
+	line "Dat is koud!" ; "That's chilly!"
 	prompt
 
 _Route19CooltrainerM2AfterBattleText::
-	text "Watch out for"
-	line "TENTACOOL!"
+	text "Kijk uit voor" ; "Watch out for"
+	line "TENTACOOL!" ; "TENTACOOL!"
 	done
 
 _Route19Swimmer1BattleText::
-	text "I love swimming!"
-	line "What about you?"
+	text "Ik houd van zwem-" ; "I love swimming!"
+	line "men! En jij?" ; "What about you?"
 	done
 
 _Route19Swimmer1EndBattleText::
-	text "Belly"
-	line "flop!"
+	text "Buiklanding!" ; "Belly"
 	prompt
 
 _Route19Swimmer1AfterBattleText::
-	text "I can beat #MON"
-	line "at swimming!"
+	text "Ik zwem sneller" ; "I can beat #MON"
+	line "dan een #MON!" ; "at swimming!"
 	done
 
 _Route19Swimmer2BattleText::
-	text "What's beyond the"
-	line "horizon?"
+	text "Wat is er voorbij" ; "What's beyond the"
+	line "de horizon?" ; "horizon?"
 	done
 
 _Route19Swimmer2EndBattleText::
-	text "Glub!"
+	text "Slik!" ; "Glub!"
 	prompt
 
 _Route19Swimmer2AfterBattleText::
-	text "I see a couple of"
-	line "islands!"
+	text "Ik zie een aantal" ; "I see a couple of"
+	line "eilanden!" ; "islands!"
 	done
 
 _Route19Swimmer3BattleText::
-	text "I tried diving"
-	line "for #MON, but"
-	cont "it was a no go!"
+	text "Naar #MON dui-" ; "I tried diving"
+	line "ken is me niet" ; "for #MON, but"
+	cont "gelukt!" ; "it was a no go!"
 	done
 
 _Route19Swimmer3EndBattleText::
-	text "Help!"
+	text "Help!" ; "Help!"
 	prompt
 
 _Route19Swimmer3AfterBattleText::
-	text "You have to fish"
-	line "for sea #MON!"
+	text "Je moet op zee-" ; "You have to fish"
+	line "#MON vissen!" ; "for sea #MON!"
 	done
 
 _Route19Swimmer4BattleText::
-	text "I look at the"
-	line "sea to forget!"
+	text "Naar de zee kijken" ; "I look at the"
+	line "helpt me vergeten!" ; "sea to forget!"
 	done
 
 _Route19Swimmer4EndBattleText::
-	text "Ooh!"
-	line "Traumatic!"
+	text "Oh!" ; "Ooh!"
+	line "Traumatisch!" ; "Traumatic!"
 	prompt
 
 _Route19Swimmer4AfterBattleText::
-	text "I'm looking at the"
-	line "sea to forget!"
+	text "Ik kijk naar zee" ; "I'm looking at the"
+	line "om te vergeten!" ; "sea to forget!"
 	done
 
 _Route19Swimmer5BattleText::
-	text "Oh, I just love"
-	line "your ride! Can I"
-	cont "have it if I win?"
+	text "Oh, ik houd van je" ; "Oh, I just love"
+	line "#MON! Mag ik" ; "your ride! Can I"
+	cont "hem bij winst?" ; "have it if I win?"
 	done
 
 _Route19Swimmer5EndBattleText::
-	text "Oh!"
-	line "I lost!"
+	text "Oh!" ; "Oh!"
+	line "Ik heb verloren!" ; "I lost!"
 	prompt
 
 _Route19Swimmer5AfterBattleText::
-	text "It's still a long"
-	line "way to go to"
-	cont "SEAFOAM ISLANDS."
+	text "Het is nog een" ; "It's still a long"
+	line "lange weg naar de" ; "way to go to"
+	cont "ZEESCHUIM-" ; "SEAFOAM ISLANDS."
+	cont "EILANDEN."
 	done
 
 _Route19Swimmer6BattleText::
-	text "Swimming's great!"
-	line "Sunburns aren't!"
+	text "Zwemmen is mooi!" ; "Swimming's great!"
+	line "Verbranden niet!" ; "Sunburns aren't!"
 	done
 
 _Route19Swimmer6EndBattleText::
-	text "Shocker!"
+	text "Schokkend!" ; "Shocker!"
 	prompt
 
 _Route19Swimmer6AfterBattleText::
-	text "My boy friend"
-	line "wanted to swim to"
-	cont "SEAFOAM ISLANDS."
+	text "M'n vriend wil naar" ; "My boy friend"
+	line "de ZEESCHUIM-" ; "wanted to swim to"
+	cont "EILANDEN zwemmen." ; "SEAFOAM ISLANDS."
 	done
 
 _Route19Swimmer7BattleText::
-	text "These waters are"
-	line "treacherous!"
+	text "Deze wateren zijn" ; "These waters are"
+	line "verraderlijk!" ; "treacherous!"
 	done
 
 _Route19Swimmer7EndBattleText::
-	text "Ooh!"
-	line "Dangerous!"
+	text "Oei!" ; "Ooh!"
+	line "Gevaarlijk!" ; "Dangerous!"
 	prompt
 
 _Route19Swimmer7AfterBattleText::
-	text "I got a cramp!"
-	line "Glub, glub..."
+	text "Ik heb kramp!" ; "I got a cramp!"
+	line "Blub, blub..." ; "Glub, glub..."
 	done
 
 _Route19Swimmer8BattleText::
-	text "I swam here, but"
-	line "I'm tired."
+	text "Ik zwom hierheen," ; "I swam here, but"
+	line "maar ben nu moe." ; "I'm tired."
 	done
 
 _Route19Swimmer8EndBattleText::
-	text "I'm"
-	line "exhausted..."
+	text "Ik ben" ; "I'm"
+	line "uitgeput..." ; "exhausted..."
 	prompt
 
 _Route19Swimmer8AfterBattleText::
-	text "LAPRAS is so big,"
-	line "it must keep you"
-	cont "dry on water."
+	text "LAPRAS is zo groot" ; "LAPRAS is so big,"
+	line "dat deze je op" ; "it must keep you"
+	cont "water droog houdt." ; "dry on water."
 	done
 
 _Route19SignText::
-	text "SEA ROUTE 19"
-	line "FUCHSIA CITY -"
-	cont "SEAFOAM ISLANDS"
+	text "ZEEROUTE 19" ; "SEA ROUTE 19"
+	line "FUCHSIA CITY -" ; "FUCHSIA CITY -"
+	cont "ZEESCHUIM-EILANDEN" ; "SEAFOAM ISLANDS"
 	done

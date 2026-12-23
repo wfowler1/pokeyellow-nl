@@ -240,10 +240,10 @@ PlayerPCToss:
 	jp .loop
 
 PlayersPCMenuEntries:
-	db   "WITHDRAW ITEM"
-	next "DEPOSIT ITEM"
-	next "TOSS ITEM"
-	next "LOG OFF@"
+	db   "HAAL VOORWERP" ; "WITHDRAW ITEM"
+	next "STORT VOORWERP" ; "DEPOSIT ITEM"
+	next "GOOI WEG" ; "TOSS ITEM"
+	next "UITLOGGEN@" ; "LOG OFF@"
 
 TurnedOnPC2Text:
 	text_far _TurnedOnPC2Text

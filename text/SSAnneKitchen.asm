@@ -1,69 +1,72 @@
 _SSAnneKitchenCook1Text::
-	text "You, mon petit!"
-	line "We're busy here!"
-	cont "Out of the way!"
+	text "Jij, mon petit!" ; "You, mon petit!"
+	line "We zijn bezig!" ; "We're busy here!"
+	cont "Uit de weg!" ; "Out of the way!"
 	done
 
 _SSAnneKitchenCook2Text::
-	text "I saw an odd ball"
-	line "in the trash."
+	text "Ik zag 'n rare bal" ; "I saw an odd ball"
+	line "in het vuilnis." ; "in the trash."
 	done
 
 _SSAnneKitchenCook3Text::
-	text "I'm so busy I'm"
-	line "getting dizzy!"
+	text "Ik heb het zo druk" ; "I'm so busy I'm"
+	line "dat ik duizelig" ; "getting dizzy!"
+	cont "word!"
 	done
 
 _SSAnneKitchenCook4Text::
 	text "Hum-de-hum-de-" ; "Hum-de-hum-de-"
 	line "ho..." ; "ho..."
 
-	para "I peel spuds"
-	line "every day!"
+	para "Ik schil elke dag" ; "I peel spuds"
+	line "piepers!" ; "every day!"
 	cont "Hum-hum..." ; "Hum-hum..."
 	done
 
 _SSAnneKitchenCook5Text::
-	text "Did you hear about"
+	text "Heb je gehoord van" ; "Did you hear about"
 	line "SNORLAX?" ; "SNORLAX?"
 
-	para "All it does is"
-	line "eat and sleep!"
+	para "Het eet en slaapt" ; "All it does is"
+	line "alleen maar!" ; "eat and sleep!"
 	done
 
 _SSAnneKitchenCook6Text::
-	text "Snivel...Sniff..."
+	text "Snotter...Snuif..." ; "Snivel...Sniff..."
 
-	para "I only get to"
-	line "peel onions..."
-	cont "Snivel..."
+	para "Ik mag alleen" ; "I only get to"
+	line "uien snijden..." ; "peel onions..."
+	cont "Snuif..." ; "Snivel..."
 	done
 
 _SSAnneKitchenCook7MainCourseIsText::
-	text "Er-hem! Indeed I"
-	line "am le CHEF!"
+	text "Er-hum! Juist iek" ; "Er-hem! Indeed I"
+	line "ben le CHEF!" ; "am le CHEF!"
 
-	para "Le main course is"
+	para "Le hoofdgerecht is" ; "Le main course is"
 	prompt
 
 SSAnneKitchenCook7SalmonDuSaladText::
-	text "Salade de Salmon!"
+	text "Salade de Zalm!" ; "Salade de Salmon!"
 
-	para "Les guests may"
-	line "gripe it's fish"
-	cont "again, however!"
+	para "Les gasten zullen" ; "Les guests may"
+	line "vast klagen dat" ; "gripe it's fish"
+	cont "'et weer vis is!" ; "again, however!"
 	done
 
 SSAnneKitchenCook7EelsAuBarbecueText::
-	text "Eels au Barbecue!"
+	text "Paling au Grill!" ; "Eels au Barbecue!"
 
-	para "Les guests will"
-	line "mutiny, I fear."
+	para "Les gasten zullen" ; "Les guests will"
+	line "muiterij plegen," ; "mutiny, I fear."
+	cont "ben iek bang."
 	done
 
 SSAnneKitchenCook7PrimeBeefSteakText::
-	text "Prime Beef Steak!"
+	text "Ossen'aas Steak!" ; "Prime Beef Steak!"
 
-	para "But, have I enough"
-	line "fillets du beef?"
+	para "Maar 'eb iek" ; "But, have I enough"
+	line "genoeg fillets" ; "fillets du beef?"
+	cont "du rund?"
 	done

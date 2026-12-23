@@ -6,21 +6,21 @@ _MrPsychicsHouseMrPsychicYouWantedThisText::
 	prompt
 
 _MrPsychicsHouseMrPsychicReceivedTM29Text::
-	text "<PLAYER> received"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
 	text "!@" ; "!@"
 	text_end
 
 _MrPsychicsHouseMrPsychicTM29ExplanationText::
-	text "TM29 is PSYCHIC!" ; "TM29 is PSYCHIC!"
+	text "TM29 is PSYCHISCH!" ; "TM29 is PSYCHIC!"
 
-	para "It can lower the"
-	line "target's SPECIAL"
-	cont "abilities."
+	para "Het kan SPECIALE" ; "It can lower the"
+	line "vaardigheden van" ; "target's SPECIAL"
+	cont "doelwit verlagen." ; "abilities."
 	done
 
 _MrPsychicsHouseMrPsychicTM29NoRoomText::
-	text "Where do you plan"
-	line "to put this?"
+	text "Waar wou je dit" ; "Where do you plan"
+	line "stoppen?" ; "to put this?"
 	done

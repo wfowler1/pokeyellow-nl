@@ -1,64 +1,64 @@
 _LavenderTownLittleGirlDoYouBelieveInGhostsText::
-	text "Do you believe in"
-	line "GHOSTs?"
+	text "Geloof jij in" ; "Do you believe in"
+	line "GEESTEN?" ; "GHOSTs?"
 	done
 
 _LavenderTownLittleGirlSoThereAreBelieversText::
-	text "Really? So there"
-	line "are believers..."
+	text "Echt? Dan zijn er" ; "Really? So there"
+	line "toch gelovers..." ; "are believers..."
 	done
 
 _LavenderTownLittleGirlHaHaGuessNotText::
-	text "Hahaha, I guess"
-	line "not."
+	text "Hahaha, dan zal" ; "Hahaha, I guess"
+	line "het wel niet." ; "not."
 
-	para "That white hand"
-	line "on your shoulder,"
-	cont "it's not real."
+	para "Die witte hand op" ; "That white hand"
+	line "je schouder, die" ; "on your shoulder,"
+	cont "is ook niet echt." ; "it's not real."
 	done
 
 _LavenderTownCooltrainerMText::
-	text "This town is known"
-	line "as the grave site"
-	cont "of #MON."
+	text "We staan bekend" ; "This town is known"
+	line "als de #MON-" ; "as the grave site"
+	cont "begraafplaats." ; "of #MON."
 
-	para "Memorial services"
-	line "are held in"
-	cont "#MON TOWER."
+	para "Je mag een kaarsje" ; "Memorial services"
+	line "branden in de" ; "are held in"
+	cont "#MONTOREN." ; "#MON TOWER."
 	done
 
 _LavenderTownSuperNerdText::
-	text "GHOSTs appeared"
-	line "in #MON TOWER."
+	text "Er zijn GEESTEN in" ; "GHOSTs appeared"
+	line "de #MONTOREN." ; "in #MON TOWER."
 
-	para "I think they're"
-	line "the spirits of"
-	cont "#MON that the"
-	cont "ROCKETs killed."
+	para "Ik denk dat die" ; "I think they're"
+	line "zielen erg boos" ; "the spirits of"
+	cont "zijn op ROCKET" ; "#MON that the"
+	cont "na hun moorden." ; "ROCKETs killed."
 	done
 
 _LavenderTownSignText::
 	text "LAVENDER TOWN" ; "LAVENDER TOWN"
-	line "The Noble Purple"
-	cont "Town"
+	line "Het Nobele Paarse" ; "The Noble Purple"
+	cont "Dorpje" ; "Town"
 	done
 
 _LavenderTownSilphScopeSignText::
-	text "New SILPH SCOPE!"
+	text "De SILPH-KIJKER!" ; "New SILPH SCOPE!"
 
-	para "Make the Invisible"
-	line "Plain to See!"
+	para "Haalt De 'On' Uit" ; "Make the Invisible"
+	line "'Onzichtbaar'!" ; "Plain to See!"
 
-	para "SILPH CO." ; "SILPH CO."
+	para "SILPH B.V." ; "SILPH CO."
 	done
 
 _LavenderTownPokemonHouseSignText::
-	text "LAVENDER VOLUNTEER"
-	line "#MON HOUSE"
+	text "LAVENDER #MON-" ; "LAVENDER VOLUNTEER"
+	line "VRIJWILLIGERSHUIS" ; "#MON HOUSE"
 	done
 
 _LavenderTownPokemonTowerSignText::
-	text "May the Souls of"
-	line "#MON Rest Easy"
-	cont "#MON TOWER"
+	text "Moge de Zielen van" ; "May the Souls of"
+	line "#MON Uitrusten" ; "#MON Rest Easy"
+	cont "#MONTOREN" ; "#MON TOWER"
 	done

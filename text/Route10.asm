@@ -1,108 +1,108 @@
 _Route10SuperNerd1BattleText::
-	text "Wow, are you a"
-	line "#MANIAC too?"
-	cont "Want to see my"
-	cont "collection?"
+	text "Wow, ben jij ook" ; "Wow, are you a"
+	line "een #MANIAK?" ; "#MANIAC too?"
+	cont "Wil je mijn col-" ; "Want to see my"
+	cont "lectie zien?" ; "collection?"
 	done
 
 _Route10SuperNerd1EndBattleText::
-	text "Humph."
-	line "I'm not angry!"
+	text "Hmpf." ; "Humph."
+	line "Ik ben niet boos!" ; "I'm not angry!"
 	prompt
 
 _Route10SuperNerd1AfterBattleText::
-	text "I have more rare"
-	line "#MON at home!"
+	text "Ik heb thuis meer" ; "I have more rare"
+	line "zeldzame #MON!" ; "#MON at home!"
 	done
 
 _Route10Hiker1BattleText::
-	text "Ha-hahah-ah-ha!"
+	text "Ha-hahah-ah-ha!" ; "Ha-hahah-ah-ha!"
 	done
 
 _Route10Hiker1EndBattleText::
-	text "Ha-haha!"
-	line "Not laughing!"
-	cont "Ha-hay fever!"
-	cont "Haha-ha-choo!"
+	text "Ha-haha!" ; "Ha-haha!"
+	line "Niet lachen!" ; "Not laughing!"
+	cont "Ha-hooikoorts!" ; "Ha-hay fever!"
+	cont "Haha-ha-tsjoe!" ; "Haha-ha-choo!"
 	prompt
 
 _Route10Hiker1AfterBattleText::
-	text "Haha-ha-choo!"
-	line "Ha-choo!"
-	cont "Snort! Snivel!"
+	text "Haha-ha-tsjoe!" ; "Haha-ha-choo!"
+	line "Ha-tsjoe!" ; "Ha-choo!"
+	cont "Snif! Snuf!" ; "Snort! Snivel!"
 	done
 
 _Route10SuperNerd2BattleText::
-	text "Hi, kid, want to"
-	line "see my #MON?"
+	text "Hé, jij, wil je" ; "Hi, kid, want to"
+	line "mijn #MON zien?" ; "see my #MON?"
 	done
 
 _Route10SuperNerd2EndBattleText::
-	text "Oh no!"
-	line "My #MON!"
+	text "Oh nee!" ; "Oh no!"
+	line "Mijn #MON!" ; "My #MON!"
 	prompt
 
 _Route10SuperNerd2AfterBattleText::
-	text "I don't like you"
-	line "for beating me!"
+	text "Nu vind ik je" ; "I don't like you"
+	line "stom!" ; "for beating me!"
 	done
 
 _Route10CooltrainerF1BattleText::
-	text "I've been to a"
-	line "#MON GYM a few"
-	cont "times. But, I"
-	cont "lost each time."
+	text "Ik ben meermaals" ; "I've been to a"
+	line "naar een #MON" ; "#MON GYM a few"
+	cont "GYM gegaan. Maar" ; "times. But, I"
+	cont "ik verloor steeds." ; "lost each time."
 	done
 
 _Route10CooltrainerF1EndBattleText::
-	text "Ohh!"
-	line "Blew it again!"
+	text "Oh! Weer laten" ; "Ohh!"
+	line "klappen!" ; "Blew it again!"
 	prompt
 
 _Route10CooltrainerF1AfterBattleText::
-	text "I noticed some"
-	line "#MANIACs"
-	cont "prowling around."
+	text "Ik zag enkele" ; "I noticed some"
+	line "#MANIAKKEN" ; "#MANIACs"
+	cont "rondsnuffelen." ; "prowling around."
 	done
 
 _Route10Hiker2BattleText::
-	text "Ah! This mountain"
-	line "air is delicious!"
+	text "Ah! De berglucht" ; "Ah! This mountain"
+	line "is verrukkelijk!" ; "air is delicious!"
 	done
 
 _Route10Hiker2EndBattleText::
-	text "That"
-	line "cleared my head!"
+	text "Dat maakte mijn" ; "That"
+	line "hoofd leeg!" ; "cleared my head!"
 	prompt
 
 _Route10Hiker2AfterBattleText::
-	text "I feel bloated on"
-	line "mountain air!"
+	text "Ik voel me zweven" ; "I feel bloated on"
+	line "op berglucht!" ; "mountain air!"
 	done
 
 _Route10CooltrainerF2BattleText::
-	text "I'm feeling a bit"
-	line "faint from this"
-	cont "tough hike."
+	text "Door deze bergwan-" ; "I'm feeling a bit"
+	line "deling voelt mijn" ; "faint from this"
+	cont "hoofd wat licht." ; "tough hike."
 	done
 
 _Route10CooltrainerF2EndBattleText::
-	text "I'm"
-	line "not up to it!"
+	text "Het gaat me" ; "I'm"
+	line "niet lukken!" ; "not up to it!"
 	prompt
 
 _Route10CooltrainerF2AfterBattleText::
-	text "The #MON here"
-	line "are so chunky!"
-	cont "There should be a"
-	cont "pink one with a"
-	cont "floral pattern!"
+	text "De #MON hier" ; "The #MON here"
+	line "zijn zo volumi-" ; "are so chunky!"
+	cont "neus! Er zou een" ; "There should be a"
+	cont "roze met bloempa-" ; "pink one with a"
+	cont "troon moeten zijn!" ; "floral pattern!"
 	done
 
 _Route10RockTunnelSignText::
-	text "ROCK TUNNEL"
+	text "ROTSTUNNEL" ; "ROCK TUNNEL"
 	done
 
 _Route10PowerPlantSignText::
-	text "POWER PLANT"
+	text "ENERGIECENTRALE" ; "POWER PLANT"
 	done

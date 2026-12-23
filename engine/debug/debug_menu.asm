@@ -61,14 +61,14 @@ IF DEF(_DEBUG)
 	ret
 
 DebugBattlePlayerName:
-	db "Tom@"
+	db "Tom@" ; "Tom@"
 
 DebugBattleRivalName:
-	db "Juerry@"
+	db "Juerry@" ; "Juerry@"
 
 DebugMenuOptions:
-	db   "FIGHT"
-	next "DEBUG@"
+	db   "FIGHT" ; "FIGHT"
+	next "DEBUG@" ; "DEBUG@"
 
 INCLUDE "engine/debug/fight_debug_menu.asm"
 INCLUDE "engine/debug/set_box_debug_menu.asm"

@@ -547,29 +547,29 @@ ColosseumCupRulesTextPointers:
 	dw PetitCupRulesText
 
 PokeCupRulesText:
-	db   "LVs of 3<PKMN>:50-55"
-	next "Sum of LVs:155 MAX"
-	next "MEW can't attend.@"
+	db   "LVs van 3<PKMN>:50-55" ; "LVs of 3<PKMN>:50-55"
+	next "Som van LVs: 155 MAX" ; "Sum of LVs:155 MAX"
+	next "MEW verboden.@" ; "MEW can't attend.@"
 
 PikaCupRulesText:
-	db   "LVs of 3<PKMN>:15-20"
-	next "Sum of LVs:50 MAX"
-	next "MEW can't attend.@"
+	db   "LVs van 3<PKMN>:15-20" ; "LVs of 3<PKMN>:15-20"
+	next "Som van LVs: 50 MAX" ; "Sum of LVs:50 MAX"
+	next "MEW verboden.@" ; "MEW can't attend.@"
 
 PetitCupRulesText:
-	db   "3 Basic <PKMN>.LV25-30"
-	next "Sum of LVs:80 MAX"
-	next "6’8” and 44lb MAX@"
+	db   "3 Basis <PKMN>.LV25-30" ; "3 Basic <PKMN>.LV25-30"
+	next "Som van LVs:80 MAX" ; "Sum of LVs:80 MAX"
+	next "2m en 200kg MAX@" ; "6’8” and 44lb MAX@"
 
 ColosseumMenuText:
-	db   "View"
-	next "Rules@"
+	db   "Bekijk" ; "View"
+	next "Regels@" ; "Rules@"
 
 ColosseumCupsMenuText:
-	db   "# Cup"
-	next "Pika Cup"
-	next "Petit Cup"
-	next "CANCEL@"
+	db   "#-Cup" ; "# Cup"
+	next "Pika-Cup" ; "Pika Cup"
+	next "Petit-Cup" ; "Petit Cup"
+	next "SLUITEN@" ; "CANCEL@"
 
 Colosseum3MonsText:
 	text_far _Colosseum3MonsText
@@ -915,7 +915,7 @@ ColosseumClearText:
 	text_end
 
 TradeCenterText:
-	db   "TRADE CENTER"
-	next "COLOSSEUM"
-	next "COLOSSEUM2"
-	next "CANCEL@"
+	db   "RUILCENTRUM" ; "TRADE CENTER"
+	next "COLOSSEUM" ; "COLOSSEUM"
+	next "COLOSSEUM2" ; "COLOSSEUM2"
+	next "SLUITEN@" ; "CANCEL@"

@@ -1,31 +1,31 @@
 _PokemonTower1FReceptionistText::
-	text "#MON TOWER was"
-	line "erected in the"
-	cont "memory of #MON"
-	cont "that had died."
+	text "De #MON-TOREN" ; "#MON TOWER was"
+	line "werd gebouwd ter" ; "erected in the"
+	cont "nagedachtenis van" ; "memory of #MON"
+	cont "overleden #MON." ; "that had died."
 	done
 
 _PokemonTower1FMiddleAgedWomanText::
-	text "Did you come to"
-	line "pay respects?"
-	cont "Bless you!"
+	text "Ben jij hier om" ; "Did you come to"
+	line "eer te betonen?" ; "pay respects?"
+	cont "Dat is heel fijn." ; "Bless you!"
 	done
 
 _PokemonTower1FBaldingGuyText::
-	text "I came to pray"
-	line "for my CLEFAIRY."
+	text "Ik ben hier voor" ; "I came to pray"
+	line "mijn CLEFAIRY." ; "for my CLEFAIRY."
 
-	para "Sniff! I can't"
-	line "stop crying..."
+	para "Snik! Ik moet er" ; "Sniff! I can't"
+	line "erg van huilen..." ; "stop crying..."
 	done
 
 _PokemonTower1FGirlText::
-	text "My GROWLITHE..."
-	line "Why did you die?"
+	text "Mijn GROWLITHE..." ; "My GROWLITHE..."
+	line "Ik mis je zo!" ; "Why did you die?"
 	done
 
 _PokemonTower1FChannelerText::
-	text "I am a CHANNELER!"
-	line "There are spirits"
-	cont "up to mischief!"
+	text "Ik ben EXORCIST!" ; "I am a CHANNELER!"
+	line "Die zielen spoken" ; "There are spirits"
+	cont "boven wat uit!" ; "up to mischief!"
 	done
