@@ -1,20 +1,21 @@
 _FuchsiaPokecenterRockerText::
-	text "You can't win"
-	line "with just one"
-	cont "strong #MON."
+	text "Je kan niet winnen" ; "You can't win"
+	line "met maar één" ; "with just one"
+	cont "sterke #MON." ; "strong #MON."
 
-	para "It's tough, but"
-	line "you have to raise"
-	cont "them evenly."
+	para "Je moet ze gelijk-" ; "It's tough, but"
+	line "matig trainen," ; "you have to raise"
+	cont "al is dat lastig." ; "them evenly."
 	done
 
 _FuchsiaPokecenterCooltrainerFText::
-	text "There's a narrow"
-	line "trail west of"
-	cont "VIRIDIAN CITY."
+	text "Er is een smal pad" ; "There's a narrow"
+	line "ten westen van" ; "trail west of"
+	cont "VIRIDIAN CITY." ; "VIRIDIAN CITY."
 
-	para "It goes to #MON"
-	line "LEAGUE HQ."
-	cont "The HQ governs"
-	cont "all trainers."
+	para "Het leidt naar de" ; "It goes to #MON"
+	line "#MON-LEAGUE." ; "LEAGUE HQ."
+	cont "Dat hoofdkwartier" ; "The HQ governs"
+	cont "gaat over alle" ; "all trainers."
+	cont "trainers."
 	done

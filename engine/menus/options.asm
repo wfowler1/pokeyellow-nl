@@ -111,9 +111,9 @@ OptionsMenu_TextSpeed:
 	dw .Mid
 	dw .Slow
 
-.Fast: db "SNEL    @" ; "FAST@"
-.Mid:  db "MEDIUM  @" ; "MID @"
-.Slow: db "LANGZAAM@" ; "SLOW@"
+.Fast: db "SNEL@" ; "FAST@"
+.Mid:  db "MID@" ; "MID @"
+.Slow: db "TRAAG@" ; "SLOW@"
 
 ; Loads the value of the current selection in c
 ; Loads the text delay value of the options
@@ -207,8 +207,8 @@ OptionsMenu_BattleStyle:
 	dw .Shift
 	dw .Set
 
-.Shift: db "KEUZE @" ; "SHIFT@"
-.Set:   db "HOUDEN@" ; "SET  @"
+.Shift: db "KIES @" ; "SHIFT@"
+.Set:   db "HOUD@" ; "SET  @"
 
 OptionsMenu_SpeakerSettings:
 	ld a, [wOptions]
@@ -473,10 +473,10 @@ InitOptionsMenu:
 	ret
 
 AllOptionsText:
-	db   "TEKSTSNELHEID :" ; "TEXT SPEED :"
-	next "ANIMATIE  :" ; "ANIMATION  :"
-	next "VECHTSTIJL:" ; "BATTLESTYLE:"
-	next "GELUID:" ; "SOUND:"
+	db   "TEKST     :" ; "TEXT SPEED :"
+	next "ANIMATIE:" ; "ANIMATION  :"
+	next "VECHTEN :" ; "BATTLESTYLE:"
+	next "GELUID  :" ; "SOUND:"
 	next "PRINT:@" ; "PRINT:@"
 
 OptionMenuCancelText:

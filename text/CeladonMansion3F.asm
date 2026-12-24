@@ -1,118 +1,124 @@
 _CeladonMansion3FProgrammerText::
-	text "Me? I'm the"
-	line "programmer!"
+	text "Ik? Ik ben de" ; "Me? I'm the"
+	line "programmeur!" ; "programmer!"
 	done
 
 _CeladonMansion3FProgrammerText2::
-	text "Me? I'm the"
-	line "programmer!"
+	text "Ik? Ik ben de" ; "Me? I'm the"
+	line "programmeur!" ; "programmer!"
 
-	para "What a surprise!"
-	line "I never expected"
-	cont "anyone to fill a"
-	cont "#DEX."
+	para "Wat 'n verrassing!" ; "What a surprise!"
+	line "Ik had nooit ver-" ; "I never expected"
+	cont "wacht dat iemand" ; "anyone to fill a"
+	cont "de #DEX zou" ; "#DEX."
+	cont "voltooien."
 	done
 
 _CeladonMansion3FGraphicArtistText::
-	text "I'm the graphic"
-	line "artist!"
-	cont "I drew you!"
+	text "Ik ben de" ; "I'm the graphic"
+	line "grafisch ont-" ; "artist!"
+	cont "werper! Ik heb" ; "I drew you!"
+	cont "jou getekend!"
 	done
 
 _CeladonMansion3FGraphicArtistText2::
-	text "I'm the graphic"
-	line "artist!"
+	text "Ik ben de" ; "I'm the graphic"
+	line "grafisch" ; "artist!"
+	cont "ontwerper!"
 
-	para "Wow, you finished"
-	line "your #DEX!"
-	cont "Want me to PRINT"
-	cont "out a DIPLOMA"
-	cont "as proof?"
+	para "Wow, je hebt je" ; "Wow, you finished"
+	line "#DEX voltooid!" ; "your #DEX!"
+	cont "Wil je dat ik" ; "Want me to PRINT"
+	cont "een DIPLOMA PRINT" ; "out a DIPLOMA"
+	cont "als bewijs?" ; "as proof?"
 	done
 
 _CeladonMansion3FGraphicArtistText3::
-	text "Just tell me if"
-	line "you want to PRINT"
-	cont "out a DIPLOMA."
+	text "Zeg me als je" ; "Just tell me if"
+	line "een DIPLOMA wil" ; "you want to PRINT"
+	cont "PRINTEN." ; "out a DIPLOMA."
 	done
 
 _CeladonMansion3FGraphicArtistText4::
-	text "All done!"
+	text "Klaar!" ; "All done!"
 	done
 
 _CeladonMansion3FGraphicArtistText5::
-	text "OK, let's not"
-	line "PRINT."
+	text "OK, laten we" ; "OK, let's not"
+	line "niet PRINTEN." ; "PRINT."
 	done
 
 _CeladonMansion3FWriterText::
-	text "I wrote the story!"
-	line "Isn't ERIKA cute?"
+	text "Ik schreef het" ; "I wrote the story!"
+	line "verhaal! ERIKA is" ; "Isn't ERIKA cute?"
+	cont "schattig hè?"
 
-	para "I like MISTY a"
-	line "lot too!"
+	para "Ik hou ook erg" ; "I like MISTY a"
+	line "van MISTY!" ; "lot too!"
 
-	para "Oh, and SABRINA,"
-	line "I like her!"
+	para "Oh, en SABRINA," ; "Oh, and SABRINA,"
+	line "zij is leuk!" ; "I like her!"
 	done
 
 _CeladonMansion3FWriterText2::
-	text "I wrote the story!"
+	text "Ik schreef het" ; "I wrote the story!"
+	line "verhaal!"
 
-	para "It's great you"
-	line "caught all the"
-	cont "#MON! Thanks!"
+	para "Het is geweldig" ; "It's great you"
+	line "dat je alle #-" ; "caught all the"
+	cont "MON hebt gevang-" ; "#MON! Thanks!"
+	cont "en! Bedankt!"
 	done
 
 _CeladonMansion3FGameDesignerText::
-	text "Is that right?"
+	text "Is dat zo?" ; "Is that right?"
 
-	para "I'm the game"
-	line "designer!" ; "designer!"
+	para "Ik ben de" ; "I'm the game"
+	line "spelontwerper!" ; "designer!"
 
-	para "Filling up your"
-	line "#DEX is tough,"
-	cont "but don't quit!"
+	para "Je #DEX vol-" ; "Filling up your"
+	line "tooien is lastig," ; "#DEX is tough,"
+	cont "maar stop niet!" ; "but don't quit!"
 
-	para "When you finish,"
-	line "come tell me!"
+	para "Als je klaar bent," ; "When you finish,"
+	line "kom langs!" ; "come tell me!"
 	done
 
 _CeladonMansion3FGameDesignerCompletedDexText::
-	text "Wow! Excellent!"
-	line "You completed"
-	cont "your #DEX!"
-	cont "Congratulations!"
+	text "Wauw! Geweldig!" ; "Wow! Excellent!"
+	line "Je hebt je" ; "You completed"
+	cont "#DEX voltooid!" ; "your #DEX!"
+	cont "Gefeliciteerd!" ; "Congratulations!"
 	cont "...@" ; "...@"
 	text_end
 
 _CeladonMansion3FGameDesignerCompletedDexText2::
-	text "Go show off your"
-	line "DIPLOMA to"
-	cont "the development"
-	cont "crew."
+	text "Laat je DIPLOMA" ; "Go show off your"
+	line "zien aan het" ; "DIPLOMA to"
+	cont "ontwikkelings-" ; "the development"
+	cont "team." ; "crew."
 	done
 
 _CeladonMansion3FGameProgramPCText::
-	text "It's the game"
-	line "program! Messing"
-	cont "with it could bug"
-	cont "out the game!"
+	text "Het is het game-" ; "It's the game"
+	line "programma! Ermee" ; "program! Messing"
+	cont "rommelen kan de" ; "with it could bug"
+	cont "game stukmaken!" ; "out the game!"
 	done
 
 _CeladonMansion3FPlayingGamePCText::
-	text "Someone's playing"
-	line "a game instead of"
-	cont "working!"
+	text "Iemand is aan het" ; "Someone's playing"
+	line "gamen in plaats" ; "a game instead of"
+	cont "van te werken!" ; "working!"
 	done
 
 _CeladonMansion3FGameScriptPCText::
-	text "It's the script!"
-	line "Better not look"
-	cont "at the ending!"
+	text "Het is 't script!" ; "It's the script!"
+	line "Kijk niet naar" ; "Better not look"
+	cont "het einde!" ; "at the ending!"
 	done
 
 _CeladonMansion3FDevRoomSignText::
 	text "GAME FREAK" ; "GAME FREAK"
-	line "Development Room"
+	line "Ontwikkelruimte" ; "Development Room"
 	done

@@ -1,104 +1,105 @@
 _Route22Rival1DefeatedText::
-	text "Awww!"
-	line "You just lucked"
-	cont "out!"
+	text "Awww! Je had" ; "Awww!"
+	line "gewoon geluk!" ; "You just lucked"
 	prompt
 
 _Route22Rival1VictoryText::
-	text "<RIVAL>: What?"
-	line "Why do I have 2"
-	cont "#MON?"
+	text "Wat? Waarom heb ik" ; "<RIVAL>: What?"
+	line "2 #MON?" ; "Why do I have 2"
 
-	para "You should catch"
-	cont "some more too!"
+	para "Je zou er ook wat" ; "You should catch"
+	line "meer moeten" ; "some more too!"
+	cont "vangen!"
 	prompt
 
 _Route22Rival2DefeatedText::
-	text "What!?"
+	text "Wat!?" ; "What!?"
 
-	para "I was just"
-	line "careless!"
+	para "Ik was gewoon" ; "I was just"
+	line "roekeloos!" ; "careless!"
 	prompt
 
 _Route22Rival2VictoryText::
-	text "<RIVAL>: Hahaha!"
-	line "<PLAYER>! That's"
-	cont "your best? You're"
-	cont "nowhere near as"
-	cont "good as me, pal!"
+	text "<RIVAL>: Hahaha!" ; "<RIVAL>: Hahaha!"
+	line "<PLAYER>! Is dat" ; "<PLAYER>! That's"
+	cont "het beste wat je" ; "your best? You're"
+	cont "kan? Je bent niet" ; "nowhere near as"
+	cont "zo goed als ik," ; "good as me, pal!"
+	cont "maat!"
 
-	para "Go train some"
-	line "more! You loser!"
+	para "Ga wat meer" ; "Go train some"
+	line "trainen, loser!" ; "more! You loser!"
 	prompt
 
 _Route22RivalBeforeBattleText1::
-	text "<RIVAL>: Hey!"
-	line "<PLAYER>!"
+	text "<RIVAL>: Hé!" ; "<RIVAL>: Hey!"
+	line "<PLAYER>!" ; "<PLAYER>!"
 
-	para "You're going to"
-	line "#MON LEAGUE?"
+	para "Ga jij naar de" ; "You're going to"
+	line "#MON-LEAGUE?" ; "#MON LEAGUE?"
 
-	para "Forget it! You"
-	line "probably don't"
-	cont "have any BADGEs!"
+	para "Vergeet het! Je" ; "Forget it! You"
+	line "hebt vast geen" ; "probably don't"
+	cont "enkele BADGE!" ; "have any BADGEs!"
 
-	para "The guard won't"
-	line "let you through!"
+	para "De bewaker laat je" ; "The guard won't"
+	line "er niet door!" ; "let you through!"
 
-	para "By the way, did"
-	line "your #MON"
-	cont "get any stronger?"
+	para "Trouwens, zijn je" ; "By the way, did"
+	line "#MON inmiddels" ; "your #MON"
+	cont "sterker?" ; "get any stronger?"
 	done
 
 _Route22RivalAfterBattleText1::
-	text "I heard #MON"
-	line "LEAGUE has many"
-	cont "tough trainers!"
+	text "Ik hoorde dat de" ; "I heard #MON"
+	line "#MON LEAGUE" ; "LEAGUE has many"
+	cont "veel sterke" ; "tough trainers!"
+	cont "trainers heeft!"
 
-	para "I have to figure"
-	line "out how to get"
-	cont "past them!"
+	para "Ik moet kijken hoe" ; "I have to figure"
+	line "ik langs ze kom!" ; "out how to get"
 
-	para "You should quit"
-	line "dawdling and get"
-	cont "a move on!"
+	para "Stop met" ; "You should quit"
+	line "lanterfanten en" ; "dawdling and get"
+	cont "ga verder!" ; "a move on!"
 	done
 
 _Route22RivalBeforeBattleText2::
-	text "<RIVAL>: What?"
-	line "<PLAYER>! What a"
-	cont "surprise to see"
-	cont "you here!"
+	text "<RIVAL>: Wat?" ; "<RIVAL>: What?"
+	line "<PLAYER>! Wat een" ; "<PLAYER>! What a"
+	cont "verrassing om je" ; "surprise to see"
+	cont "hier te zien!" ; "you here!"
 
-	para "So you're going to"
-	line "#MON LEAGUE?"
+	para "Dus je gaat naar" ; "So you're going to"
+	line "de #MON-" ; "#MON LEAGUE?"
+	cont "LEAGUE?"
 
-	para "You collected all"
-	line "the BADGEs too?"
-	cont "That's cool!"
+	para "Je hebt ook alle" ; "You collected all"
+	line "BADGES verzameld?" ; "the BADGEs too?"
+	cont "Cool!" ; "That's cool!"
 
-	para "Then I'll whip"
-	line "you, <PLAYER>, as"
-	cont "a warmup for"
-	cont "#MON LEAGUE!"
+	para "Dan versla ik jou," ; "Then I'll whip"
+	line "<PLAYER>, als" ; "you, <PLAYER>, as"
+	cont "opwarmer voor de" ; "a warmup for"
+	cont "#MON-LEAGUE!" ; "#MON LEAGUE!"
 
-	para "Come on!"
+	para "Kom maar op!" ; "Come on!"
 	done
 
 _Route22RivalAfterBattleText2::
-	text "That loosened me"
-	line "up! I'm ready for"
-	cont "#MON LEAGUE!"
+	text "Dat was lekker! Ik" ; "That loosened me"
+	line "ben klaar voor de" ; "up! I'm ready for"
+	cont "#MON-LEAGUE!" ; "#MON LEAGUE!"
 
-	para "<PLAYER>, you need"
-	line "more practice!"
+	para "<PLAYER>, je moet" ; "<PLAYER>, you need"
+	line "meer oefenen!" ; "more practice!"
 
-	para "But hey, you know"
-	line "that! I'm out of"
-	cont "here. Smell ya!"
+	para "Maar dat weet je." ; "But hey, you know"
+	line "Ik ga. Aju" ; "that! I'm out of"
+	cont "paraplu!" ; "here. Smell ya!"
 	done
 
 _Route22PokemonLeagueSignText::
-	text "#MON LEAGUE"
-	line "Front Gate"
+	text "#MON-LEAGUE" ; "#MON LEAGUE"
+	line "Toegangspoort" ; "Front Gate"
 	done

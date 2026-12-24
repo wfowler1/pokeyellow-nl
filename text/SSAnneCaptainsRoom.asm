@@ -1,34 +1,34 @@
 _SSAnneCaptainsRoomRubCaptainsBackText::
-	text "CAPTAIN: Ooargh..."
-	line "I feel hideous..."
-	cont "Urrp! Seasick..."
+	text "KAPITEIN: Oergh..." ; "CAPTAIN: Ooargh..."
+	line "Ik voel me rot..." ; "I feel hideous..."
+	cont "Urrp! Zeeziek..." ; "Urrp! Seasick..."
 
-	para "<PLAYER> rubbed"
-	line "the CAPTAIN's"
-	cont "back!"
+	para "<PLAYER> wreef" ; "<PLAYER> rubbed"
+	line "over de rug van" ; "the CAPTAIN's"
+	cont "de KAPITEIN!" ; "back!"
 
-	para "Rub-rub..."
-	line "Rub-rub...@"
+	para "Wrijf-wrijf..." ; "Rub-rub..."
+	line "Wrijf-wrijf...@" ; "Rub-rub...@"
 	text_end
 
 _SSAnneCaptainsRoomCaptainIFeelMuchBetterText::
-	text "CAPTAIN: Whew!"
-	line "Thank you! I"
-	cont "feel much better!"
+	text "KAPITEIN: Poeh!" ; "CAPTAIN: Whew!"
+	line "Dank je! Ik voel" ; "Thank you! I"
+	cont "me veel beter!" ; "feel much better!"
 
-	para "You want to see"
-	line "my CUT technique?"
+	para "Wil je mijn SNIJD-" ; "You want to see"
+	line "techniek zien?" ; "my CUT technique?"
 
-	para "I could show you"
-	line "if I wasn't ill..."
+	para "Dat zou kunnen als" ; "I could show you"
+	line "ik gezond was..." ; "if I wasn't ill..."
 
-	para "I know! You can"
-	line "have this!"
+	para "Ah! Je mag dit" ; "I know! You can"
+	line "hebben!" ; "have this!"
 
-	para "Teach it to your"
-	line "#MON and you"
-	cont "can see it CUT"
-	cont "anytime!"
+	para "Leer het aan je" ; "Teach it to your"
+	line "#MON en dan" ; "#MON and you"
+	cont "kun je SNIJD elk" ; "can see it CUT"
+	cont "moment zien!" ; "anytime!"
 	prompt
 
 _SSAnneCaptainsRoomCaptainReceivedHM01Text::
@@ -39,26 +39,26 @@ _SSAnneCaptainsRoomCaptainReceivedHM01Text::
 	text_end
 
 _SSAnneCaptainsRoomCaptainNotSickAnymoreText::
-	text "CAPTAIN: Whew!"
+	text "KAPITEIN: Poeh!" ; "CAPTAIN: Whew!"
 
-	para "Now that I'm not"
-	line "sick anymore, I"
-	cont "guess it's time."
+	para "Nu ik niet meer" ; "Now that I'm not"
+	line "ziek ben, is het" ; "sick anymore, I"
+	cont "tijd, denk ik." ; "guess it's time."
 	done
 
 _SSAnneCaptainsRoomCaptainHM01NoRoomText::
-	text "Oh no! You have"
-	line "no room for this!"
+	text "Oh nee! Je hebt" ; "Oh no! You have"
+	line "geen plek!" ; "no room for this!"
 	done
 
 _SSAnneCaptainsRoomTrashText::
-	text "Yuck! Shouldn't"
-	line "have looked!"
+	text "Gatver! Had niet" ; "Yuck! Shouldn't"
+	line "moeten kijken!" ; "have looked!"
 	done
 
 _SSAnneCaptainsRoomSeasickBookText::
-	text "How to Conquer"
-	line "Seasickness..."
-	cont "The CAPTAIN's"
-	cont "reading this!"
+	text "Hoe Overwin Je" ; "How to Conquer"
+	line "Zeeziekte..." ; "Seasickness..."
+	cont "De KAPITEIN" ; "The CAPTAIN's"
+	cont "leest dit!" ; "reading this!"
 	done

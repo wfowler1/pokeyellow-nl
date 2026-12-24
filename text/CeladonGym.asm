@@ -1,68 +1,68 @@
 _CeladonGymErikaPreBattleText::
-	text "Hello. Lovely"
-	line "weather isn't it?"
-	cont "It's so pleasant."
+	text "Goedendag. Wat een" ; "Hello. Lovely"
+	line "prachtweer, toch?" ; "weather isn't it?"
+	cont "Het is zo zalig." ; "It's so pleasant."
 
-	para "...Oh dear..."
-	line "I must have dozed"
-	cont "off. Welcome."
+	para "...Och, jeetje..." ; "...Oh dear..."
+	line "Ik moet vast zijn" ; "I must have dozed"
+	cont "ingedommeld." ; "off. Welcome."
 
-	para "My name is ERIKA."
-	line "I am the LEADER"
-	cont "of CELADON GYM."
+	para "Ik heet ERIKA." ; "My name is ERIKA."
+	line "Ik ben de LEIDER" ; "I am the LEADER"
+	cont "van CELADON-GYM." ; "of CELADON GYM."
 
-	para "I teach the art of"
-	line "flower arranging."
-	cont "My #MON are of"
-	cont "the grass-type."
+	para "Ik geef les in" ; "I teach the art of"
+	line "bloemschikking." ; "flower arranging."
+	cont "Mijn #MON zijn" ; "My #MON are of"
+	cont "van het grastype." ; "the grass-type."
 
-	para "Oh, I'm sorry, I"
-	line "had no idea that"
-	cont "you wished to"
-	cont "challenge me."
+	para "Oh, het spijt me," ; "Oh, I'm sorry, I"
+	line "ik had geen idee" ; "had no idea that"
+	cont "dat je me wilde" ; "you wished to"
+	cont "uitdagen." ; "challenge me."
 
-	para "Very well, but I"
-	line "shall not lose."
+	para "Dat kan, maar ik" ; "Very well, but I"
+	line "ga dit wel winnen." ; "shall not lose."
 	done
 
 _CeladonGymErikaReceivedRainbowBadgeText::
 	text "Oh!" ; "Oh!"
-	line "I concede defeat."
+	line "Ik heb verloren." ; "I concede defeat."
 
-	para "You are remarkably"
-	line "strong."
+	para "Jij bent bijzonder" ; "You are remarkably"
+	line "sterk. Goed werk." ; "strong."
 
-	para "I must confer you"
-	line "the RAINBOWBADGE."
+	para "De REGENBOOGBADGE" ; "I must confer you"
+	line "is nu van jou." ; "the RAINBOWBADGE."
 	prompt
 
 _CeladonGymErikaPostBattleAdviceText::
-	text "You are cataloging"
-	line "#MON? I must"
-	cont "say I'm impressed."
+	text "Je catalogiseert" ; "You are cataloging"
+	line "alle #MON? Dat" ; "#MON? I must"
+	cont "is indrukwekkend." ; "say I'm impressed."
 
-	para "I would never"
-	line "collect #MON"
-	cont "if they were"
-	cont "unattractive."
+	para "Ik zou zelf nooit" ; "I would never"
+	line "zoiets doen als" ; "collect #MON"
+	cont "de #MON niet" ; "if they were"
+	cont "prachtig waren." ; "unattractive."
 	done
 
 _CeladonGymRainbowBadgeInfoText::
-	text "The RAINBOWBADGE"
-	line "will make #MON"
-	cont "up to L50 obey."
+	text "De REGENBOOGBADGE" ; "The RAINBOWBADGE"
+	line "laat #MON tot" ; "will make #MON"
+	cont "L50 gehoorzamen." ; "up to L50 obey."
 
-	para "It also allows"
-	line "#MON to use"
-	cont "STRENGTH in and"
-	cont "out of battle."
+	para "Het staat #MON" ; "It also allows"
+	line "ook toe om KRACHT" ; "#MON to use"
+	cont "te gebruiken, in" ; "STRENGTH in and"
+	cont "ieder scenario." ; "out of battle."
 
-	para "Please also take"
-	line "this with you."
+	para "Neem dit ook met" ; "Please also take"
+	line "je mee op je reis." ; "this with you."
 	done
 
 _CeladonGymReceivedTM21Text::
-	text "<PLAYER> received"
+	text "<PLAYER> ontving" ; "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
 	text "!@" ; "!@"
@@ -71,150 +71,150 @@ _CeladonGymReceivedTM21Text::
 _TM21ExplanationText::
 	text_start
 
-	para "TM21 contains"
+	para "TM21 bevat" ; "TM21 contains"
 	line "MEGA DRAIN." ; "MEGA DRAIN."
 
-	para "Half the damage"
-	line "it inflicts is"
-	cont "drained to heal"
-	cont "your #MON!"
+	para "De helft van de" ; "Half the damage"
+	line "schade die het" ; "it inflicts is"
+	cont "doet, herstelt je" ; "drained to heal"
+	cont "eigen #MON!" ; "your #MON!"
 	done
 
 _CeladonGymTM21NoRoomText::
-	text "You should make"
-	line "room for this."
+	text "Ik zou je aanraden" ; "You should make"
+	line "ruimte te maken." ; "room for this."
 	done
 
 _CeladonGymBattleText2::
-	text "Hey!"
+	text "Hé!" ; "Hey!"
 
-	para "You are not"
-	line "allowed in here!"
+	para "Jongens zijn hier" ; "You are not"
+	line "niet toegestaan!" ; "allowed in here!"
 	done
 
 _CeladonGymEndBattleText2::
-	text "You're"
-	line "too rough!"
+	text "Je bent veel" ; "You're"
+	line "te ruig!" ; "too rough!"
 	prompt
 
 _CeladonGymAfterBattleText2::
-	text "Bleaah!"
-	line "I hope ERIKA"
-	cont "wipes you out!"
+	text "Ieuw! Ranzig!" ; "Bleaah!"
+	line "Laat ERIKA je" ; "I hope ERIKA"
+	cont "maar uitwissen!" ; "wipes you out!"
 	done
 
 _CeladonGymBattleText3::
-	text "I was getting"
-	line "bored."
+	text "Mooi. Ik begon me" ; "I was getting"
+	line "al te vervelen." ; "bored."
 	done
 
 _CeladonGymEndBattleText3::
-	text "My"
-	line "makeup!"
+	text "Mijn" ; "My"
+	line "make-up!" ; "makeup!"
 	prompt
 
 _CeladonGymAfterBattleText3::
-	text "Grass-type #MON"
-	line "are tough against"
-	cont "the water-type!"
+	text "Grastype-#MON" ; "Grass-type #MON"
+	line "zijn sterk tegen" ; "are tough against"
+	cont "het watertype!" ; "the water-type!"
 
-	para "They also have an"
-	line "edge on rock and"
-	cont "ground #MON!"
+	para "Ze hebben ook het" ; "They also have an"
+	line "voordeel tegen" ; "edge on rock and"
+	cont "steentype-#MON!" ; "ground #MON!"
 	done
 
 _CeladonGymBattleText4::
-	text "Aren't you the"
-	line "peeping Tom?"
+	text "Ben jij niet die" ; "Aren't you the"
+	line "rare gluurder?" ; "peeping Tom?"
 	done
 
 _CeladonGymEndBattleText4::
-	text "I'm"
-	line "in shock!"
+	text "Ik ben" ; "I'm"
+	line "geschokt!" ; "in shock!"
 	prompt
 
 _CeladonGymAfterBattleText4::
-	text "Oh, you weren't"
-	line "peeping? We get a"
-	cont "lot of gawkers!"
+	text "Oh, je gluurde" ; "Oh, you weren't"
+	line "niet? Wij trekken" ; "peeping? We get a"
+	cont "veel bekijks!" ; "lot of gawkers!"
 	done
 
 _CeladonGymBattleText5::
-	text "Look at my grass"
-	line "#MON!"
+	text "Dit zijn mijn" ; "Look at my grass"
+	line "gras-#MON!" ; "#MON!"
 
-	para "They're so easy"
-	line "to raise!"
+	para "Ze zijn zo simpel" ; "They're so easy"
+	line "om op te voeden!" ; "to raise!"
 	done
 
 _CeladonGymEndBattleText5::
-	text "No!"
+	text "Nee!" ; "No!"
 	prompt
 
 _CeladonGymAfterBattleText5::
-	text "We only use grass-"
-	line "type #MON at"
-	cont "our GYM!"
+	text "Wij gebruiken in" ; "We only use grass-"
+	line "deze GYM alleen" ; "type #MON at"
+	cont "maar grastypes!" ; "our GYM!"
 
-	para "We also use them"
-	line "for making flower"
-	cont "arrangements!"
+	para "Ze helpen ons ook" ; "We also use them"
+	line "met het bloem-" ; "for making flower"
+	cont "schikken!" ; "arrangements!"
 	done
 
 _CeladonGymBattleText6::
-	text "Don't bring any"
-	line "bugs or fire"
-	cont "#MON in here!"
+	text "Breng alsjeblieft" ; "Don't bring any"
+	line "geen insecten of" ; "bugs or fire"
+	cont "vuurtypes binnen!" ; "#MON in here!"
 	done
 
 _CeladonGymEndBattleText6::
 	text "Oh!" ; "Oh!"
-	line "You!"
+	line "Jij...!" ; "You!"
 	prompt
 
 _CeladonGymAfterBattleText6::
-	text "Our LEADER, ERIKA,"
-	line "might be quiet,"
-	cont "but she's also"
-	cont "very skilled!"
+	text "Onze LEIDER ERIKA" ; "Our LEADER, ERIKA,"
+	line "is geruisloos," ; "might be quiet,"
+	cont "maar ook zeer" ; "but she's also"
+	cont "getalenteerd!" ; "very skilled!"
 	done
 
 _CeladonGymBattleText7::
-	text "Pleased to meet"
-	line "you. My hobby is"
-	cont "#MON training."
+	text "Aangenaam kennis" ; "Pleased to meet"
+	line "te maken. Mijn" ; "you. My hobby is"
+	cont "hobby? #MON!" ; "#MON training."
 	done
 
 _CeladonGymEndBattleText7::
 	text "Oh!" ; "Oh!"
-	line "Splendid!"
+	line "Fantastisch!" ; "Splendid!"
 	prompt
 
 _CeladonGymAfterBattleText7::
-	text "I have a blind"
-	line "date coming up."
-	cont "I have to learn"
-	cont "to be polite."
+	text "Ik heb binnenkort" ; "I have a blind"
+	line "een blind date." ; "date coming up."
+	cont "Ik moet leren be-" ; "I have to learn"
+	cont "leefd te zijn." ; "to be polite."
 	done
 
 _CeladonGymBattleText8::
-	text "Welcome to"
-	line "CELADON GYM!" ; "CELADON GYM!"
+	text "Welkom in de" ; "Welcome to"
+	line "CELADON-GYM!" ; "CELADON GYM!"
 
-	para "You better not"
-	line "underestimate"
-	cont "girl power!"
+	para "Je kan ons meiden" ; "You better not"
+	line "beter niet" ; "underestimate"
+	cont "onderschatten!" ; "girl power!"
 	done
 
 _CeladonGymEndBattleText8::
 	text "Oh!" ; "Oh!"
-	line "Beaten!"
+	line "Verslagen!" ; "Beaten!"
 	prompt
 
 _CeladonGymAfterBattleText8::
-	text "I didn't bring my"
-	line "best #MON!"
+	text "Ik heb mijn beste" ; "I didn't bring my"
+	line "#MON niet mee!" ; "best #MON!"
 
-	para "Wait 'til next"
-	line "time!"
+	para "De volgende keer" ; "Wait 'til next"
+	line "pak ik je!" ; "time!"
 	done

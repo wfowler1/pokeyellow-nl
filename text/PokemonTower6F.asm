@@ -1,29 +1,29 @@
 _PokemonTower6FGhostWasCubonesMotherText::
-	text "The GHOST was the"
-	line "restless soul of"
-	cont "CUBONE's mother!"
+	text "De GEEST was de" ; "The GHOST was the"
+	line "bezorgde ziel van" ; "restless soul of"
+	cont "CUBONEs moeder!" ; "CUBONE's mother!"
 	done
 
 _PokemonTower6FSoulWasCalmedText::
-	text "The mother's soul"
-	line "was calmed."
+	text "De ziel is tot" ; "The mother's soul"
+	line "rust gekomen." ; "was calmed."
 
-	para "It departed to"
-	line "the afterlife!"
+	para "Het vertrekt naar" ; "It departed to"
+	line "een betere wereld!" ; "the afterlife!"
 	done
 
 _PokemonTower6FChanneler1BattleText::
-	text "Give...me..."
-	line "blood..."
+	text "Geef...me..." ; "Give...me..."
+	line "bloed..." ; "blood..."
 	done
 
 _PokemonTower6FChanneler1EndBattleText::
-	text "Groan!"
+	text "Kreun!" ; "Groan!"
 	prompt
 
 _PokemonTower6FChanneler1AfterBattleText::
-	text "I feel anemic and"
-	line "weak..."
+	text "Ik voel me zwak en" ; "I feel anemic and"
+	line "lusteloos..." ; "weak..."
 	done
 
 _PokemonTower6FChanneler2BattleText::
@@ -31,14 +31,14 @@ _PokemonTower6FChanneler2BattleText::
 	done
 
 _PokemonTower6FChanneler2EndBattleText::
-	text "Some-"
-	line "thing fell out!"
+	text "Nu komt de aap" ; "Some-"
+	line "uit de mouw!" ; "thing fell out!"
 	prompt
 
 _PokemonTower6FChanneler2AfterBattleText::
-	text "Hair didn't fall"
-	line "out! It was an"
-	cont "evil spirit!"
+	text "Ik had geen aap in" ; "Hair didn't fall"
+	line "m'n mouw! Het was" ; "out! It was an"
+	cont "een kwade ziel!" ; "evil spirit!"
 	done
 
 _PokemonTower6FChanneler3BattleText::
@@ -47,15 +47,15 @@ _PokemonTower6FChanneler3BattleText::
 	done
 
 _PokemonTower6FChanneler3EndBattleText::
-	text "Keee!"
+	text "Kehhh!" ; "Keee!"
 	prompt
 
 _PokemonTower6FChanneler3AfterBattleText::
-	text "What's going on"
-	line "here?"
+	text "Wat is hier nou" ; "What's going on"
+	line "weer gaande?" ; "here?"
 	done
 
 _PokemonTower6FBeGoneText::
-	text "Be gone..."
-	line "Intruders..."
+	text "Verdwijn..." ; "Be gone..."
+	line "Indringers..." ; "Intruders..."
 	done

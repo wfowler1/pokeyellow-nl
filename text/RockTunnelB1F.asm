@@ -1,129 +1,130 @@
 _RockTunnelB1FCooltrainerF1BattleText::
-	text "Hikers leave twigs"
-	line "as trail markers."
+	text "Wandelaars gebrui-" ; "Hikers leave twigs"
+	line "ken takjes als" ; "as trail markers."
+	cont "markering."
 	done
 
 _RockTunnelB1FCooltrainerF1EndBattleText::
-	text "Ohhh!"
-	line "I did my best!"
+	text "Ohhh! Ik heb" ; "Ohhh!"
+	line "mijn best gedaan!" ; "I did my best!"
 	prompt
 
 _RockTunnelB1FCooltrainerF1AfterBattleText::
-	text "I want to go "
-	line "home!"
+	text "Ik wil naar" ; "I want to go "
+	line "huis!" ; "home!"
 	done
 
 _RockTunnelB1FHiker1BattleText::
-	text "Hahaha! Can you"
-	line "beat my power?"
+	text "Hahaha! Kun jij" ; "Hahaha! Can you"
+	line "mijn kracht aan?" ; "beat my power?"
 	done
 
 _RockTunnelB1FHiker1EndBattleText::
-	text "Oops!"
-	line "Out-muscled!"
+	text "Oeps!" ; "Oops!"
+	line "Overmeesterd!" ; "Out-muscled!"
 	prompt
 
 _RockTunnelB1FHiker1AfterBattleText::
-	text "I go for power"
-	line "because I hate"
-	cont "thinking!"
+	text "Ik ga voor kracht," ; "I go for power"
+	line "want ik haat het" ; "because I hate"
+	cont "om te denken!" ; "thinking!"
 	done
 
 _RockTunnelB1FSuperNerd1BattleText::
-	text "You have a"
+	text "Je hebt een" ; "You have a"
 	line "#DEX?" ; "#DEX?"
-	cont "I want one too!"
+	cont "Ik wil er ook een!" ; "I want one too!"
 	done
 
 _RockTunnelB1FSuperNerd1EndBattleText::
-	text "Shoot!"
-	line "I'm so jealous!"
+	text "Verdorie!" ; "Shoot!"
+	line "Ik ben jaloers!" ; "I'm so jealous!"
 	prompt
 
 _RockTunnelB1FSuperNerd1AfterBattleText::
-	text "When you finish"
-	line "your #DEX, can"
-	cont "I have it?"
+	text "Als je #DEX af" ; "When you finish"
+	line "is, mag ik hem" ; "your #DEX, can"
+	cont "dan?" ; "I have it?"
 	done
 
 _RockTunnelB1FSuperNerd2BattleText::
-	text "Do you know about"
-	line "costume players?"
+	text "Ooit gehoord van" ; "Do you know about"
+	line "cosplayers?" ; "costume players?"
 	done
 
 _RockTunnelB1FSuperNerd2EndBattleText::
-	text "Well,"
-	line "that's that."
+	text "Nou," ; "Well,"
+	line "dat was dat." ; "that's that."
 	prompt
 
 _RockTunnelB1FSuperNerd2AfterBattleText::
-	text "Costume players"
-	line "dress up as"
-	cont "#MON for fun."
+	text "Cosplayers verkle-" ; "Costume players"
+	line "den voor de lol" ; "dress up as"
+	cont "als #MON." ; "#MON for fun."
 	done
 
 _RockTunnelB1FHiker2BattleText::
-	text "My #MON"
-	line "techniques will"
-	cont "leave you crying!"
+	text "Mijn #MON-tech-" ; "My #MON"
+	line "nieken laten je" ; "techniques will"
+	cont "huilend achter!" ; "leave you crying!"
 	done
 
 _RockTunnelB1FHiker2EndBattleText::
-	text "I give!"
-	line "You're a better"
-	cont "technician!"
+	text "Ik geef op!" ; "I give!"
+	line "Jij bent een be-" ; "You're a better"
+	cont "tere techneut!" ; "technician!"
 	prompt
 
 _RockTunnelB1FHiker2AfterBattleText::
-	text "In mountains,"
-	line "you'll often find"
-	cont "rock-type #MON."
+	text "In de bergen vind" ; "In mountains,"
+	line "je veel steen-" ; "you'll often find"
+	cont "type #MON." ; "rock-type #MON."
 	done
 
 _RockTunnelB1FCooltrainerF2BattleText::
-	text "I don't often"
-	line "come here, but I"
-	cont "will fight you."
+	text "Ik kom hier niet" ; "I don't often"
+	line "vaak, maar ik zal" ; "come here, but I"
+	cont "je bevechten." ; "will fight you."
 	done
 
 _RockTunnelB1FCooltrainerF2EndBattleText::
 	text "Oh!" ; "Oh!"
-	line "I lost!"
+	line "Ik heb verloren!" ; "I lost!"
 	prompt
 
 _RockTunnelB1FCooltrainerF2AfterBattleText::
-	text "I like tiny"
-	line "#MON, big ones"
-	cont "are too scary!"
+	text "Ik houd van kleine" ; "I like tiny"
+	line "#MON, grote" ; "#MON, big ones"
+	cont "zijn te eng!" ; "are too scary!"
 	done
 
 _RockTunnelB1FHiker3BattleText::
-	text "Hit me with your"
-	line "best shot!"
+	text "Doe je best maar" ; "Hit me with your"
+	line "eens!" ; "best shot!"
 	done
 
 _RockTunnelB1FHiker3EndBattleText::
-	text "Fired"
-	line "away!"
+	text "Volledig" ; "Fired"
+	line "weggeblazen!" ; "away!"
 	prompt
 
 _RockTunnelB1FHiker3AfterBattleText::
-	text "I'll raise my"
-	line "#MON to beat"
-	cont "yours, kid!"
+	text "Ik zal mijn #-" ; "I'll raise my"
+	line "MON grootbrengen" ; "#MON to beat"
+	cont "om je te verslaan!" ; "yours, kid!"
 	done
 
 _RockTunnelB1FSuperNerd3BattleText::
-	text "I draw #MON"
-	line "when I'm home."
+	text "Ik teken #MON" ; "I draw #MON"
+	line "als ik thuis ben." ; "when I'm home."
 	done
 
 _RockTunnelB1FSuperNerd3EndBattleText::
-	text "Whew!"
-	line "I'm exhausted!"
+	text "Phew!" ; "Whew!"
+	line "Ik ben uitgeput!" ; "I'm exhausted!"
 	prompt
 
 _RockTunnelB1FSuperNerd3AfterBattleText::
-	text "I'm an artist,"
-	line "not a fighter."
+	text "Ik ben een artiest" ; "I'm an artist,"
+	line "en geen vechter." ; "not a fighter."
 	done

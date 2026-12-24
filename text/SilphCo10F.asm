@@ -1,68 +1,70 @@
 _SilphCo10FSilphWorkerFImScaredText::
 	text "Waaaaa!" ; "Waaaaa!"
-	line "I'm scared!"
+	line "Ik ben bang!" ; "I'm scared!"
 	done
 
 _SilphCo10FSilphWorkerFQuietAboutMyCryingText::
-	text "Please keep quiet"
-	line "about my crying!"
+	text "Vertel niemand" ; "Please keep quiet"
+	line "over mijn gehuil!" ; "about my crying!"
 	done
 
 _SilphCo10FRocketBattleText::
-	text "Welcome to the"
-	line "10F! So good of"
-	cont "you to join me!"
+	text "Welkom op de" ; "Welcome to the"
+	line "9V! Leuk dat je" ; "10F! So good of"
+	cont "bij me langskomt!" ; "you to join me!"
 	done
 
 _SilphCo10FRocketEndBattleText::
-	text "I'm"
-	line "stunned!"
+	text "Ik ben" ; "I'm"
+	line "verbijsterd!" ; "stunned!"
 	prompt
 
 _SilphCo10FRocketAfterBattleText::
-	text "Nice try, but the"
-	line "boardroom is up"
-	cont "one more floor!"
+	text "Leuk geprobeerd," ; "Nice try, but the"
+	line "maar de vergader-" ; "boardroom is up"
+	cont "zaal is nog een" ; "one more floor!"
+	cont "verdieping naar"
+	cont "boven!"
 	done
 
 _SilphCo10FScientistBattleText::
-	text "Enough of your"
-	line "silly games!"
+	text "Genoeg met je" ; "Enough of your"
+	line "stomme spelletjes!" ; "silly games!"
 	done
 
 _SilphCo10FScientistEndBattleText::
-	text "No"
-	line "continues left!"
+	text "Geen levens" ; "No"
+	line "meer over!" ; "continues left!"
 	prompt
 
 _SilphCo10FScientistAfterBattleText::
-	text "Are you satisfied"
-	line "with beating me?"
-	cont "Then go on home!"
+	text "Ben je tevreden" ; "Are you satisfied"
+	line "met mij verslaan?" ; "with beating me?"
+	cont "Ga dan naar huis!" ; "Then go on home!"
 	done
 
 _SilphCoJessieJamesText1::
-	text "Hold it right"
-	line "there, brat!@"
+	text "Geen stap verder," ; "Hold it right"
+	line "ettertje!@" ; "there, brat!@"
 	text_end
 
 _SilphCoJessieJamesText2::
-	text "Our BOSS is in a"
-	line "meeting!"
+	text "Onze BAAS is in" ; "Our BOSS is in a"
+	line "een vergadering!" ; "meeting!"
 
-	para "You better not"
-	line "disturb him!"
+	para "Je mag hem niet" ; "You better not"
+	line "storen!" ; "disturb him!"
 	done
 
 _SilphCoJessieJamesText3::
-	text "Like"
-	line "always..."
+	text "Zoals" ; "Like"
+	line "altijd..." ; "always..."
 	prompt
 
 _SilphCoJessieJamesText4::
-	text "TEAM ROCKET, blast"
-	line "off at the speed"
-	cont "of light!"
+	text "TEAM ROCKET houdt" ; "TEAM ROCKET, blast"
+	line "het voor" ; "off at the speed"
+	cont "gezien!" ; "of light!"
 
-	para "Again...@"
+	para "Alweer...@" ; "Again...@"
 	text_end

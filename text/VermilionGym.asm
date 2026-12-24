@@ -1,167 +1,165 @@
 _VermilionGymLTSurgePreBattleText::
-	text "Ten-hut! Welcome"
-	line "to VERMILION GYM!"
+	text "Geef acht! Welkom" ; "Ten-hut! Welcome"
+	line "in VERMILION-GYM!" ; "to VERMILION GYM!"
 
-	para "Will you look at"
-	line "that, a pint-size"
-	cont "challenger!"
+	para "Krijg nou wat, een" ; "Will you look at"
+	line "mini-uitdager!" ; "that, a pint-size"
 
-	para "Hahaha! You've got"
-	line "big and brassy"
-	cont "nerves to take me"
-	cont "on with your puny"
-	cont "power!"
+	para "Hahaha! Jouw zenu-" ; "Hahaha! You've got"
+	line "wen moeten ijzer-" ; "big and brassy"
+	cont "sterk zijn om als" ; "nerves to take me"
+	cont "iel ventje mij" ; "on with your puny"
+	cont "uit te dagen!" ; "power!"
 
-	para "A #MON battle"
-	line "is war! I'll show"
-	cont "you, civilian!"
+	para "#MON-gevechten" ; "A #MON battle"
+	line "zijn oorlog! Je" ; "is war! I'll show"
+	cont "zult het zien!" ; "you, civilian!"
 
-	para "I'll shock you"
-	line "into surrender!"
+	para "Ik schok je tot" ; "I'll shock you"
+	line "overgave!" ; "into surrender!"
 	done
 
 _VermilionGymLTSurgePostBattleAdviceText::
-	text "A little word of"
-	line "advice, kid!"
+	text "Ik geef je een" ; "A little word of"
+	line "tip, jochie!" ; "advice, kid!"
 
-	para "Electricity is"
-	line "sure powerful!"
+	para "Elektriciteit is" ; "Electricity is"
+	line "heel sterk!" ; "sure powerful!"
 
-	para "But, it's useless"
-	line "against ground-"
-	cont "type #MON!"
+	para "Maar het doet niks" ; "But, it's useless"
+	line "tegen grond-type" ; "against ground-"
+	cont "#MON!" ; "type #MON!"
 	done
 
 _VermilionGymLTSurgeThunderBadgeInfoText::
-	text "The THUNDERBADGE"
-	line "cranks up your"
-	cont "#MON's SPEED!"
+	text "De DONDERBADGE" ; "The THUNDERBADGE"
+	line "schroeft #MON-" ; "cranks up your"
+	cont "SNELHEID op!" ; "#MON's SPEED!"
 
-	para "It also lets your"
-	line "#MON FLY any-"
-	cont "time, kid!"
+	para "Het laat ook je" ; "It also lets your"
+	line "#MON ieder" ; "#MON FLY any-"
+	cont "moment VLIEGEN!" ; "time, kid!"
 
-	para "You're special,"
-	line "kid! Take this!"
+	para "Jij bent speciaal," ; "You're special,"
+	line "jochie! Pak aan!" ; "kid! Take this!"
 	done
 
 _VermilionGymLTSurgeReceivedTM24Text::
 	text "<PLAYER> ontving" ; "<PLAYER> received "
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _TM24ExplanationText::
 	text_start
 
-	para "TM24 contains"
-	line "THUNDERBOLT!"
+	para "TM24 bevat" ; "TM24 contains"
+	line "BLIKSEMSTRAAL!" ; "THUNDERBOLT!"
 
-	para "Teach it to an"
-	line "electric #MON!"
+	para "Leer het een elek-" ; "Teach it to an"
+	line "trische #MON!" ; "electric #MON!"
 	done
 
 _VermilionGymLTSurgeTM24NoRoomText::
-	text "Yo kid, make room"
-	line "in your pack!"
+	text "Yo jochie, maak" ; "Yo kid, make room"
+	line "ruimte in je tas!" ; "in your pack!"
 	done
 
 _VermilionGymLTSurgeReceivedThunderBadgeText::
-	text "Whoa!"
+	text "Wow!" ; "Whoa!"
 
-	para "You're the real"
-	line "deal, kid!"
+	para "Jij bent het echte" ; "You're the real"
+	line "werk, jochie!" ; "deal, kid!"
 
-	para "Fine then, take"
-	line "the THUNDERBADGE!"
+	para "Goed dan, hier is" ; "Fine then, take"
+	line "de DONDERBADGE!" ; "the THUNDERBADGE!"
 	prompt
 
 _VermilionGymGentlemanBattleText::
-	text "When I was in the"
-	line "Army, LT.SURGE"
-	cont "was my strict CO!"
+	text "In het leger was" ; "When I was in the"
+	line "LT. SURGE mijn" ; "Army, LT.SURGE"
+	cont "strenge officier!" ; "was my strict CO!"
 	done
 
 _VermilionGymGentlemanEndBattleText::
-	text "Stop!"
-	line "You're very good!"
+	text "Stop! Je bent heel" ; "Stop!"
+	line "goed!" ; "You're very good!"
 	prompt
 
 _VermilionGymGentlemanAfterBattleText::
-	text "The door won't"
-	line "open?"
+	text "De deur gaat niet" ; "The door won't"
+	line "open?" ; "open?"
 
-	para "LT.SURGE always"
-	line "was cautious!"
+	para "LT. SURGE was al-" ; "LT.SURGE always"
+	line "tijd voorzichtig!" ; "was cautious!"
 	done
 
 _VermilionGymSuperNerdBattleText::
-	text "I'm a lightweight,"
-	line "but I'm good with"
-	cont "electricity!"
+	text "Ik ben onervaren," ; "I'm a lightweight,"
+	line "maar goed met" ; "but I'm good with"
+	cont "elektriciteit!" ; "electricity!"
 	done
 
 _VermilionGymSuperNerdEndBattleText::
-	text "Fried!"
+	text "Doorgebrand!" ; "Fried!"
 	prompt
 
 _VermilionGymSuperNerdAfterBattleText::
-	text "OK, I'll talk!"
+	text "Oké, ik praat wel!" ; "OK, I'll talk!"
 
-	para "LT.SURGE said he"
-	line "hid door switches"
-	cont "inside something!"
+	para "LT. SURGE zei dat" ; "LT.SURGE said he"
+	line "hij deurschake-" ; "hid door switches"
+	cont "laars verstopte!" ; "inside something!"
 	done
 
 _VermilionGymSailorBattleText::
-	text "This is no place"
-	line "for kids!"
+	text "Dit is geen plek" ; "This is no place"
+	line "voor kinderen!" ; "for kids!"
 	done
 
 _VermilionGymSailorEndBattleText::
-	text "Wow!"
-	line "Surprised me!"
+	text "Wow! Je verraste" ; "Wow!"
+	line "me!" ; "Surprised me!"
 	prompt
 
 _VermilionGymSailorAfterBattleText::
-	text "LT.SURGE set up"
-	line "double locks!"
-	cont "Here's a hint!"
+	text "LT. SURGE heeft" ; "LT.SURGE set up"
+	line "dubbele sloten!" ; "double locks!"
+	cont "Hier is een tip!" ; "Here's a hint!"
 
-	para "When you open the"
-	line "1st lock, the 2nd"
-	cont "lock is right"
-	cont "next to it!"
+	para "Als je 1 slot" ; "When you open the"
+	line "opent, is de" ; "1st lock, the 2nd"
+	cont "tweede er vlak" ; "lock is right"
+	cont "naast!" ; "next to it!"
 	done
 
 _VermilionGymGymGuideChampInMakingText::
-	text "Yo! Champ in"
-	line "making!"
+	text "Yo! Kampioen in" ; "Yo! Champ in"
+	line "wording!" ; "making!"
 
-	para "LT.SURGE has a"
-	line "nickname. People"
-	cont "refer to him as"
-	cont "the Lightning"
-	cont "American!"
+	para "LT.Surge heeft een" ; "LT.SURGE has a"
+	line "bijnaam. Ze noe-" ; "nickname. People"
+	cont "men hem de Blik-" ; "refer to him as"
+	cont "sem-Amerikaan!" ; "the Lightning"
 
-	para "He's an expert on"
-	line "electric #MON!"
+	para "Hij is elektrische" ; "He's an expert on"
+	line "#MON-expert!" ; "electric #MON!"
 
-	para "Birds and water"
-	line "#MON are at"
-	cont "risk! Beware of"
-	cont "paralysis too!"
+	para "Vogels en water-" ; "Birds and water"
+	line "#MON lopen ri-" ; "#MON are at"
+	cont "sico! Pas ook op" ; "risk! Beware of"
+	cont "voor verlamming!" ; "paralysis too!"
 
-	para "LT.SURGE is very"
-	line "cautious!"
+	para "LT. SURGE is erg" ; "LT.SURGE is very"
+	line "voorzichtig!" ; "cautious!"
 
-	para "You'll have to"
-	line "break a code to"
-	cont "get to him!"
+	para "Je moet een code" ; "You'll have to"
+	line "breken om bij hem" ; "break a code to"
+	cont "te komen!" ; "get to him!"
 	done
 
 _VermilionGymGymGuideBeatLTSurgeText::
-	text "Whew! That match"
-	line "was electric!"
+	text "Wow! Die match was" ; "Whew! That match"
+	line "elektrisch!" ; "was electric!"
 	done

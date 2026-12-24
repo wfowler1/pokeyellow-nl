@@ -1,48 +1,49 @@
 _Route18CooltrainerM1BattleText::
-	text "I always check"
-	line "every grassy area"
-	cont "for new #MON."
+	text "Ik zoek altijd in" ; "I always check"
+	line "elk grasgebied" ; "every grassy area"
+	cont "naar nieuwe" ; "for new #MON."
+	cont "#MON."
 	done
 
 _Route18CooltrainerM1EndBattleText::
-	text "Tch!"
+	text "Tss!" ; "Tch!"
 	prompt
 
 _Route18CooltrainerM1AfterBattleText::
-	text "I wish I had a"
-	line "BIKE!"
+	text "Ik wou dat ik" ; "I wish I had a"
+	line "een FIETS had!" ; "BIKE!"
 	done
 
 _Route18CooltrainerM2BattleText::
-	text "Kurukkoo!"
-	line "How do you like"
-	cont "my bird call?"
+	text "Kukeleku!" ; "Kurukkoo!"
+	line "Wat vind je van" ; "How do you like"
+	cont "mijn vogelgeluid?" ; "my bird call?"
 	done
 
 _Route18CooltrainerM2EndBattleText::
-	text "I"
-	line "had to bug you!"
+	text "Ik moest je" ; "I"
+	line "lastigvallen!" ; "had to bug you!"
 	prompt
 
 _Route18CooltrainerM2AfterBattleText::
-	text "I also collect sea"
-	line "#MON on"
-	cont "weekends!"
+	text "Ik verzamel ook" ; "I also collect sea"
+	line "zee-#MON in" ; "#MON on"
+	cont "het weekend!" ; "weekends!"
 	done
 
 _Route18CooltrainerM3BattleText::
-	text "This is my turf!"
-	line "Get out of here!"
+	text "Dit is mijn plek!" ; "This is my turf!"
+	line "Ga weg hier!" ; "Get out of here!"
 	done
 
 _Route18CooltrainerM3EndBattleText::
-	text "Darn!"
+	text "Drommels!" ; "Darn!"
 	prompt
 
 _Route18CooltrainerM3AfterBattleText::
-	text "This is my fave"
-	line "#MON hunting"
-	cont "area!"
+	text "Dit is m'n favo-" ; "This is my fave"
+	line "riete #MON-" ; "#MON hunting"
+	cont "zoekgebied!" ; "area!"
 	done
 
 _Route18SignText::
@@ -52,7 +53,7 @@ _Route18SignText::
 	done
 
 _Route18CyclingRoadSignText::
-	text "CYCLING ROAD"
-	line "No pedestrians"
-	cont "permitted!"
+	text "FIETSPAD" ; "CYCLING ROAD"
+	line "Geen voetgangers" ; "No pedestrians"
+	cont "toegestaan!" ; "permitted!"
 	done

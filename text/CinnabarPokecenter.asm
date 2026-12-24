@@ -10,13 +10,14 @@ _CinnabarPokecenterCooltrainerFText::
 	done
 
 _CinnabarPokecenterGentlemanText::
-	text "Do you have any"
-	line "friends?"
+	text "Heb je wat" ; "Do you have any"
+	line "vrienden?" ; "friends?"
 
-	para "#MON you get"
-	line "in trades grow"
-	cont "very quickly."
+	para "#MON die je" ; "#MON you get"
+	line "geruild hebt," ; "in trades grow"
+	cont "groeien erg snel." ; "very quickly."
 
-	para "I think it's"
-	line "worth a try!"
+	para "Ik denk dat 't" ; "I think it's"
+	line "het proberen" ; "worth a try!"
+	cont "waard is!"
 	done

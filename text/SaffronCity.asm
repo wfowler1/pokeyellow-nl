@@ -1,152 +1,154 @@
 _SaffronCityRocket1Text::
-	text "What do you want?"
-	line "Get lost!"
+	text "Wat moet je?!" ; "What do you want?"
+	line "Ga weg!" ; "Get lost!"
 	done
 
 _SaffronCityRocket2Text::
-	text "BOSS said he'll"
-	line "take this town!"
+	text "BAAS zei dat hij" ; "BOSS said he'll"
+	line "deze stad neemt!" ; "take this town!"
 	done
 
 _SaffronCityRocket3Text::
-	text "Get out of the"
-	line "way!"
+	text "Aan de" ; "Get out of the"
+	line "kant!" ; "way!"
 	done
 
 _SaffronCityRocket4Text::
-	text "SAFFRON belongs"
-	line "to TEAM ROCKET!"
+	text "SAFFRON is van" ; "SAFFRON belongs"
+	line "TEAM ROCKET!" ; "to TEAM ROCKET!"
 	done
 
 _SaffronCityRocket5Text::
-	text "Being evil makes"
-	line "me feel so alive!"
+	text "Kwaadaardig zijn" ; "Being evil makes"
+	line "voelt zo goed!" ; "me feel so alive!"
 	done
 
 _SaffronCityRocket6Text::
-	text "Ow! Watch where"
-	line "you're walking!"
+	text "Au! Kijk uit waar" ; "Ow! Watch where"
+	line "je loopt!" ; "you're walking!"
 	done
 
 _SaffronCityRocket7Text::
-	text "With SILPH under"
-	line "control, we can"
-	cont "exploit #MON"
-	cont "around the world!"
+	text "Met SILPH onder" ; "With SILPH under"
+	line "controle kunnen" ; "control, we can"
+	cont "wereldwijd" ; "exploit #MON"
+	cont "#MON uitbuiten!" ; "around the world!"
 	done
 
 _SaffronCityScientistText::
-	text "You beat TEAM"
-	line "ROCKET all alone?"
-	cont "That's amazing!"
+	text "Je hebt TEAM ROCK-" ; "You beat TEAM"
+	line "ET alleen versla-" ; "ROCKET all alone?"
+	cont "gen? Da's geweldig!" ; "That's amazing!"
 	done
 
 _SaffronCitySilphWorkerMText::
-	text "Yeah! TEAM ROCKET"
-	line "is gone!"
-	cont "It's safe to go"
-	cont "out again!"
+	text "Yay! TEAM ROCKET" ; "Yeah! TEAM ROCKET"
+	line "is weg! Het is" ; "is gone!"
+	cont "weer veilig om" ; "It's safe to go"
+	cont "buiten te zijn!" ; "out again!"
 	done
 
 _SaffronCitySilphWorkerFText::
-	text "People should be"
-	line "flocking back to"
-	cont "SAFFRON now."
+	text "Mensen zouden nu" ; "People should be"
+	line "naar SAFFRON te-" ; "flocking back to"
+	cont "rug moeten komen!" ; "SAFFRON now."
 	done
 
 _SaffronCityGentlemanText::
-	text "I flew here on my"
-	line "PIDGEOT when I"
-	cont "read about SILPH."
+	text "Ik las over SILPH" ; "I flew here on my"
+	line "en mijn PIDGEOT" ; "PIDGEOT when I"
+	cont "bracht me meteen." ; "read about SILPH."
 
-	para "It's already over?"
-	line "I missed the"
-	cont "media action."
+	para "Het is al voorbij?" ; "It's already over?"
+	line "Ik heb de media-" ; "I missed the"
+	cont "aandacht gemist." ; "media action."
 	done
 
 _SaffronCityPidgeotText::
-	text "PIDGEOT: Bi bibii!@"
+	text "PIDGEOT: Roekoe!@" ; "PIDGEOT: Bi bibii!@"
 	text_end
 
 _SaffronCityRockerText::
-	text "I saw ROCKET"
-	line "BOSS escaping"
-	cont "SILPH's building."
+	text "Ik zag ROCKET-BAAS" ; "I saw ROCKET"
+	line "uit SILPH's gebouw" ; "BOSS escaping"
+	cont "ontnappen." ; "SILPH's building."
 	done
 
 _SaffronCityRocket8Text::
-	text "I'm a security"
-	line "guard."
+	text "Ik ben van de" ; "I'm a security"
+	line "bewaking." ; "guard."
 
-	para "Suspicious kids I"
-	line "don't allow in!"
+	para "Verdachte kinderen" ; "Suspicious kids I"
+	line "komen niet binnen!" ; "don't allow in!"
 	done
 
 _SaffronCityRocket9Text::
 	text "..." ; "..."
-	line "Snore..."
+	line "Snurk..." ; "Snore..."
 
-	para "Hah! He's taking"
-	line "a snooze!"
+	para "Ha! Hij neemt een" ; "Hah! He's taking"
+	line "tukkie!" ; "a snooze!"
 	done
 
 _SaffronCitySignText::
 	text "SAFFRON CITY" ; "SAFFRON CITY"
-	line "Shining, Golden"
-	cont "Land of Commerce"
+	line "Glanzend, Gouden" ; "Shining, Golden"
+	cont "Land van Commercie" ; "Land of Commerce"
 	done
 
 _SaffronCityFightingDojoSignText::
-	text "FIGHTING DOJO"
+	text "VECHTDOJO" ; "FIGHTING DOJO"
 	done
 
 _SaffronCityGymSignText::
 	text "SAFFRON CITY" ; "SAFFRON CITY"
-	line "#MON GYM" ; "#MON GYM"
-	cont "LEADER: SABRINA"
+	line "#MON-GYM-" ; "#MON GYM"
+	cont "LEIDER: SABRINA" ; "LEADER: SABRINA"
 
-	para "The Master of"
-	line "Psychic #MON!"
+	para "Meesteres van" ; "The Master of"
+	line "Psychische" ; "Psychic #MON!"
+	cont "#MON!"
 	done
 
 _SaffronCityTrainerTips1Text::
-	text "TRAINER TIPS" ; "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "FULL HEAL cures"
-	line "all ailments like"
-	cont "sleep and burns."
+	para "VOLGENEZER geneest" ; "FULL HEAL cures"
+	line "alle aandoeningen" ; "all ailments like"
+	cont "zoals slaap en" ; "sleep and burns."
+	cont "brandwonden."
 
-	para "It costs a bit"
-	line "more, but it's"
-	cont "more convenient."
+	para "Het kost wat meer," ; "It costs a bit"
+	line "maar is veel" ; "more, but it's"
+	cont "handiger." ; "more convenient."
 	done
 
 _SaffronCityTrainerTips2Text::
-	text "TRAINER TIPS" ; "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "New GREAT BALL"
-	line "offers improved"
-	cont "capture rates."
+	para "De nieuwe SUPERBAL" ; "New GREAT BALL"
+	line "biedt verbeterde" ; "offers improved"
+	cont "vangkansen." ; "capture rates."
 
-	para "Try it on those"
-	line "hard-to-catch"
-	cont "#MON."
+	para "Probeer het uit op" ; "Try it on those"
+	line "moeilijk te" ; "hard-to-catch"
+	cont "vangen #MON." ; "#MON."
 	done
 
 _SaffronCitySilphCoSignText::
-	text "SILPH CO."
-	line "OFFICE BUILDING"
+	text "SILPH B.V." ; "SILPH CO."
+	line "Kantoorgebouw" ; "OFFICE BUILDING"
 	done
 
 _SaffronCityMrPsychicsHouseSignText::
-	text "MR.PSYCHIC's"
-	line "HOUSE"
+	text "MR.PSYCHISCH's" ; "MR.PSYCHIC's"
+	line "Huis" ; "HOUSE"
 	done
 
 _SaffronCitySilphCoLatestProductSignText::
-	text "SILPH's latest"
+	text "SILPH's nieuwste" ; "SILPH's latest"
 	line "product!" ; "product!"
 
-	para "Release to be"
-	line "determined..."
+	para "Meer details" ; "Release to be"
+	line "volgen..." ; "determined..."
 	done

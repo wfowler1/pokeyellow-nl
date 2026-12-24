@@ -1,45 +1,45 @@
 _PokemonTower4FChanneler1BattleText::
-	text "GHOST! No!"
+	text "Oh nee! Een GEEST!" ; "GHOST! No!"
 	line "Kwaaah!" ; "Kwaaah!"
 	done
 
 _PokemonTower4FChanneler1EndBattleText::
-	text "Where"
-	line "is the GHOST?"
+	text "Waar is die GEEST" ; "Where"
+	line "toch gebleven?" ; "is the GHOST?"
 	prompt
 
 _PokemonTower4FChanneler1AfterBattleText::
-	text "I must have been"
-	line "dreaming..."
+	text "Ik moet het vast" ; "I must have been"
+	line "gedroomd hebben..." ; "dreaming..."
 	done
 
 _PokemonTower4FChanneler2BattleText::
-	text "Be cursed with"
-	line "me! Kwaaah!"
+	text "Wees vervloekt met" ; "Be cursed with"
+	line "mij! Kwaaah!" ; "me! Kwaaah!"
 	done
 
 _PokemonTower4FChanneler2EndBattleText::
-	text "What!"
+	text "Warempel!" ; "What!"
 	prompt
 
 _PokemonTower4FChanneler2AfterBattleText::
-	text "We can't crack"
-	line "the identity of"
-	cont "the GHOSTs."
+	text "De identiteit van" ; "We can't crack"
+	line "GEESTEN is lastig" ; "the identity of"
+	cont "te achterhalen." ; "the GHOSTs."
 	done
 
 _PokemonTower4FChanneler3BattleText::
 	text "Huhuhu..." ; "Huhuhu..."
-	line "Beat me not!"
+	line "Je pakt me niet!" ; "Beat me not!"
 	done
 
 _PokemonTower4FChanneler3EndBattleText::
 	text "Huh?" ; "Huh?"
-	line "Who? What?"
+	line "Wie? Wat? Waar?" ; "Who? What?"
 	prompt
 
 _PokemonTower4FChanneler3AfterBattleText::
-	text "May the departed"
-	line "souls of #MON"
-	cont "rest in peace..."
+	text "Laat de zielen van" ; "May the departed"
+	line "overleden #MON" ; "souls of #MON"
+	cont "in vrede rusten..." ; "rest in peace..."
 	done

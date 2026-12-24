@@ -1,19 +1,19 @@
 _CeruleanMartCooltrainerMText::
-	text "Use REPEL to keep"
-	line "bugs and weak"
-	cont "#MON away."
+	text "Gebruik VERDRIJVER" ; "Use REPEL to keep"
+	line "om zwakke #MON" ; "bugs and weak"
+	cont "weg te houden." ; "#MON away."
 
-	para "Put your strongest"
-	line "#MON at the"
-	cont "top of the list"
-	cont "for best results!"
+	para "Zet je sterkste" ; "Put your strongest"
+	line "#MON vooraan" ; "#MON at the"
+	cont "je team voor het" ; "top of the list"
+	cont "beste resultaat!" ; "for best results!"
 	done
 
 _CeruleanMartCooltrainerFText::
-	text "Have you seen any"
-	line "RARE CANDY?"
+	text "Heb je wat UNIEK" ; "Have you seen any"
+	line "SNOEP gezien?" ; "RARE CANDY?"
 
-	para "It's supposed to"
-	line "make #MON go"
-	cont "up one level!"
+	para "Je #MON zou er" ; "It's supposed to"
+	line "een level van" ; "make #MON go"
+	cont "moeten stijgen!" ; "up one level!"
 	done

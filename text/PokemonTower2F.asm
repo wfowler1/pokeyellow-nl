@@ -53,7 +53,7 @@ _PokemonTower2FChannelerText::
 	cont "GEESTen niet" ; "wayward GHOSTs!"
 	cont "identificeren!"
 
-	para "Een SILPHLENS" ; "A SILPH SCOPE"
+	para "Een SILPHKIJKER" ; "A SILPH SCOPE"
 	line "kan ze misschien" ; "might be able to"
 	cont "ontmaskeren." ; "unmask them."
 	done

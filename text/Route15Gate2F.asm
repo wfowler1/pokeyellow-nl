@@ -1,24 +1,24 @@
 _Route15Gate2FOaksAideExpAllText::
-	text "EXP.ALL gives"
-	line "EXP points to all"
-	cont "the #MON with"
-	cont "you, even if they"
-	cont "don't fight."
+	text "EP-DELER geeft" ; "EXP.ALL gives"
+	line "ERV-punten aan" ; "EXP points to all"
+	cont "alle #MON," ; "the #MON with"
+	cont "zelfs als ze niet" ; "you, even if they"
+	cont "vechten." ; "don't fight."
 
-	para "It does, however,"
-	line "reduce the amount"
-	cont "of EXP for each"
-	cont "#MON."
+	para "De hoeveelheid ERV" ; "It does, however,"
+	line "neemt echter wel" ; "reduce the amount"
+	cont "af voor iedere" ; "of EXP for each"
+	cont "#MON." ; "#MON."
 
-	para "If you don't need"
-	line "it, you should "
-	cont "store it via PC."
+	para "Als je niet nodig" ; "If you don't need"
+	line "hebt, bewaar het" ; "it, you should "
+	cont "dan in je PC." ; "store it via PC."
 	done
 
 _Route15Gate2FBinocularsText::
-	text "Looked into the"
-	line "binoculars."
+	text "Keek door de" ; "Looked into the"
+	line "verrekijker." ; "binoculars."
 
-	para "It looks like a"
-	line "small island!"
+	para "Het lijkt op een" ; "It looks like a"
+	line "klein eiland!" ; "small island!"
 	done

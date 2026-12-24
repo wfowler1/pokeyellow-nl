@@ -1,18 +1,18 @@
 _CopycatsHouse1FMiddleAgedWomanText::
-	text "My daughter is so"
-	line "self-centered."
-	cont "She only has a"
-	cont "few friends."
+	text "Mijn dochter heeft" ; "My daughter is so"
+	line "weinig vriendjes." ; "self-centered."
+	cont "Ach, ze is ten-" ; "She only has a"
+	cont "minste gelukkig." ; "few friends."
 	done
 
 _CopycatsHouse1FMiddleAgedManText::
-	text "My daughter likes"
-	line "to mimic people."
+	text "Mijn dochter aapt" ; "My daughter likes"
+	line "graag anderen na." ; "to mimic people."
 
-	para "Her mimicry has"
-	line "earned her the"
-	cont "nickname COPYCAT"
-	cont "around here!"
+	para "Ze vindt het zo" ; "Her mimicry has"
+	line "leuk dat ze ook" ; "earned her the"
+	cont "wel de NA-APER" ; "nickname COPYCAT"
+	cont "wordt genoemd!" ; "around here!"
 	done
 
 _CopycatsHouse1FChanseyText::

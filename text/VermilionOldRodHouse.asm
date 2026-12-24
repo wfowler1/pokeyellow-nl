@@ -1,23 +1,23 @@
 _VermilionOldRodHouseFishingGuruDoYouLikeToFishText::
-	text "I'm the FISHING"
-	line "GURU!"
+	text "Ik ben de" ; "I'm the FISHING"
+	line "VISGOEROE!" ; "GURU!"
 
-	para "I simply Looove"
-	line "fishing!"
+	para "Ik ben echt" ; "I simply Looove"
+	line "doool op vissen!" ; "fishing!"
 
-	para "Do you like to"
-	line "fish?"
+	para "Houd jij ook van" ; "Do you like to"
+	line "vissen?" ; "fish?"
 	done
 
 _VermilionOldRodHouseFishingGuruTakeThisText::
-	text "Grand! I like"
-	line "your style!"
+	text "Geweldig! Precies" ; "Grand! I like"
+	line "mijn stijl!" ; "your style!"
 
-	para "Take this and"
-	line "fish, young one!"
+	para "Neem dit mee en ga" ; "Take this and"
+	line "vissen, jonkie!" ; "fish, young one!"
 
-	para "<PLAYER> received"
-	line "an @"
+	para "<PLAYER> ontving" ; "<PLAYER> received"
+	line "een @" ; "an @"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
 	text "!@"
 	text_end
@@ -25,13 +25,13 @@ _VermilionOldRodHouseFishingGuruTakeThisText::
 _VermilionOldRodHouseFishingGuruFishingIsAWayOfLifeText::
 	text_start
 
-	para "Fishing is a way"
-	line "of life!"
+	para "Vissen is een" ; "Fishing is a way"
+	line "levensstijl!" ; "of life!"
 
-	para "From the seas to"
-	line "rivers, go out"
-	cont "and land the big"
-	cont "one, young one!"
+	para "Van de zee tot de" ; "From the seas to"
+	line "rivieren, ga op" ; "rivers, go out"
+	cont "pad om een grote" ; "and land the big"
+	cont "te vangen, joch!" ; "one, young one!"
 	done
 
 _VermilionOldRodHouseFishingGuruThatsSoDisappointingText::

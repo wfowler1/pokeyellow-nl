@@ -43,10 +43,10 @@ _VictoryRoad3FCooltrainerM2EndBattleText::
 	prompt
 
 _VictoryRoad3FCooltrainerM2AfterBattleText::
-	text "All trainers here"
-	line "are headed to the"
-	cont "#MON LEAGUE!"
-	cont "Be careful!"
+	text "Alle trainers hier" ; "All trainers here"
+	line "willen naar het" ; "are headed to the"
+	cont "#MON KAMPIOEN-" ; "#MON LEAGUE!"
+	cont "SCHAP! Kijk uit!" ; "Be careful!"
 	done
 
 _VictoryRoad3FCooltrainerF2BattleText::

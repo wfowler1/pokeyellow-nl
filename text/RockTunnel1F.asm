@@ -1,111 +1,112 @@
 _RockTunnel1FHiker1BattleText::
-	text "This tunnel goes"
-	line "a long way, kid!"
+	text "Deze tunnel gaat" ; "This tunnel goes"
+	line "ver, makker!" ; "a long way, kid!"
 	done
 
 _RockTunnel1FHiker1EndBattleText::
-	text "Doh!"
-	line "You win!"
+	text "Poeh!" ; "Doh!"
+	line "Jij wint!" ; "You win!"
 	prompt
 
 _RockTunnel1FHiker1AfterBattleText::
-	text "Watch for ONIX!"
-	line "It can put the"
-	cont "squeeze on you!"
+	text "Kijk uit voor" ; "Watch for ONIX!"
+	line "ONIX! Anders wur-" ; "It can put the"
+	cont "gen ze je!" ; "squeeze on you!"
 	done
 
 _RockTunnel1FHiker2BattleText::
-	text "Hmm. Maybe I'm"
-	line "lost in here..."
+	text "Hmm. Misschien ben" ; "Hmm. Maybe I'm"
+	line "ik verdwaald..." ; "lost in here..."
 	done
 
 _RockTunnel1FHiker2EndBattleText::
-	text "Ease up!"
-	line "What am I doing?"
-	cont "Which way is out?"
+	text "Kalm aan!" ; "Ease up!"
+	line "Wat doe ik? Waar" ; "What am I doing?"
+	cont "is de uitgang?" ; "Which way is out?"
 	prompt
 
 _RockTunnel1FHiker2AfterBattleText::
-	text "That sleeping"
-	line "#MON on ROUTE"
-	cont "12 forced me to"
-	cont "take this detour."
+	text "Door die slapende" ; "That sleeping"
+	line "#MON op ROUTE" ; "#MON on ROUTE"
+	cont "12 moest ik deze" ; "12 forced me to"
+	cont "omweg nemen!" ; "take this detour."
 	done
 
 _RockTunnel1FHiker3BattleText::
-	text "Outsiders like"
-	line "you need to show"
-	cont "me some respect!"
+	text "Buitenstaanders" ; "Outsiders like"
+	line "zoals jij moeten" ; "you need to show"
+	cont "mij respect tonen!" ; "me some respect!"
 	done
 
 _RockTunnel1FHiker3EndBattleText::
-	text "I give!"
+	text "Ik geef op!" ; "I give!"
 	prompt
 
 _RockTunnel1FHiker3AfterBattleText::
-	text "You're talented"
-	line "enough to hike!"
+	text "Met jouw talent" ; "You're talented"
+	line "kun je hiken!" ; "enough to hike!"
 	done
 
 _RockTunnel1FSuperNerdBattleText::
-	text "#MON fight!"
-	line "Ready, go!"
+	text "#MON-gevecht!" ; "#MON fight!"
+	line "Klaar, af!" ; "Ready, go!"
 	done
 
 _RockTunnel1FSuperNerdEndBattleText::
-	text "Game"
-	line "over!"
+	text "Het is" ; "Game"
+	line "voorbij!" ; "over!"
 	prompt
 
 _RockTunnel1FSuperNerdAfterBattleText::
-	text "Oh well, I'll get"
-	line "a ZUBAT as I go!"
+	text "Ach ja, ik vang" ; "Oh well, I'll get"
+	line "nog een ZUBAT" ; "a ZUBAT as I go!"
+	cont "terwijl ik ga!"
 	done
 
 _RockTunnel1FCooltrainerF1BattleText::
-	text "Eek! Don't try"
-	line "anything funny in"
-	cont "the dark!"
+	text "Iek! Je liet me" ; "Eek! Don't try"
+	line "schrikken in het" ; "anything funny in"
+	cont "donker!" ; "the dark!"
 	done
 
 _RockTunnel1FCooltrainerF1EndBattleText::
-	text "It"
-	line "was too dark!"
+	text "Het was" ; "It"
+	line "te donker!" ; "was too dark!"
 	prompt
 
 _RockTunnel1FCooltrainerF1AfterBattleText::
-	text "I saw a MACHOP"
-	line "in this tunnel!"
+	text "Ik zag een MACHOP" ; "I saw a MACHOP"
+	line "in deze tunnel!" ; "in this tunnel!"
 	done
 
 _RockTunnel1FCooltrainerF2BattleText::
-	text "I came this far"
-	line "for #MON!"
+	text "Ik ben hier geko-" ; "I came this far"
+	line "men voor #MON!" ; "for #MON!"
 	done
 
 _RockTunnel1FCooltrainerF2EndBattleText::
-	text "I'm"
-	line "out of #MON!"
+	text "Ik ben door mijn" ; "I'm"
+	line "#MON heen!" ; "out of #MON!"
 	prompt
 
 _RockTunnel1FCooltrainerF2AfterBattleText::
-	text "You looked cute"
-	line "and harmless!"
+	text "Je leek ongevaar-" ; "You looked cute"
+	line "lijk en schattig!" ; "and harmless!"
 	done
 
 _RockTunnel1FCooltrainerF3BattleText::
-	text "You have #MON!"
-	line "Let's start!"
+	text "Jij hebt #MON!" ; "You have #MON!"
+	line "Laten we beginnen!" ; "Let's start!"
 	done
 
 _RockTunnel1FCooltrainerF3EndBattleText::
-	text "You"
-	line "play hard!"
+	text "Jij speelt het" ; "You"
+	line "hard!" ; "play hard!"
 	prompt
 
 _RockTunnel1FCooltrainerF3AfterBattleText::
-	text "Whew! I'm all"
-	line "sweaty now!"
+	text "Pfiew! Nu ben ik" ; "Whew! I'm all"
+	line "helemaal bezweet!" ; "sweaty now!"
 	done
 
 _RockTunnel1FSignText::

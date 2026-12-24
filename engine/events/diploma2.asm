@@ -52,17 +52,17 @@ DiplomaText:
 	db CIRCLE_TILE_ID, "Diploma", CIRCLE_TILE_ID, "@"
 
 DiplomaPlayer:
-	db "Player@"
+	db "Speler@" ; "Player@"
 
 DiplomaCongrats:
-	db   "Congrats! This"
-	next "diploma certifies"
-	next "that you have"
-	next "completed your"
-	next "#DEX.@"
+	db   "Goed werk! Dit" ; "Congrats! This"
+	next "diploma bewijst" ; "diploma certifies"
+	next "dat jij de" ; "that you have"
+	next "#DEX hebt" ; "completed your"
+	next "voltooid.@" ; "#DEX.@"
 
 DiplomaGameFreak:
-	db "GAME FREAK@"
+	db "GAME FREAK@" ; "GAME FREAK@"
 
 DisplayDiplomaBottom:
 	call ClearScreen
@@ -120,7 +120,7 @@ DiplomaMewTiles:
 INCBIN "gfx/diploma/diploma_mew.tilemap"
 
 DiplomaPlayTime:
-	db "PLAY TIME@"
+	db "SPEELTIJD@" ; "PLAY TIME@"
 
 DiplomaDrawHorizontalBorder:
 	ld c, SCREEN_WIDTH / 2

@@ -847,15 +847,15 @@ endr
 	db   "KENSHIROU@" ; "けんしろう@" ; "KENSHIROU@"
 
 .FightTestText:
-	db   "FIGHT TEST@" ; "テスト ファイト@" ; "FIGHT TEST@"
+	db   "VECHTTEST@" ; "テスト ファイト@" ; "FIGHT TEST@"
 
 .NumNameLevelText:
 	db   "№．  NAME  LEVEL@" ; "№．  なまえ    レべル@" ; "№．  NAME  LEVEL@"
 
 .LayoutText:
-	db   "１．▶０００ ーーーーー  ０００"
+	db   "１．▶０００ ーーーーー  ０００" ; "１．▶０００ ーーーーー  ０００"
 for x, 2, PARTY_LENGTH + 1
-	next "{d:x}．　０００　ーーーーー　　０００"
+	next "{d:x}．　０００　ーーーーー　　０００" ; "{d:x}．　０００　ーーーーー　　０００"
 endr
 	db	"@"
 
@@ -863,19 +863,19 @@ endr
 	db   "     @"
 
 .5DashesText:
-	db   "ーーーーー@"
+	db   "ーーーーー@" ; "ーーーーー@"
 
 .WildPokemonText :
-	db   "WILD #MON@" ; "ワイルドモンスター@" ; "WILD #MON@"
+	db   "WILDE #MON@" ; "ワイルドモンスター@" ; "WILD #MON@"
 
 .TrainerText:
 	db   "TRAINER      @" ; "ディーラー    @" ; "TRAINER      @"
 
 .EnemyNumNameLevelText:
-	db   "№．  NAME     LABEL" ; "№．  なまえ        レべル" ; "№．  NAME     LABEL"
+	db   "№．  NAAM     LABEL" ; "№．  なまえ        レべル" ; "№．  NAME     LABEL"
 	next ""
 .EnemyLayoutText:
-	db   "０００ ーーーーーーーーーー ０００@"
+	db   "０００ ーーーーーーーーーー ０００@" ; "０００ ーーーーーーーーーー ０００@"
 
 .10SpacesText:
 	db   "          @"

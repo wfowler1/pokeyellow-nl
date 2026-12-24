@@ -1,10 +1,10 @@
 TeachingHMsText::
-	text "Once a #MON"
-	line "learns an HM, the"
-	cont "technique can't"
-	cont "be replaced."
+	text "Een geleerde VM" ; "Once a #MON"
+	line "kan niet met een" ; "learns an HM, the"
+	cont "aanval worden" ; "technique can't"
+	cont "vervangen." ; "be replaced."
 
-	para "Better think care-"
-	line "fully before you"
-	cont "teach HM moves."
+	para "Denk daarom goed" ; "Better think care-"
+	line "na voor je een VM" ; "fully before you"
+	cont "leert." ; "teach HM moves."
 	done

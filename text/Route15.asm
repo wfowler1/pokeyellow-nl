@@ -1,172 +1,172 @@
 _Route15CooltrainerF1BattleText::
-	text "Let me try out the"
-	line "#MON I just"
-	cont "got in a trade!"
+	text "Laat me de #MON" ; "Let me try out the"
+	line "proberen die ik" ; "#MON I just"
+	cont "net geruild heb!" ; "got in a trade!"
 	done
 
 _Route15CooltrainerF1EndBattleText::
-	text "Not"
-	line "good enough!"
+	text "Niet goed" ; "Not"
+	line "genoeg!" ; "good enough!"
 	prompt
 
 _Route15CooltrainerF1AfterBattleText::
-	text "You can't change"
-	line "the nickname of"
-	cont "any #MON you"
-	cont "get in a trade."
+	text "Je kan de bijnaam" ; "You can't change"
+	line "van een geruilde" ; "the nickname of"
+	cont "#MON niet ver-" ; "any #MON you"
+	cont "anderen." ; "get in a trade."
 
-	para "Only the Original"
-	line "Trainer can."
+	para "Dat kan alleen de" ; "Only the Original"
+	line "Originele Trainer." ; "Trainer can."
 	done
 
 _Route15CooltrainerF2BattleText::
-	text "You look gentle,"
-	line "so I think I can"
-	cont "beat you!"
+	text "Je lijkt aardig," ; "You look gentle,"
+	line "dus ik denk dat" ; "so I think I can"
+	cont "ik je aankan!" ; "beat you!"
 	done
 
 _Route15CooltrainerF2EndBattleText::
-	text "No,"
-	line "wrong!"
+	text "Nee," ; "No,"
+	line "fout!" ; "wrong!"
 	prompt
 
 _Route15CooltrainerF2AfterBattleText::
-	text "I'm afraid of"
-	line "BIKERs, they look"
-	cont "so ugly and mean!"
+	text "Ik ben bang voor" ; "I'm afraid of"
+	line "BIKERs, ze kijken" ; "BIKERs, they look"
+	cont "zo eng en gemeen!" ; "so ugly and mean!"
 	done
 
 _Route15CooltrainerM1BattleText::
-	text "When I whistle, I"
-	line "can summon bird"
-	cont "#MON!"
+	text "Als ik fluit, kan" ; "When I whistle, I"
+	line "ik vogel-#MON" ; "can summon bird"
+	cont "roepen!" ; "#MON!"
 	done
 
 _Route15CooltrainerM1EndBattleText::
-	text "Ow!"
-	line "That's tragic!"
+	text "Auw!" ; "Ow!"
+	line "Dat is tragisch!" ; "That's tragic!"
 	prompt
 
 _Route15CooltrainerM1AfterBattleText::
-	text "Maybe I'm not cut"
-	line "out for battles."
+	text "Misschien ben ik" ; "Maybe I'm not cut"
+	line "geen vechter." ; "out for battles."
 	done
 
 _Route15CooltrainerM2BattleText::
-	text "Hmm? My birds are"
-	line "shivering! You're"
-	cont "good, aren't you?"
+	text "Hmm? Mijn vogels" ; "Hmm? My birds are"
+	line "bibberen! Je bent" ; "shivering! You're"
+	cont "goed, of niet?" ; "good, aren't you?"
 	done
 
 _Route15CooltrainerM2EndBattleText::
-	text "Just"
-	line "as I thought!"
+	text "Precies als" ; "Just"
+	line "ik dacht!" ; "as I thought!"
 	prompt
 
 _Route15CooltrainerM2AfterBattleText::
-	text "Did you know moves"
-	line "like EARTHQUAKE"
-	cont "don't have any"
-	cont "effect on birds?"
+	text "Aanvallen zoals" ; "Did you know moves"
+	line "AARDBEVING hebben" ; "like EARTHQUAKE"
+	cont "geen effect op" ; "don't have any"
+	cont "vogels, weet je?" ; "effect on birds?"
 	done
 
 _Route15Beauty1BattleText::
-	text "Oh, you're a"
-	line "little cutie!"
+	text "Oh, wat ben jij" ; "Oh, you're a"
+	line "een schatje!" ; "little cutie!"
 	done
 
 _Route15Beauty1EndBattleText::
-	text "You looked"
-	line "so cute too!"
+	text "Je zag er zo" ; "You looked"
+	line "schattig uit!" ; "so cute too!"
 	prompt
 
 _Route15Beauty1AfterBattleText::
-	text "I forgive you!"
-	line "I can take it!"
+	text "Ik vergeef je!" ; "I forgive you!"
+	line "Ik kan het aan!" ; "I can take it!"
 	done
 
 _Route15Beauty2BattleText::
-	text "I raise #MON"
-	line "because I live"
-	cont "alone!"
+	text "Ik train #MON" ; "I raise #MON"
+	line "omdat ik alleen" ; "because I live"
+	cont "woon!" ; "alone!"
 	done
 
 _Route15Beauty2EndBattleText::
-	text "I didn't"
-	line "ask for this!"
+	text "Ik vroeg hier" ; "I didn't"
+	line "niet om!" ; "ask for this!"
 	prompt
 
 _Route15Beauty2AfterBattleText::
-	text "I just like going"
-	line "home to be with"
-	cont "my #MON!"
+	text "Ik wil naar huis" ; "I just like going"
+	line "om bij mijn #-" ; "home to be with"
+	cont "MON te zijn!" ; "my #MON!"
 	done
 
 _Route15Biker1BattleText::
-	text "Hey kid! C'mon!"
-	line "I just got these!"
+	text "He jochie! Kom! Ik" ; "Hey kid! C'mon!"
+	line "heb deze net!" ; "I just got these!"
 	done
 
 _Route15Biker1EndBattleText::
-	text "Why"
-	line "not?"
+	text "Waarom" ; "Why"
+	line "niet?" ; "not?"
 	prompt
 
 _Route15Biker1AfterBattleText::
-	text "You only live"
-	line "once, so I live"
-	cont "as an outlaw!"
-	cont "TEAM ROCKET RULES!"
+	text "Je leeft maar één" ; "You only live"
+	line "keer, dus ik leef" ; "once, so I live"
+	cont "buiten de wet!" ; "as an outlaw!"
+	cont "ROCKET DE BESTE!" ; "TEAM ROCKET RULES!"
 	done
 
 _Route15Biker2BattleText::
-	text "Fork over all your"
-	line "cash when you"
-	cont "lose to me, kid!"
+	text "Komt hier met die" ; "Fork over all your"
+	line "poen als je ver-" ; "cash when you"
+	cont "liest, jochie!" ; "lose to me, kid!"
 	done
 
 _Route15Biker2EndBattleText::
-	text "That"
-	line "can't be true!"
+	text "Dat kan niet" ; "That"
+	line "waar zijn!" ; "can't be true!"
 	prompt
 
 _Route15Biker2AfterBattleText::
-	text "I was just joking"
-	line "about the money!"
+	text "Dat van de poen" ; "I was just joking"
+	line "was een geintje!" ; "about the money!"
 	done
 
 _Route15CooltrainerF3BattleText::
-	text "What's cool?"
-	line "Trading #MON!"
+	text "Wat is cool?" ; "What's cool?"
+	line "#MON ruilen!" ; "Trading #MON!"
 	done
 
 _Route15CooltrainerF3EndBattleText::
-	text "I"
-	line "said trade!"
+	text "Ik zei" ; "I"
+	line "ruilen!" ; "said trade!"
 	prompt
 
 _Route15CooltrainerF3AfterBattleText::
-	text "I trade #MON"
-	line "with my friends!"
+	text "Ik ruil #MON" ; "I trade #MON"
+	line "met mijn vrienden!" ; "with my friends!"
 	done
 
 _Route15CooltrainerF4BattleText::
-	text "Want to play with"
-	line "my #MON?"
+	text "Wil je met mijn" ; "Want to play with"
+	line "#MON spelen?" ; "my #MON?"
 	done
 
 _Route15CooltrainerF4EndBattleText::
-	text "I was"
-	line "too impatient!"
+	text "Ik was te" ; "I was"
+	line "ongeduldig!" ; "too impatient!"
 	prompt
 
 _Route15CooltrainerF4AfterBattleText::
-	text "I'll go train with"
-	line "weaker people.@"
+	text "Ik ga met zwakkere" ; "I'll go train with"
+	line "mensen trainen.@" ; "weaker people.@"
 	text_end
 
 _Route15SignText::
-	text "ROUTE 15"
-	line "West to FUCHSIA"
-	cont "CITY"
+	text "ROUTE 15" ; "ROUTE 15"
+	line "West naar FUCHSIA" ; "West to FUCHSIA"
+	cont "CITY" ; "CITY"
 	done

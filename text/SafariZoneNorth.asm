@@ -3,10 +3,10 @@ _SafariZoneNorthRestHouseSignText::
 	done
 
 _SafariZoneNorthTrainerTips1Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "The SECRET HOUSE"
-	line "is still ahead!"
+	para "Het GEHEIME HUIS" ; "The SECRET HOUSE"
+	line "moet nog komen!" ; "is still ahead!"
 	done
 
 _SafariZoneNorthSignText::
@@ -14,7 +14,7 @@ _SafariZoneNorthSignText::
 	done
 
 _SafariZoneNorthTrainerTips2Text::
-	text "TRAINER TIPS" ; "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
 	para "#MON verstoppen" ; "#MON hide in"
 	line "zich in hoog" ; "tall grass!"
@@ -26,9 +26,9 @@ _SafariZoneNorthTrainerTips2Text::
 	done
 
 _SafariZoneNorthTrainerTips3Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "Win a free HM for"
-	line "finding the"
-	cont "SECRET HOUSE!"
+	para "Win een gratis VM" ; "Win a free HM for"
+	line "als je het GE-" ; "finding the"
+	cont "HEIME HUIS vindt!" ; "SECRET HOUSE!"
 	done

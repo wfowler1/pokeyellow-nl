@@ -18,6 +18,7 @@ _VermilionPidgeyHouseLetterText::
 	para "Ik hoorde dat" ; "I heard SAFFRON"
 	line "SAFFRON problemen" ; "has problems with"
 	cont "heeft met" ; "TEAM ROCKET."
+	cont "TEAM ROCKET."
 
 	para "VERMILION lijkt" ; "VERMILION appears"
 	line "veilig te zijn." ; "to be safe."

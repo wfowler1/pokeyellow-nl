@@ -1,67 +1,68 @@
 _RocketHideoutJessieJamesText1::
-	text "Not another step,"
-	line "brat!@"
+	text "Geen stap meer," ; "Not another step,"
+	line "ettertje!@" ; "brat!@"
 	text_end
 
 _RocketHideoutJessieJamesText2::
-	text "How dare you"
-	line "humiliate us at"
-	cont "MT.MOON!"
+	text "Hoe durf je ons" ; "How dare you"
+	line "te vernederen in" ; "humiliate us at"
+	cont "de MAANBERG!" ; "MT.MOON!"
 
-	para "It's payback time,"
-	line "you brat!"
+	para "Het is tijd voor" ; "It's payback time,"
+	line "wraak, ettertje!" ; "you brat!"
 	done
 
 _RocketHideoutJessieJamesText3::
-	text "Such"
-	line "a dreadful twerp!"
+	text "Zo'n vreselijke" ; "Such"
+	line "sukkel!" ; "a dreadful twerp!"
 	prompt
 
 _RocketHideoutJessieJamesText4::
-	text "Looks like TEAM"
-	line "ROCKET's blasting"
-	cont "off again!@"
+	text "TEAM ROCKET houdt" ; "Looks like TEAM"
+	line "het weer voor" ; "ROCKET's blasting"
+	cont "gezien!@" ; "off again!@"
 	text_end
 
 _RocketHideoutB4FGiovanniImpressedYouGotHereText::
-	text "So! I must say, I"
-	line "am impressed you"
-	cont "got here!"
+	text "Zo! Ik moet toe-" ; "So! I must say, I"
+	line "geven, ik ben" ; "am impressed you"
+	cont "onder de indruk!" ; "got here!"
 	done
 
 _RocketHideoutB4FGiovanniWhatCannotBeText::
-	text "WHAT!"
-	line "This cannot be!"
+	text "WAT!" ; "WHAT!"
+	line "Dit kan niet!" ; "This cannot be!"
 	prompt
 
 _RocketHideoutB4FGiovanniHopeWeMeetAgainText::
-	text "I see that you"
-	line "raise #MON"
-	cont "with utmost care."
+	text "Ik zie dat je" ; "I see that you"
+	line "#MON met zorg" ; "raise #MON"
+	cont "opvoedt." ; "with utmost care."
 
-	para "A child like you"
-	line "would never"
-	cont "understand what I"
-	cont "hope to achieve."
+	para "Een kind als jij" ; "A child like you"
+	line "zal nooit be-" ; "would never"
+	cont "grijpen wat ik" ; "understand what I"
+	cont "hoop te bereiken." ; "hope to achieve."
 
-	para "I shall step"
-	line "aside this time!"
+	para "Ik zal voor deze" ; "I shall step"
+	line "keer opzij gaan!" ; "aside this time!"
 
-	para "I hope we meet"
-	line "again..."
+	para "Ik hoop dat we" ; "I hope we meet"
+	line "elkaar weer" ; "again..."
 	done
 
 _RocketHideoutB4FRocketBattleText::
-	text "The elevator"
-	line "doesn't work? Who"
-	cont "has the LIFT KEY?"
+	text "De lift werkt" ; "The elevator"
+	line "niet? Wie heeft" ; "doesn't work? Who"
+	cont "de LIFTSLEUTEL?" ; "has the LIFT KEY?"
 	done
 
 _RocketHideoutB4FRocketEndBattleText::
-	text "No!"
+	text "Nee!" ; "No!"
 	prompt
 
 _RocketHideoutB4FRocketAfterBattleText::
-	text "Oh no! I dropped"
-	line "the LIFT KEY!"
+	text "Oh nee! Ik liet" ; "Oh no! I dropped"
+	line "de LIFTSLEUTEL" ; "the LIFT KEY!"
+	cont "vallen!"
 	done

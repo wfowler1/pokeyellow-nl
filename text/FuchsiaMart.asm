@@ -1,14 +1,14 @@
 _FuchsiaMartMiddleAgedManText::
-	text "Do you have a"
-	line "SAFARI ZONE flag?"
+	text "Heb je een" ; "Do you have a"
+	line "SAFARIZONE-vlag?" ; "SAFARI ZONE flag?"
 
-	para "What about cards"
-	line "or calendars?"
+	para "En kaarten of" ; "What about cards"
+	line "kalenders?" ; "or calendars?"
 	done
 
 _FuchsiaMartCooltrainerFText::
-	text "Did you try X"
-	line "SPEED? It speeds"
-	cont "up a #MON in"
-	cont "battle!"
+	text "Heb je X-SNELHEID" ; "Did you try X"
+	line "geprobeerd? In" ; "SPEED? It speeds"
+	cont "gevecht versnelt" ; "up a #MON in"
+	cont "het #MON!" ; "battle!"
 	done

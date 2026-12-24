@@ -1,128 +1,128 @@
 _CableClubNPCPleaseWaitText::
-	text "Please wait.@"
+	text "Even geduld.@" ; "Please wait.@"
 	text_end
 
 _CableClubNPCLinkClosedBecauseOfInactivityText::
 	vc_patch Change_link_closed_inactivity_message
 IF DEF(_YELLOW_VC)
-	text "Please come again!"
+	text "Kom nog eens!" ; "Please come again!"
 	done
 	text_start
-	db   "osed because of"
-	cont "inactivity."
+	db   "Gesloten wegens" ; "osed because of"
+	cont "inactiviteit." ; "inactivity."
 ELSE
-	text "The link has been"
-	line "closed because of"
-	cont "inactivity."
+	text "Link is gesloten" ; "The link has been"
+	line "wegens " ; "closed because of"
+	cont "inactiviteit." ; "inactivity."
 ENDC
 	vc_patch_end
 
-	para "Please contact"
-	line "your friend and"
-	cont "come again!"
+	para "Neem contact met" ; "Please contact"
+	line "je vriend en kom" ; "your friend and"
+	cont "nog eens!" ; "come again!"
 	done
 
 _CableClubNPCPleaseComeAgainText::
-	text "Please come again!"
+	text "Kom snel weer!" ; "Please come again!"
 	done
 
 _CableClubNPCMakingPreparationsText::
-	text "We're making"
-	line "preparations."
-	cont "Please wait."
+	text "We zijn aan het" ; "We're making"
+	line "voorbereiden." ; "preparations."
+	cont "Even geduld." ; "Please wait."
 	done
 
 _FlashLightsAreaText::
-	text "A blinding FLASH"
-	line "lights the area!"
+	text "Een FLITS verlicht" ; "A blinding FLASH"
+	line "het gebied!" ; "lights the area!"
 	prompt
 
 _WarpToLastPokemonCenterText::
-	text "Warp to the last"
-	line "#MON CENTER."
+	text "Warp naar laatste" ; "Warp to the last"
+	line "#MONCENTRUM." ; "#MON CENTER."
 	done
 
 _CannotUseTeleportNowText::
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text " can't"
-	line "use TELEPORT now."
+	text " kan" ; " can't"
+	line "niet TELEPORTEREN" ; "use TELEPORT now."
 	prompt
 
 _CannotFlyHereText::
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text " can't"
-	line "FLY here."
+	text " kan" ; " can't"
+	line "nu niet VLIEGEN." ; "FLY here."
 	prompt
 
 _NotHealthyEnoughText::
-	text "Not healthy"
-	line "enough."
+	text "Niet gezond" ; "Not healthy"
+	line "genoeg." ; "enough."
 	prompt
 
 _NewBadgeRequiredText::
-	text "No! A new BADGE"
-	line "is required."
+	text "Nee! Een nieuwe" ; "No! A new BADGE"
+	line "BADGE is vereist." ; "is required."
 	prompt
 
 _CannotUseItemsHereText::
-	text "You can't use items"
-	line "here."
+	text "Voorwerpen hier" ; "You can't use items"
+	line "onbruikbaar." ; "here."
 	prompt
 
 _CannotGetOffHereText::
-	text "You can't get off"
-	line "here."
+	text "Je kunt hier niet" ; "You can't get off"
+	line "afstappen." ; "here."
 	prompt
 
 _UsedStrengthText::
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text " used"
-	line "STRENGTH.@"
+	text " deed" ; " used"
+	line "KRACHT.@" ; "STRENGTH.@"
 	text_end
 
 _CanMoveBouldersText::
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text " can"
-	line "move boulders."
+	text " kan" ; " can"
+	line "keien verplaatsen" ; "move boulders."
 	prompt
 
 _CurrentTooFastText::
-	text "The current is"
-	line "much too fast!"
+	text "De stroming is" ; "The current is"
+	line "veel te snel!" ; "much too fast!"
 	prompt
 
 _CyclingIsFunText::
-	text "Cycling is fun!"
-	line "Forget SURFing!"
+	text "Fietsen is leuk!" ; "Cycling is fun!"
+	line "Vergeet SURFEN!" ; "Forget SURFing!"
 	prompt
 
 _GotMonText::
-	text "<PLAYER> got"
+	text "<PLAYER> ontving" ; "<PLAYER> got"
 	line "@"
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _SentToBoxText::
-	text "There's no more"
-	line "room for #MON!"
+	text "Geen plek meer" ; "There's no more"
+	line "voor #MON!" ; "room for #MON!"
 	cont "@"
 	text_ram wBoxMonNicks
-	text " was"
-	cont "sent to #MON"
-	cont "BOX @"
+	text " gaat" ; " was"
+	cont "naar #MON-BOX" ; "sent to #MON"
+	cont "@" ; "BOX @"
 	text_ram wStringBuffer ; MaxLength 2
-	text " on PC!"
+	text " op PC!" ; " on PC!"
 	done
 
 _BoxIsFullText::
-	text "There's no more"
-	line "room for #MON!"
+	text "Geen plek meer" ; "There's no more"
+	line "voor #MON!" ; "room for #MON!"
 
-	para "The #MON BOX"
-	line "is full and can't"
-	cont "accept any more!"
+	para "De #MON-BOX zit" ; "The #MON BOX"
+	line "vol, er past niks" ; "is full and can't"
+	cont "meer bij!" ; "accept any more!"
 
-	para "Change the BOX at"
-	line "a #MON CENTER!"
+	para "Verander BOX bij" ; "Change the BOX at"
+	line "#MONCENTRUM!" ; "a #MON CENTER!"
 	done

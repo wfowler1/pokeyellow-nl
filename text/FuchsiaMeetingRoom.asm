@@ -1,26 +1,26 @@
 _FuchsiaMeetingRoomSafariZoneWorker1::
-	text "We nicknamed the"
-	line "WARDEN SLOWPOKE."
+	text "We noemen de OP-" ; "We nicknamed the"
+	line "ZICHTER SLOWPOKE!" ; "WARDEN SLOWPOKE."
 
-	para "He and SLOWPOKE"
-	line "both look vacant!"
+	para "Ze zien er allebei" ; "He and SLOWPOKE"
+	line "wezenloos uit!" ; "both look vacant!"
 	done
 
 _FuchsiaMeetingRoomSafariZoneWorker2::
-	text "SLOWPOKE is very"
-	line "knowledgeable"
-	cont "about #MON!"
+	text "SLOWPOKE weet heel" ; "SLOWPOKE is very"
+	line "veel over" ; "knowledgeable"
+	cont "#MON!" ; "about #MON!"
 
-	para "He even has some"
-	line "fossils of rare,"
-	cont "extinct #MON!"
+	para "Hij heeft fossie-" ; "He even has some"
+	line "len van uitge-" ; "fossils of rare,"
+	cont "storven #MON!" ; "extinct #MON!"
 	done
 
 _FuchsiaMeetingRoomSafariZoneWorker3::
-	text "SLOWPOKE came in,"
-	line "but I couldn't"
-	cont "understand him."
+	text "SLOWPOKE kwam bin-" ; "SLOWPOKE came in,"
+	line "nen, maar ik be-" ; "but I couldn't"
+	cont "greep hem niet." ; "understand him."
 
-	para "I think he's got"
-	line "a speech problem!"
+	para "Hij heeft denk ik" ; "I think he's got"
+	line "een spraakgebrek!" ; "a speech problem!"
 	done

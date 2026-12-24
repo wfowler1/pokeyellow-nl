@@ -1,179 +1,179 @@
 _Route13CooltrainerM1BattleText::
-	text "My bird #MON"
-	line "want to scrap!"
+	text "Mijn vogel-#MON" ; "My bird #MON"
+	line "willen knokken!" ; "want to scrap!"
 	done
 
 _Route13CooltrainerM1EndBattleText::
-	text "My"
-	line "bird combo lost?"
+	text "Mijn vogel-combi" ; "My"
+	line "heeft verloren?" ; "bird combo lost?"
 	prompt
 
 _Route13CooltrainerM1AfterBattleText::
-	text "My #MON look"
-	line "happy even though"
-	cont "they lost."
+	text "Mijn #MON zien" ; "My #MON look"
+	line "er zelfs na een" ; "happy even though"
+	cont "verlies blij uit." ; "they lost."
 	done
 
 _Route13CooltrainerF1BattleText::
-	text "I'm told I'm good"
-	line "for a kid!"
+	text "Ze zeggen dat ik" ; "I'm told I'm good"
+	line "veel talent heb!" ; "for a kid!"
 	done
 
 _Route13CooltrainerF1EndBattleText::
-	text "Ohh!"
-	line "I lost!"
+	text "Ohh!" ; "Ohh!"
+	line "Ik heb verloren!" ; "I lost!"
 	prompt
 
 _Route13CooltrainerF1AfterBattleText::
-	text "I want to become"
-	line "a good trainer."
-	cont "I'll train hard."
+	text "Ik wil een goede" ; "I want to become"
+	line "trainer worden." ; "a good trainer."
+	cont "Ik ga hard werken." ; "I'll train hard."
 	done
 
 _Route13CooltrainerF2BattleText::
-	text "Wow! Your BADGEs"
-	line "are too cool!"
+	text "Wauw! Jouw BADGEs" ; "Wow! Your BADGEs"
+	line "zijn te cool!" ; "are too cool!"
 	done
 
 _Route13CooltrainerF2EndBattleText::
-	text "Not"
-	line "enough!"
+	text "Niet" ; "Not"
+	line "genoeg!" ; "enough!"
 	prompt
 
 _Route13CooltrainerF2AfterBattleText::
-	text "You got those"
-	line "BADGEs from GYM"
-	cont "LEADERs. I know!"
+	text "Je hebt die" ; "You got those"
+	line "BADGES van" ; "BADGEs from GYM"
+	cont "GYMLEIDERs. Ja!" ; "LEADERs. I know!"
 	done
 
 _Route13CooltrainerF3BattleText::
-	text "My cute #MON"
-	line "wish to make your"
-	cont "acquaintance."
+	text "Mijn lieve #MON" ; "My cute #MON"
+	line "willen je graag" ; "wish to make your"
+	cont "leren kennen." ; "acquaintance."
 	done
 
 _Route13CooltrainerF3EndBattleText::
-	text "Wow!"
-	line "You totally won!"
+	text "Wow! Je hebt" ; "Wow!"
+	line "me ingemaakt!" ; "You totally won!"
 	prompt
 
 _Route13CooltrainerF3AfterBattleText::
-	text "You have to make"
-	line "#MON fight to"
-	cont "toughen them up!"
+	text "Je moet #MON" ; "You have to make"
+	line "laten vechten om" ; "#MON fight to"
+	cont "ze te versterken!" ; "toughen them up!"
 	done
 
 _Route13CooltrainerF4BattleText::
-	text "I found CARBOS in"
-	line "a cave once."
+	text "Ik vond ooit CAR-" ; "I found CARBOS in"
+	line "BON in een grot." ; "a cave once."
 	done
 
 _Route13CooltrainerF4EndBattleText::
-	text "Just"
-	line "messed up!"
+	text "Ik heb het" ; "Just"
+	line "verprutst!" ; "messed up!"
 	prompt
 
 _Route13CooltrainerF4AfterBattleText::
-	text "CARBOS boosted"
-	line "the SPEED of my"
-	cont "#MON."
+	text "CARBON versterkte" ; "CARBOS boosted"
+	line "de SNELHEID van" ; "the SPEED of my"
+	cont "mijn #MON." ; "#MON."
 	done
 
 _Route13CooltrainerM2BattleText::
-	text "The wind's blowing"
-	line "my way!"
+	text "Ik heb de wind" ; "The wind's blowing"
+	line "mee!" ; "my way!"
 	done
 
 _Route13CooltrainerM2EndBattleText::
-	text "The"
-	line "wind turned!"
+	text "De wind is" ; "The"
+	line "gedraaid!" ; "wind turned!"
 	prompt
 
 _Route13CooltrainerM2AfterBattleText::
-	text "I'm beat. I guess"
-	line "I'll FLY home."
+	text "Ik ben op. Ik" ; "I'm beat. I guess"
+	line "VLIEG naar huis." ; "I'll FLY home."
 	done
 
 _Route13Beauty1BattleText::
-	text "Sure, I'll play"
-	line "with you!"
+	text "Tuurlijk, ik speel" ; "Sure, I'll play"
+	line "met je!" ; "with you!"
 	done
 
 _Route13Beauty1EndBattleText::
-	text "Oh!"
-	line "You little brute!"
+	text "Oh. Jij" ; "Oh!"
+	line "kleine bruut!" ; "You little brute!"
 	prompt
 
 _Route13Beauty1AfterBattleText::
-	text "I wonder which is"
-	line "stronger, male or"
-	cont "female #MON?"
+	text "Zijn mannetjes- of" ; "I wonder which is"
+	line "vrouwtjes-" ; "stronger, male or"
+	cont "#MON sterker?" ; "female #MON?"
 	done
 
 _Route13Beauty2BattleText::
-	text "Do you want to"
-	line "#MON with me?"
+	text "Wil je met mij" ; "Do you want to"
+	line "#MONNEN?" ; "#MON with me?"
 	done
 
 _Route13Beauty2EndBattleText::
-	text "It's over"
-	line "already?"
+	text "Is het nu al" ; "It's over"
+	line "voorbij?" ; "already?"
 	prompt
 
 _Route13Beauty2AfterBattleText::
-	text "I don't know"
-	line "anything about"
-	cont "#MON. I just"
-	cont "like cool ones!"
+	text "Ik weet niks over" ; "I don't know"
+	line "#MON. Ik vind" ; "anything about"
+	cont "de coolste gewoon" ; "#MON. I just"
+	cont "leuk!" ; "like cool ones!"
 	done
 
 _Route13BikerBattleText::
-	text "What're you"
-	line "lookin' at?"
+	text "Wat kijk" ; "What're you"
+	line "jij nou?" ; "lookin' at?"
 	done
 
 _Route13BikerEndBattleText::
-	text "Dang!"
-	line "Stripped gears!"
+	text "Verdikkie!" ; "Dang!"
+	line "De ketting eraf!" ; "Stripped gears!"
 	prompt
 
 _Route13BikerAfterBattleText::
-	text "Get lost!"
+	text "Opzouten!" ; "Get lost!"
 	done
 
 _Route13CooltrainerM3BattleText::
-	text "I always go with"
-	line "bird #MON!"
+	text "Ik ga altijd voor" ; "I always go with"
+	line "vogel-#MON!" ; "bird #MON!"
 	done
 
 _Route13CooltrainerM3EndBattleText::
-	text "Out"
-	line "of power!"
+	text "Ik heb er geen" ; "Out"
+	line "kracht meer voor!" ; "of power!"
 	prompt
 
 _Route13CooltrainerM3AfterBattleText::
-	text "I wish I could"
-	line "fly like PIDGEY"
-	cont "and PIDGEOTTO..."
+	text "Vloog ik maar als" ; "I wish I could"
+	line "PIDGEY en" ; "fly like PIDGEY"
+	cont "PIDGEOTTO.." ; "and PIDGEOTTO..."
 	done
 
 _Route13TrainerTips1Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "Look to the left"
-	line "of that post!"
+	para "Kijk links van " ; "Look to the left"
+	line "die paal!" ; "of that post!"
 	done
 
 _Route13TrainerTips2Text::
-	text "TRAINER TIPS"
+	text "TRAINERTIPS" ; "TRAINER TIPS"
 
-	para "Use SELECT to"
-	line "switch items in"
-	cont "the ITEM window!"
+	para "Gebruik SELECT om" ; "Use SELECT to"
+	line "voorwerpen in TAS" ; "switch items in"
+	cont "te wisselen!" ; "the ITEM window!"
 	done
 
 _Route13SignText::
-	text "ROUTE 13"
-	line "North to SILENCE"
-	cont "BRIDGE"
+	text "ROUTE 13" ; "ROUTE 13"
+	line "Noord naar" ; "North to SILENCE"
+	cont "STILTEBRUG" ; "BRIDGE"
 	done

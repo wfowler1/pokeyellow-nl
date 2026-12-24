@@ -112,7 +112,7 @@ LeaguePCShowMon:
 	farjp FinishLeaguePCShowMon
 
 HallOfFameNoText:
-	db "HALL OF FAME No   @"
+	db "EREGALERIJ Nr@" ; "HALL OF FAME No   @"
 
 AccessedHoFPCText:
 	text_far _AccessedHoFPCText

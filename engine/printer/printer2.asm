@@ -162,19 +162,19 @@ Printer_GetMonStats:
 	ret
 
 .OT:
-	db "OT/@"
+	db "OT/@" ; "OT/@"
 
 .IDNo:
-	db "<ID>№/@"
+	db "<ID>№/@" ; "<ID>№/@"
 
 .Stats:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPEED"
-	next "SPECIAL@"
+	db   "AANVAL" ; "ATTACK"
+	next "VERDEDIG" ; "DEFENSE"
+	next "SNELHEID" ; "SPEED"
+	next "SPECIAAL@" ; "SPECIAL@"
 
 .Blank:
-	db "--------------@"
+	db "--------------@" ; "--------------@"
 
 PrinterHPTileGFX:
 INCBIN "gfx/printer/hp.1bpp"

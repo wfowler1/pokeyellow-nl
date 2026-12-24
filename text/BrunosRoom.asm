@@ -1,6 +1,6 @@
 _BrunoBeforeBattleText::
 	text "Ik ben BRUNO van" ; "I am BRUNO of"
-	line "de ELITE VIER!" ; "the ELITE FOUR!"
+	line "de ELITE FOUR!" ; "the ELITE FOUR!"
 
 	para "Door hard te " ; "Through rigorous"
 	line "trainen, kunnen" ; "training, people"

@@ -1,107 +1,107 @@
 _SummerBeachHouseSurfinDudeText1::
-	text "Whoa!"
+	text "Whoa!" ; "Whoa!"
 
-	para "Your PIKACHU knows"
-	line "how to SURF! So,"
-	cont "I'm not alone..."
+	para "Jouw PIKACHU kan" ; "Your PIKACHU knows"
+	line "SURFEN! Dus, ik" ; "how to SURF! So,"
+	cont "ben niet alleen.." ; "I'm not alone..."
 
-	para "Great! You earned"
-	line "the right to SURF"
-	cont "with the DUDE!"
+	para "Geweldig! Je mag" ; "Great! You earned"
+	line "nu gaan SURFEN" ; "the right to SURF"
+	cont "met de GOZER!" ; "with the DUDE!"
 
-	para "Give it a go?"
+	para "Proberen?" ; "Give it a go?"
 	done
 
 _SummerBeachHouseSurfinDudeText2::
-	text "Come SURF anytime,"
-	line "my friend!"
+	text "Kom SURFEN wanneer" ; "Come SURF anytime,"
+	line "je wil, vriend!" ; "my friend!"
 	done
 
 _SummerBeachHouseSurfinDudeText3::
-	text "Wanna go SURF?"
+	text "Wil je SURFEN?" ; "Wanna go SURF?"
 	done
 
 _SummerBeachHouseSurfinDudeText4::
-	text "Dogs and burgers"
-	line "on special today!"
+	text "Hotdogs en burgers" ; "Dogs and burgers"
+	line "actie vandaag!" ; "on special today!"
 	done
 
 _SummerBeachHousePikachuText::
-	text "PIKACHU: Pikaa"
+	text "PIKACHU: Pikaa" ; "PIKACHU: Pikaa"
 	done
 
 _SummerBeachHousePoster1Text1::
-	text "SURFIN' DUDE's"
-	line "scribbles..."
+	text "SURFGOZERs" ; "SURFIN' DUDE's"
+	line "krabbels..." ; "scribbles..."
 
-	para "When I shoot the"
-	line "tube, the tunes"
-	cont "hit the groove!"
+	para "Als ik door een" ; "When I shoot the"
+	line "tunnel ga, raak" ; "tube, the tunes"
+	cont "ik in de flow!" ; "hit the groove!"
 	done
 
 _SummerBeachHousePoster1Text2::
-	text "30 years of waves!"
-	line "SURFIN' DUDE"
+	text "30 jaar golven!" ; "30 years of waves!"
+	line "SURFGOZER" ; "SURFIN' DUDE"
 	done
 
 _SummerBeachHousePoster2Text1::
-	text "SURFING TIP 1!"
+	text "SURFTIP 1!" ; "SURFING TIP 1!"
 
-	para "After flips, line"
-	line "the board up with"
-	cont "a wave for a cool"
-	cont "effect!"
+	para "Na een flip, lijn" ; "After flips, line"
+	line "de plank uit met" ; "the board up with"
+	cont "een golf voor een" ; "a wave for a cool"
+	cont "cool effect!" ; "effect!"
 	done
 
 _SummerBeachHousePoster2Text2::
-	text "SUMMER BEACH HOUSE"
-	line "#MON welcome!"
+	text "ZOMERSTRANDHUIS" ; "SUMMER BEACH HOUSE"
+	line "#MON welkom!" ; "#MON welcome!"
 	done
 
 _SummerBeachHousePoster3Text1::
-	text "SURFING TIP 2!"
+	text "SURFTIP 2!" ; "SURFING TIP 2!"
 
-	para "Pulling flips in"
-	line "a jump is totally"
-	cont "rad!"
+	para "Flips doen tijdens" ; "Pulling flips in"
+	line "een sprong is" ; "a jump is totally"
+	cont "vet lijp!" ; "rad!"
 	done
 
 _SummerBeachHousePoster3Text2::
-	text "The sea unites"
-	line "all in surfdom!"
+	text "De zee verenigt" ; "The sea unites"
+	line "ieder in surfheid!" ; "all in surfdom!"
 	done
 
 _SummerBeachHousePrinterText1::
-	text "It's some sort of"
-	line "a machine...@"
+	text "Het is een soort" ; "It's some sort of"
+	line "machine...@" ; "a machine...@"
 	text_end
 
 _SummerBeachHousePrinterText2::
-	text "SUMMER BEACH HOUSE"
-	line "PRINTER, it says.@"
+	text "ZOMERSTRANDHUIS" ; "SUMMER BEACH HOUSE"
+	line "PRINTER, staat er.@" ; "PRINTER, it says.@"
 	text_end
 
 _SummerBeachHousePrinterText3::
-	text "The Hi-Score is"
-	line "shown."
+	text "De Hi-Score is" ; "The Hi-Score is"
+	line "te zien." ; "shown."
 
-	para "PRINT it out?"
+	para "UITPRINTEN?" ; "PRINT it out?"
 	done
 
 _SummerBeachHousePrinterText4::
-	text "SUMMER BEACH HOUSE"
-	line "PRINTER, it says."
+	text "ZOMERSTRANDHUIS" ; "SUMMER BEACH HOUSE"
+	line "PRINTER" ; "PRINTER, it says."
 
-	para "The Hi-Score is"
-	line "shown."
+	para "De Hi-Score is" ; "The Hi-Score is"
+	line "te zien." ; "shown."
 
-	para "PRINT it out?"
+	para "UITPRINTEN?" ; "PRINT it out?"
 	done
 
 _SummerBeachHousePrinterText5::
-	text "PRINT completed.@"
+	text "PRINT klaar.@" ; "PRINT completed.@"
 	text_end
 
 _SummerBeachHousePrinterText6::
-	text "PRINT error!@"
+	text "PRINT error!@" ; "PRINT error!@"
 	text_end

@@ -40,7 +40,8 @@ _ChooseABoxText::
 _EvolvedText::
 	text_ram wStringBuffer ; MaxLength MaxPokemonNameLength
 	text_start
-	line "evolueerde" ; " evolved"
+	line " " ; " evolved"
+	cont "evolueerde"
 	done
 
 _IntoText::

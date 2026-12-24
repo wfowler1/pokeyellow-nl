@@ -1,52 +1,52 @@
 _PokemonText::
-	text "#MON!"
+	text "#MON!" ; "#MON!"
 	done
 
 _PokemartGreetingText::
-	text "Hi there!"
-	next "May I help you?"
+	text "Hallo daar!" ; "Hi there!"
+	next "Kan ik je helpen?" ; "May I help you?"
 	done
 
 _PokemonFaintedText::
 	text_ram wNameBuffer ; MaxLength MaxPokemonNameLength
 	text_start
-	line "fainted!"
+	line "viel flauw!" ; "fainted!"
 	done
 
 _PlayerBlackedOutText::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
+	text "<PLAYER> heeft geen" ; "<PLAYER> is out of"
+	line "#MON meer!" ; "useable #MON!"
 
-	para "<PLAYER> blacked"
-	line "out!"
+	para "<PLAYER> is" ; "<PLAYER> blacked"
+	line "verslagen!" ; "out!"
 	prompt
 
 _RepelWoreOffText::
-	text "REPEL's effect"
-	line "wore off."
+	text "Effect VERDRIJF is" ; "REPEL's effect"
+	line "uitgewerkt." ; "wore off."
 	done
 
 _PokemartBuyingGreetingText::
-	text "Take your time."
+	text "Neem je tijd." ; "Take your time."
 	done
 
 _PokemartTellBuyPriceText::
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
-	text "?"
-	line "That will be"
-	cont "¥@"
+	text "?" ; "?"
+	line "Dat is dan" ; "That will be"
+	cont "¥@" ; "¥@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text ". OK?"
+	text ". OK?" ; ". OK?"
 	done
 
 _PokemartBoughtItemText::
-	text "Here you are!"
-	line "Thank you!"
+	text "Alsjeblieft!" ; "Here you are!"
+	line "Dankjewel!" ; "Thank you!"
 	prompt
 
 _PokemartNotEnoughMoneyText::
-	text "You don't have"
-	line "enough money."
+	text "Je hebt niet" ; "You don't have"
+	line "genoeg geld." ; "enough money."
 	prompt
 
 _PokemartItemBagFullText::
@@ -55,162 +55,162 @@ _PokemartItemBagFullText::
 	prompt
 
 _PokemonSellingGreetingText::
-	text "What would you"
-	line "like to sell?"
+	text "Wat wil je" ; "What would you"
+	line "verkopen?" ; "like to sell?"
 	done
 
 _PokemartTellSellPriceText::
-	text "I can pay you"
-	line "¥@"
+	text "Ik betaal daar" ; "I can pay you"
+	line "¥@" ; "¥@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text " for that."
+	text " voor." ; " for that."
 	done
 
 _PokemartItemBagEmptyText::
-	text "You don't have"
-	line "anything to sell."
+	text "Je hebt niks om te" ; "You don't have"
+	line "verkopen." ; "anything to sell."
 	prompt
 
 _PokemartUnsellableItemText::
-	text "I can't put a"
-	line "price on that."
+	text "Daar kan ik geen" ; "I can't put a"
+	line "prijs voor geven." ; "price on that."
 	prompt
 
 _PokemartThankYouText::
-	text "Thank you!"
+	text "Dankjewel!" ; "Thank you!"
 	done
 
 _PokemartAnythingElseText::
-	text "Is there anything"
-	line "else I can do?"
+	text "Kan ik nog iets" ; "Is there anything"
+	line "anders doen?" ; "else I can do?"
 	done
 
 _LearnedMove1Text::
 	text_ram wLearnMoveMonName
-	text " learned"
+	text " leerde" ; " learned"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxMoveNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _WhichMoveToForgetText::
-	text "Which move should"
-	next "be forgotten?"
+	text "Welke aanval moet" ; "Which move should"
+	next "worden vergeten?" ; "be forgotten?"
 	done
 
 _AbandonLearningText::
-	text "Abandon learning"
+	text "Stop met leren van" ; "Abandon learning"
 	line "@"
 	text_ram wStringBuffer ; MaxLength MaxMoveNameLength
-	text "?"
+	text "?" ; "?"
 	done
 
 _DidNotLearnText::
 	text_ram wLearnMoveMonName
 	text_start
-	line "did not learn"
+	line "leerde niet" ; "did not learn"
 	cont "@"
 	text_ram wStringBuffer ; MaxLength MaxMoveNameLength
-	text "!"
+	text "!" ; "!"
 	prompt
 
 _TryingToLearnText::
 	text_ram wLearnMoveMonName
-	text " is"
-	line "trying to learn"
-	cont "@"
+	text " wil" ; " is"
+	line "@" ; "trying to learn"
 	text_ram wStringBuffer ; MaxLength MaxMoveNameLength
-	text "!"
+	text "" ; "!"
 
-	para "But, @"
+	cont "leren!" ; "But, @"
+	para "Maar, @"
 	text_ram wLearnMoveMonName
 	text_start
-	line "can't learn more"
-	cont "than 4 moves!"
+	line "mag niet meer dan" ; "can't learn more"
+	cont "4 aanvallen!" ; "than 4 moves!"
 
-	para "Delete an older"
-	line "move to make room"
-	cont "for @"
+	para "Verwijder één om" ; "Delete an older"
+	line "plek te maken" ; "move to make room"
+	cont "voor @" ; "for @"
 	text_ram wStringBuffer ; MaxLength MaxMoveNameLength
-	text "?"
+	text "?" ; "?"
 	done
 
 _OneTwoAndText::
-	text "1, 2 and...@"
+	text "1, 2 en...@" ; "1, 2 and...@"
 	text_end
 
 _PoofText::
-	text " Poof!@"
+	text "Poef!@" ; " Poof!@"
 	text_end
 
 _ForgotAndText::
 	text_start
 	para "@"
 	text_ram wLearnMoveMonName
-	text " forgot"
+	text " vergat" ; " forgot"
 	line "@"
 	text_ram wNameBuffer ; MaxLength MaxMoveNameLength
-	text "!"
+	text "!" ; "!"
 
-	para "And..."
+	para "En..." ; "And..."
 	prompt
 
 _HMCantDeleteText::
-	text "HM techniques"
-	line "can't be deleted!"
+	text "VM-aanvallen" ; "HM techniques"
+	line "kunnen niet weg!" ; "can't be deleted!"
 	prompt
 
 _PokemonCenterWelcomeText::
-	text "Welcome to our"
-	line "#MON CENTER!"
+	text "Welkom bij ons" ; "Welcome to our"
+	line "#MONCENTRUM!" ; "#MON CENTER!"
 
-	para "We heal your"
-	line "#MON back to"
-	cont "perfect health!"
+	para "We genezen je" ; "We heal your"
+	line "#MON volledig" ; "#MON back to"
+	cont "voor je!" ; "perfect health!"
 	prompt
 
 _ShallWeHealYourPokemonText::
-	text "Shall we heal your"
-	line "#MON?"
+	text "Zal ik je" ; "Shall we heal your"
+	line "#MON genezen?" ; "#MON?"
 	done
 
 _NeedYourPokemonText::
-	text "OK. We'll need"
-	line "your #MON."
+	text "OK. We hebben je" ; "OK. We'll need"
+	line "#MON nodig." ; "your #MON."
 	done
 
 _PokemonFightingFitText::
-	text "Thank you!"
-	line "Your #MON are"
-	cont "fighting fit!"
+	text "Dankjewel! Je" ; "Thank you!"
+	line "#MON zijn er" ; "Your #MON are"
+	cont "weer klaar voor!" ; "fighting fit!"
 	prompt
 
 _PokemonCenterFarewellText::
-	text "We hope to see"
-	line "you again!"
+	text "Hopelijk tot snel!" ; "We hope to see"
 	done
 
 _LooksContentText::
-	text "It looks very"
-	line "content asleep."
+	text "Het lijkt tevreden" ; "It looks very"
+	line "te slapen." ; "content asleep."
 	done
 
 _CableClubNPCAreaReservedFor2FriendsLinkedByCableText::
-	text "This area is"
-	line "reserved for 2"
-	cont "friends who are"
-	cont "linked by cable."
+	text "Dit gebied is" ; "This area is"
+	line "gereserveerd voor" ; "reserved for 2"
+	cont "twee vrienden met" ; "friends who are"
+	cont "LINK-snoer." ; "linked by cable."
 	done
 
 _CableClubNPCWelcomeText::
-	text "Welcome to the"
-	line "Cable Club!"
+	text "Welkom bij de" ; "Welcome to the"
+	line "Kabelclub!" ; "Cable Club!"
 	done
 
 _CableClubNPCPleaseApplyHereHaveToSaveText::
-	text "Please apply here."
+	text "Meld je hier" ; "Please apply here."
+	line "alsjeblieft aan."
 
-	para "Before opening"
-	line "the link, we have"
-	cont "to save the game."
+	para "Voordat de link" ; "Before opening"
+	line "opent, moeten we" ; "the link, we have"
+	cont "je spel opslaan." ; "to save the game."
 	done
