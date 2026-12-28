@@ -35,8 +35,8 @@ _Route17Biker3BattleText::
 	done
 
 _Route17Biker3EndBattleText::
-	text "Crash en" ; "Crash and"
-	line "verbrand!" ; "burn!"
+	text "Totaal" ; "Crash and"
+	line "in brand!" ; "burn!"
 	prompt
 
 _Route17Biker3AfterBattleText::
@@ -50,7 +50,8 @@ _Route17Biker4BattleText::
 	done
 
 _Route17Biker4EndBattleText::
-	text "Verslagen!" ; "Smoked!"
+	text "In rook" ; "Smoked!"
+	line "op!"
 	prompt
 
 _Route17Biker4AfterBattleText::
@@ -125,7 +126,8 @@ _Route17Biker9BattleText::
 	done
 
 _Route17Biker9EndBattleText::
-	text "Verdorie!" ; "Shoot!"
+	text "Ver-" ; "Shoot!"
+	line "dorie!"
 	prompt
 
 _Route17Biker9AfterBattleText::

@@ -108,8 +108,8 @@ _SilphCo7FScientistBattleText::
 	done
 
 _SilphCo7FScientistEndBattleText::
-	text "Ik ben er" ; "I'm"
-	line "klaar mee!" ; "done!"
+	text "Ik ben" ; "I'm"
+	line "er klaar mee!" ; "done!"
 	prompt
 
 _SilphCo7FScientistAfterBattleText::
@@ -124,8 +124,8 @@ _SilphCo7FRocket2BattleText::
 	done
 
 _SilphCo7FRocket2EndBattleText::
-	text "Aaa! Broers," ; "Aack!"
-	line "ik heb verloren!" ; "Brothers, I lost!"
+	text "Aaa!" ; "Aack!"
+	line "Broers, verloren!" ; "Brothers, I lost!"
 	prompt
 
 _SilphCo7FRocket2AfterBattleText::

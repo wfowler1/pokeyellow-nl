@@ -38,8 +38,8 @@ _Route10SuperNerd2BattleText::
 	done
 
 _Route10SuperNerd2EndBattleText::
-	text "Oh nee!" ; "Oh no!"
-	line "Mijn #MON!" ; "My #MON!"
+	text "Oh" ; "Oh no!"
+	line "nee! M'n #MON!" ; "My #MON!"
 	prompt
 
 _Route10SuperNerd2AfterBattleText::
@@ -55,8 +55,8 @@ _Route10CooltrainerF1BattleText::
 	done
 
 _Route10CooltrainerF1EndBattleText::
-	text "Oh! Weer laten" ; "Ohh!"
-	line "klappen!" ; "Blew it again!"
+	text "Oh!" ; "Ohh!"
+	line "Weer geklapt!" ; "Blew it again!"
 	prompt
 
 _Route10CooltrainerF1AfterBattleText::
@@ -71,8 +71,8 @@ _Route10Hiker2BattleText::
 	done
 
 _Route10Hiker2EndBattleText::
-	text "Dat maakte mijn" ; "That"
-	line "hoofd leeg!" ; "cleared my head!"
+	text "Hoofd" ; "That"
+	line "lekker leeg nu!" ; "cleared my head!"
 	prompt
 
 _Route10Hiker2AfterBattleText::
@@ -87,8 +87,8 @@ _Route10CooltrainerF2BattleText::
 	done
 
 _Route10CooltrainerF2EndBattleText::
-	text "Het gaat me" ; "I'm"
-	line "niet lukken!" ; "not up to it!"
+	text "Het" ; "I'm"
+	line "gaat niet lukken!" ; "not up to it!"
 	prompt
 
 _Route10CooltrainerF2AfterBattleText::

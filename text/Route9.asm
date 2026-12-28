@@ -5,8 +5,8 @@ _Route9CooltrainerF1BattleText::
 	done
 
 _Route9CooltrainerF1EndBattleText::
-	text "Je hield me voor" ; "You"
-	line "de gek!" ; "deceived me!"
+	text "Je" ; "You"
+	line "misleidde me!" ; "deceived me!"
 	prompt
 
 _Route9CooltrainerF1AfterBattleText::
@@ -21,7 +21,7 @@ _Route9AJBattleText::
 	done
 
 _Route9AJEndBattleText::
-	text "Mijn SANDSHREW" ; "My"
+	text "SANDSHREW" ; "My"
 	line "verloor?" ; "SANDSHREW lost?"
 	prompt
 
@@ -38,8 +38,8 @@ _Route9CooltrainerM2BattleText::
 	done
 
 _Route9CooltrainerM2EndBattleText::
-	text "Ik kan niet aan je" ; "Can't"
-	line "tippen!" ; "measure up!"
+	text "Ik" ; "Can't"
+	line "tip niet aan jou!" ; "measure up!"
 	prompt
 
 _Route9CooltrainerM2AfterBattleText::
@@ -53,8 +53,8 @@ _Route9CooltrainerF2BattleText::
 	done
 
 _Route9CooltrainerF2EndBattleText::
-	text "Nee! Je bent te" ; "No!"
-	line "veel voor me!" ; "You're too much!"
+	text "Nee!" ; "No!"
+	line "Je bent te sterk!" ; "You're too much!"
 	prompt
 
 _Route9CooltrainerF2AfterBattleText::
@@ -70,8 +70,8 @@ _Route9Hiker1BattleText::
 	done
 
 _Route9Hiker1EndBattleText::
-	text "Laat ze maar" ; "Keep it"
-	line "komen, hè!" ; "coming, eh!"
+	text "Laat ze" ; "Keep it"
+	line "maar komen, hè!" ; "coming, eh!"
 
 	para "Oh wacht. Mijn" ; "Oh wait. I'm out"
 	line "#MON zijn op!" ; "of #MON!"
@@ -89,7 +89,8 @@ _Route9Hiker2BattleText::
 	done
 
 _Route9Hiker2EndBattleText::
-	text "Wat is dit nou?" ; "What's"
+	text "Wat is" ; "What's"
+	line "dit nou?"
 	prompt
 
 _Route9Hiker2AfterBattleText::
@@ -123,8 +124,8 @@ _Route9Hiker3BattleText::
 	done
 
 _Route9Hiker3EndBattleText::
-	text "Hahahaha! Je hebt" ; "Hahahaha!"
-	line "eerlijk gewonnen!" ; "You beat me fair!"
+	text "Hahaha!" ; "Hahahaha!"
+	line "Eerlijk gewonnen!" ; "You beat me fair!"
 	prompt
 
 _Route9Hiker3AfterBattleText::

@@ -89,9 +89,9 @@ _CeruleanCityRocketTM28NoRoomText::
 	done
 
 _CeruleanCityRocketIGiveUpText::
-	text "Stop! Ik geef" ; "Stop!"
-	line "het op! Ik zal" ; "I give up! I'll"
-	cont "rustig weggaan!" ; "leave quietly!"
+	text "Stop! Ik" ; "Stop!"
+	line "geef op en ga" ; "I give up! I'll"
+	cont "stilletjes weg!" ; "leave quietly!"
 	prompt
 
 _CeruleanCityRocketIllReturnTheTMText::

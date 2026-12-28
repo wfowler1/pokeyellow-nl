@@ -14,8 +14,8 @@ _SilphCo8FRocket1BattleText::
 	done
 
 _SilphCo8FRocket1EndBattleText::
-	text "Niet genoeg" ; "Not"
-	line "doorgezet!" ; "enough grit!"
+	text "Niet" ; "Not"
+	line "genoeg doorgezet!" ; "enough grit!"
 	prompt
 
 _SilphCo8FRocket1AfterBattleText::

@@ -12,9 +12,8 @@ _Route4CooltrainerF2BattleText::
 	done
 
 _Route4CooltrainerF2EndBattleText::
-	text "Oh! Mijn schattige" ; "Oh! My cute"
-	line "paddestoel-" ; "mushroom #MON!"
-	cont "#MON!"
+	text "Mijn lieve" ; "Oh! My cute"
+	line "paddo-#MON!" ; "mushroom #MON!"
 	prompt
 
 _Route4CooltrainerF2AfterBattleText::

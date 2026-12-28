@@ -71,7 +71,7 @@ _Route6CooltrainerF2BattleText::
 	done
 
 _Route6CooltrainerF2EndBattleText::
-	text "Helaas" ; "Just"
+	text "Ai," ; "Just"
 	line "niet gelukt!" ; "didn't work!"
 	prompt
 

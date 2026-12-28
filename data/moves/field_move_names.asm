@@ -1,7 +1,7 @@
 ; see also FieldMoveDisplayData
 FieldMoveNames:
 	db "SNIJD@" ; "CUT@"
-	db "VLIEGEN@" ; "FLY@"
+	db "VLIEG@" ; "FLY@"
 	db "@"
 	db "SURF@" ; "SURF@"
 	db "KRACHT@" ; "STRENGTH@"

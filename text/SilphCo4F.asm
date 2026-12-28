@@ -32,7 +32,7 @@ _SilphCo4FScientistBattleText::
 	done
 
 _SilphCo4FScientistEndBattleText::
-	text "Drommels!" ; "Darn!"
+	text "Bah!" ; "Darn!"
 	line "Zwakke #MON!" ; "You weak #MON!"
 	prompt
 

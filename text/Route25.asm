@@ -5,8 +5,8 @@ _Route25Youngster1BattleText::
 	done
 
 _Route25Youngster1EndBattleText::
-	text "Je bent best wel" ; "You're"
-	line "oké." ; "decent."
+	text "Je bent" ; "You're"
+	line "best wel oké." ; "decent."
 	prompt
 
 _Route25Youngster1AfterBattleText::
@@ -24,7 +24,8 @@ _Route25Youngster2BattleText::
 	done
 
 _Route25Youngster2EndBattleText::
-	text "Ik ben niet boos!" ; "I'm"
+	text "Ik ben" ; "I'm"
+	line "niet boos!"
 	prompt
 
 _Route25Youngster2AfterBattleText::

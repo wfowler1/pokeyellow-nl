@@ -37,8 +37,8 @@ _SilphCo9FScientistBattleText::
 	done
 
 _SilphCo9FScientistEndBattleText::
-	text "Je hebt me" ; "You"
-	line "verpletterd!" ; "hammered me!"
+	text "Je hebt" ; "You"
+	line "me verpletterd!" ; "hammered me!"
 	prompt
 
 _SilphCo9FScientistAfterBattleText::
@@ -54,8 +54,8 @@ _SilphCo9FRocket2BattleText::
 	done
 
 _SilphCo9FRocket2EndBattleText::
-	text "Argh! Broers," ; "Warg!"
-	line "ik heb verloren!" ; "Brothers, I lost!"
+	text "Argh!" ; "Warg!"
+	line "Broers, verloren!" ; "Brothers, I lost!"
 	prompt
 
 _SilphCo9FRocket2AfterBattleText::

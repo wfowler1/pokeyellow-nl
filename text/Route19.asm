@@ -34,7 +34,8 @@ _Route19Swimmer1BattleText::
 	done
 
 _Route19Swimmer1EndBattleText::
-	text "Buiklanding!" ; "Belly"
+	text "Buik-" ; "Belly"
+	line "landing!"
 	prompt
 
 _Route19Swimmer1AfterBattleText::
@@ -110,7 +111,8 @@ _Route19Swimmer6BattleText::
 	done
 
 _Route19Swimmer6EndBattleText::
-	text "Schokkend!" ; "Shocker!"
+	text "Schok-" ; "Shocker!"
+	line "kend!"
 	prompt
 
 _Route19Swimmer6AfterBattleText::

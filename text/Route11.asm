@@ -3,8 +3,8 @@ _Route11Gambler1BattleText::
 	done
 
 _Route11Gambler1EndBattleText::
-	text "Oei! Dat ging niet" ; "Atcha!"
-	line "hoe ik wilde!" ; "Didn't go my way!"
+	text "Oei! Niet" ; "Atcha!"
+	line "zoals ik wilde!" ; "Didn't go my way!"
 	prompt
 
 _Route11Gambler1AfterBattleText::
@@ -67,8 +67,8 @@ _Route11Youngster2BattleText::
 	done
 
 _Route11Youngster2EndBattleText::
-	text "Mijn #MON" ; "My"
-	line "konden het niet!" ; "#MON couldn't!"
+	text "Mijn" ; "My"
+	line "#MON faalden!" ; "#MON couldn't!"
 	prompt
 
 _Route11Youngster2AfterBattleText5::
@@ -82,8 +82,8 @@ _Route11Gambler3BattleText::
 	done
 
 _Route11Gambler3EndBattleText::
-	text "Mijn eerste" ; "My"
-	line "verlies!" ; "first loss!"
+	text "Mijn" ; "My"
+	line "eerste verlies!" ; "first loss!"
 	prompt
 
 _Route11Gambler3AfterBattleText::
@@ -112,9 +112,9 @@ _Route11Youngster3BattleText::
 	done
 
 _Route11Youngster3EndBattleText::
-	text "Verdorie! Ik" ; "Darn!"
-	line "moet mijn #MON" ; "I need to make my"
-	cont "sterker maken!" ; "#MON stronger!"
+	text "Verdorie!" ; "Darn!"
+	line "Ik moet mijn" ; "I need to make my"
+	cont "#MON trainen!" ; "#MON stronger!"
 	prompt
 
 _Route11Youngster3AfterBattleText::

@@ -33,8 +33,8 @@ _SilphCo10FScientistBattleText::
 	done
 
 _SilphCo10FScientistEndBattleText::
-	text "Geen levens" ; "No"
-	line "meer over!" ; "continues left!"
+	text "Geen" ; "No"
+	line "levens meer!" ; "continues left!"
 	prompt
 
 _SilphCo10FScientistAfterBattleText::

@@ -129,8 +129,8 @@ _CeladonGymBattleText4::
 	done
 
 _CeladonGymEndBattleText4::
-	text "Ik ben" ; "I'm"
-	line "geschokt!" ; "in shock!"
+	text "Ik" ; "I'm"
+	line "ben geschokt!" ; "in shock!"
 	prompt
 
 _CeladonGymAfterBattleText4::
@@ -148,7 +148,8 @@ _CeladonGymBattleText5::
 	done
 
 _CeladonGymEndBattleText5::
-	text "Nee!" ; "No!"
+	text "Ah," ; "No!"
+	line "nee!"
 	prompt
 
 _CeladonGymAfterBattleText5::

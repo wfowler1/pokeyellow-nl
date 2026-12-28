@@ -53,8 +53,8 @@ _MtMoon1FSuperNerdBattleText::
 	done
 
 _MtMoon1FSuperNerdEndBattleText::
-	text "Mijn #MON" ; "My"
-	line "schieten tekort!" ; "#MON won't do!"
+	text "Mijn" ; "My"
+	line "#MON falen!" ; "#MON won't do!"
 	prompt
 
 _MtMoon1FSuperNerdAfterBattleText::
@@ -69,7 +69,7 @@ _MtMoon1FCooltrainerF2BattleText::
 	done
 
 _MtMoon1FCooltrainerF2EndBattleText::
-	text "Ik heb verloren?" ; "I lost?"
+	text "Ik verloor?" ; "I lost?"
 	prompt
 
 _MtMoon1FCooltrainerF2AfterBattleText::
@@ -85,8 +85,8 @@ _MtMoon1FYoungster2BattleText::
 	done
 
 _MtMoon1FYoungster2EndBattleText::
-	text "Je hebt me" ; "You"
-	line "te pakken!" ; "got me!"
+	text "Hebt" ; "You"
+	line "me te pakken!" ; "got me!"
 	prompt
 
 _MtMoon1FYoungster2AfterBattleText::

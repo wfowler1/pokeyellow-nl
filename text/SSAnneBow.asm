@@ -42,8 +42,8 @@ _SSAnneBowSailor3BattleText::
 	done
 
 _SSAnneBowSailor3EndBattleText::
-	text "Ik was gewoon" ; "I was"
-	line "roekeloos!" ; "just careless!"
+	text "Ik was" ; "I was"
+	line "gewoon roekeloos!" ; "just careless!"
 	prompt
 
 _SSAnneBowSailor3AfterBattleText::

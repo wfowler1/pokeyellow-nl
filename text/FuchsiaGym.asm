@@ -103,8 +103,8 @@ _FuchsiaGymRocker2BattleText::
 	done
 
 _FuchsiaGymRocker2EndBattleText::
-	text "Ik ben er" ; "I'm done"
-	line "geweest!" ; "for!"
+	text "Ik" ; "I'm done"
+	line "ben er geweest!" ; "for!"
 	prompt
 
 _FuchsiaGymRocker2AfterBattleText::
@@ -121,8 +121,8 @@ _FuchsiaGymRocker3BattleText::
 	done
 
 _FuchsiaGymRocker3EndBattleText::
-	text "Ik ben er" ; "You"
-	line "ingetrapt!" ; "had me fooled!"
+	text "Ik" ; "You"
+	line "trapte er in!" ; "had me fooled!"
 	prompt
 
 _FuchsiaGymRocker3AfterBattleText::
@@ -183,8 +183,8 @@ _FuchsiaGymRocker6BattleText::
 	done
 
 _FuchsiaGymRocker6EndBattleText::
-	text "Heb m'n ballen" ; "Dropped"
-	line "laten vallen!" ; "my balls!"
+	text "Bal-" ; "Dropped"
+	line "len laten vallen!" ; "my balls!"
 	prompt
 
 _FuchsiaGymRocker6AfterBattleText::
@@ -192,9 +192,9 @@ _FuchsiaGymRocker6AfterBattleText::
 	line "is, is er ook" ; "light, there is"
 	cont "schaduw!" ; "shadow!"
 
-	para "Licht en schaduw!" ; "Light and shadow!"
-	line "Welke kies" ; "Which do you"
-	cont "jij?" ; "choose?"
+	para "Licht en" ; "Light and shadow!"
+	line "schaduw! Welke" ; "Which do you"
+	cont "kies jij?" ; "choose?"
 	done
 
 _FuchsiaGymGymGuideChampInMakingText::

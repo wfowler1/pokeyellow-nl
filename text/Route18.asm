@@ -21,8 +21,8 @@ _Route18CooltrainerM2BattleText::
 	done
 
 _Route18CooltrainerM2EndBattleText::
-	text "Ik moest je" ; "I"
-	line "lastigvallen!" ; "had to bug you!"
+	text "Ik" ; "I"
+	line "moest je spreken!" ; "had to bug you!"
 	prompt
 
 _Route18CooltrainerM2AfterBattleText::
@@ -37,7 +37,7 @@ _Route18CooltrainerM3BattleText::
 	done
 
 _Route18CooltrainerM3EndBattleText::
-	text "Drommels!" ; "Darn!"
+	text "Bah!" ; "Darn!"
 	prompt
 
 _Route18CooltrainerM3AfterBattleText::

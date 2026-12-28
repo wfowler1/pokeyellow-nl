@@ -5,8 +5,8 @@ _RockTunnelB1FCooltrainerF1BattleText::
 	done
 
 _RockTunnelB1FCooltrainerF1EndBattleText::
-	text "Ohhh! Ik heb" ; "Ohhh!"
-	line "mijn best gedaan!" ; "I did my best!"
+	text "Ohhh!" ; "Ohhh!"
+	line "Ik deed m'n best!" ; "I did my best!"
 	prompt
 
 _RockTunnelB1FCooltrainerF1AfterBattleText::
@@ -37,8 +37,8 @@ _RockTunnelB1FSuperNerd1BattleText::
 	done
 
 _RockTunnelB1FSuperNerd1EndBattleText::
-	text "Verdorie!" ; "Shoot!"
-	line "Ik ben jaloers!" ; "I'm so jealous!"
+	text "Ver-" ; "Shoot!"
+	line "dorie! Jaloers!" ; "I'm so jealous!"
 	prompt
 
 _RockTunnelB1FSuperNerd1AfterBattleText::
@@ -70,9 +70,9 @@ _RockTunnelB1FHiker2BattleText::
 	done
 
 _RockTunnelB1FHiker2EndBattleText::
-	text "Ik geef op!" ; "I give!"
-	line "Jij bent een be-" ; "You're a better"
-	cont "tere techneut!" ; "technician!"
+	text "Ik geef" ; "I give!"
+	line "op! Jij bent een" ; "You're a better"
+	cont "betere techneut!" ; "technician!"
 	prompt
 
 _RockTunnelB1FHiker2AfterBattleText::
@@ -104,8 +104,8 @@ _RockTunnelB1FHiker3BattleText::
 	done
 
 _RockTunnelB1FHiker3EndBattleText::
-	text "Volledig" ; "Fired"
-	line "weggeblazen!" ; "away!"
+	text "Weg-" ; "Fired"
+	line "geblazen!" ; "away!"
 	prompt
 
 _RockTunnelB1FHiker3AfterBattleText::

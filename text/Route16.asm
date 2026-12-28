@@ -3,8 +3,8 @@ _Route16Biker1BattleText::
 	done
 
 _Route16Biker1EndBattleText::
-	text "Waag het niet te" ; "Don't you"
-	line "lachen!" ; "dare laugh!"
+	text "Niet" ; "Don't you"
+	line "lachen jij!" ; "dare laugh!"
 	prompt
 
 _Route16Biker1AfterBattleText::
@@ -19,8 +19,8 @@ _Route16Biker2BattleText::
 	done
 
 _Route16Biker2EndBattleText::
-	text "Uitgeschakeld en" ; "Knock-"
-	line "wel!" ; "out!"
+	text "Bewus-" ; "Knock-"
+	line "teloos!" ; "out!"
 	prompt
 
 _Route16Biker2AfterBattleText::
@@ -34,8 +34,8 @@ _Route16Biker3BattleText::
 	done
 
 _Route16Biker3EndBattleText::
-	text "Jij kleine" ; "You"
-	line "rat!" ; "little rat!"
+	text "Jij" ; "You"
+	line "kleine rat!" ; "little rat!"
 	prompt
 
 _Route16Biker3AfterBattleText::
@@ -65,8 +65,8 @@ _Route16Biker5BattleText::
 	done
 
 _Route16Biker5EndBattleText::
-	text "Slecht, slecht," ; "Bad,"
-	line "slecht!" ; "bad, bad!"
+	text "Slecht," ; "Bad,"
+	line "slecht, slecht!" ; "bad, bad!"
 	prompt
 
 _Route16Biker5AfterBattleText::
@@ -80,8 +80,8 @@ _Route16Biker6BattleText::
 	done
 
 _Route16Biker6EndBattleText::
-	text "Maak me niet" ; "Don't make"
-	line "boos!" ; "me mad!"
+	text "Maak me" ; "Don't make"
+	line "niet boos!" ; "me mad!"
 	prompt
 
 _Route16Biker6AfterBattleText::

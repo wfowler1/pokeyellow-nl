@@ -85,7 +85,7 @@ _SilphCo6FScientistBattleText::
 	done
 
 _SilphCo6FScientistEndBattleText::
-	text "Verdorie!" ; "Shoot!"
+	text "Bah!" ; "Shoot!"
 	prompt
 
 _SilphCo6FScientistAfterBattleText::

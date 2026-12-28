@@ -78,8 +78,8 @@ _PewterGymTM34NoRoomText::
 	done
 
 _PewterGymBrockReceivedBoulderBadgeText::
-	text "Ik heb je flink" ; "I took"
-	line "onderschat." ; "you for granted."
+	text "Ik" ; "I took"
+	line "onderschatte je." ; "you for granted."
 
 	para "Als bewijs voor je" ; "As proof of your"
 	line "overwinning krijg" ; "victory, here's"
@@ -116,7 +116,8 @@ _PewterGymCooltrainerMBattleText::
 	done
 
 _PewterGymCooltrainerMEndBattleText::
-	text "Verdorie!" ; "Darn!"
+	text "Ver-" ; "Darn!"
+	line "dorie!"
 
 	para "Lichtjaren meten" ; "Light years isn't"
 	line "geen tijd! Ze" ; "time! It measures"

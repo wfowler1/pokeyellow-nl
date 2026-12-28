@@ -83,8 +83,8 @@ _VermilionGymGentlemanBattleText::
 	done
 
 _VermilionGymGentlemanEndBattleText::
-	text "Stop! Je bent heel" ; "Stop!"
-	line "goed!" ; "You're very good!"
+	text "Stop! Je" ; "Stop!"
+	line "bent heel goed!" ; "You're very good!"
 	prompt
 
 _VermilionGymGentlemanAfterBattleText::
@@ -102,7 +102,8 @@ _VermilionGymSuperNerdBattleText::
 	done
 
 _VermilionGymSuperNerdEndBattleText::
-	text "Doorgebrand!" ; "Fried!"
+	text "Op-" ; "Fried!"
+	line "gebrand!"
 	prompt
 
 _VermilionGymSuperNerdAfterBattleText::
@@ -119,8 +120,8 @@ _VermilionGymSailorBattleText::
 	done
 
 _VermilionGymSailorEndBattleText::
-	text "Wow! Je verraste" ; "Wow!"
-	line "me!" ; "Surprised me!"
+	text "Wauw!" ; "Wow!"
+	line "Verrassend!" ; "Surprised me!"
 	prompt
 
 _VermilionGymSailorAfterBattleText::

@@ -53,7 +53,7 @@ TrainerNamePointers:
 	assert_table_length NUM_TRAINERS
 
 .YoungsterName:     db "JONKIE@" ; "YOUNGSTER@"
-.BugCatcherName:    db "INSECTVANGER@" ; "BUG CATCHER@"
+.BugCatcherName:    db "INSECTJAGER@" ; "BUG CATCHER@"
 .LassName:          db "MEID@" ; "LASS@"
 .JrTrainerMName:    db "JR.TRAINER♂@" ; "JR.TRAINER♂@"
 .JrTrainerFName:    db "JR.TRAINER♀@" ; "JR.TRAINER♀@"
@@ -61,11 +61,11 @@ TrainerNamePointers:
 .SuperNerdName:     db "SUPERNERD@" ; "SUPER NERD@"
 .BurglarName:       db "INBREKER@" ; "BURGLAR@"
 .EngineerName:      db "INGENIEUR@" ; "ENGINEER@"
-.UnusedJugglerName: db "JONGLEERDER@" ; "JUGGLER@"
+.UnusedJugglerName: db "JONGLEUR@" ; "JUGGLER@"
 .SwimmerName:       db "ZWEMMER@" ; "SWIMMER@"
-.BeautyName:        db "SCHOONHEID@" ; "BEAUTY@"
+.BeautyName:        db "PRACHTIGE@" ; "BEAUTY@"
 .RockerName:        db "ROCKER@" ; "ROCKER@"
-.JugglerName:       db "JONGLEERDER@" ; "JUGGLER@"
+.JugglerName:       db "JONGLEUR@" ; "JUGGLER@"
 .BlackbeltName:     db "ZWARTE BAND@" ; "BLACKBELT@"
 .ProfOakName:       db "PROF.OAK@" ; "PROF.OAK@"
 .ChiefName:         db "HOOFD@" ; "CHIEF@"

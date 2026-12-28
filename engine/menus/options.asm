@@ -112,7 +112,7 @@ OptionsMenu_TextSpeed:
 	dw .Slow
 
 .Fast: db "SNEL@" ; "FAST@"
-.Mid:  db "MID@" ; "MID @"
+.Mid:  db "MIDDL@" ; "MID @"
 .Slow: db "TRAAG@" ; "SLOW@"
 
 ; Loads the value of the current selection in c
@@ -476,7 +476,7 @@ AllOptionsText:
 	db   "TEKST     :" ; "TEXT SPEED :"
 	next "ANIMATIE:" ; "ANIMATION  :"
 	next "VECHTEN :" ; "BATTLESTYLE:"
-	next "GELUID  :" ; "SOUND:"
+	next "AUDIO:" ; "SOUND:"
 	next "PRINT:@" ; "PRINT:@"
 
 OptionMenuCancelText:

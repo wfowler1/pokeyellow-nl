@@ -20,9 +20,9 @@ _RockTunnel1FHiker2BattleText::
 	done
 
 _RockTunnel1FHiker2EndBattleText::
-	text "Kalm aan!" ; "Ease up!"
-	line "Wat doe ik? Waar" ; "What am I doing?"
-	cont "is de uitgang?" ; "Which way is out?"
+	text "Kalm" ; "Ease up!"
+	line "aan! Wat doe ik?" ; "What am I doing?"
+	cont "Waar is de deur?" ; "Which way is out?"
 	prompt
 
 _RockTunnel1FHiker2AfterBattleText::
@@ -39,7 +39,8 @@ _RockTunnel1FHiker3BattleText::
 	done
 
 _RockTunnel1FHiker3EndBattleText::
-	text "Ik geef op!" ; "I give!"
+	text "Ik geef" ; "I give!"
+	line "op!"
 	prompt
 
 _RockTunnel1FHiker3AfterBattleText::
@@ -70,8 +71,8 @@ _RockTunnel1FCooltrainerF1BattleText::
 	done
 
 _RockTunnel1FCooltrainerF1EndBattleText::
-	text "Het was" ; "It"
-	line "te donker!" ; "was too dark!"
+	text "Het" ; "It"
+	line "was te donker!" ; "was too dark!"
 	prompt
 
 _RockTunnel1FCooltrainerF1AfterBattleText::
@@ -85,8 +86,8 @@ _RockTunnel1FCooltrainerF2BattleText::
 	done
 
 _RockTunnel1FCooltrainerF2EndBattleText::
-	text "Ik ben door mijn" ; "I'm"
-	line "#MON heen!" ; "out of #MON!"
+	text "Geen" ; "I'm"
+	line "#MON meer!" ; "out of #MON!"
 	prompt
 
 _RockTunnel1FCooltrainerF2AfterBattleText::
@@ -100,8 +101,8 @@ _RockTunnel1FCooltrainerF3BattleText::
 	done
 
 _RockTunnel1FCooltrainerF3EndBattleText::
-	text "Jij speelt het" ; "You"
-	line "hard!" ; "play hard!"
+	text "Jij" ; "You"
+	line "speelt het hard!" ; "play hard!"
 	prompt
 
 _RockTunnel1FCooltrainerF3AfterBattleText::

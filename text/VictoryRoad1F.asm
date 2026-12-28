@@ -5,8 +5,8 @@ _VictoryRoad1FCooltrainerFBattleText::
 	done
 
 _VictoryRoad1FCooltrainerFEndBattleText::
-	text "Ik heb" ; "I"
-	line "verloren!" ; "lost out!"
+	text "Ik" ; "I"
+	line "heb verloren!" ; "lost out!"
 	prompt
 
 _VictoryRoad1FCooltrainerFAfterBattleText::
@@ -22,8 +22,8 @@ _VictoryRoad1FCooltrainerMBattleText::
 	done
 
 _VictoryRoad1FCooltrainerMEndBattleText::
-	text "Ik had" ; "I"
-	line "een kans..." ; "had a chance..."
+	text "Ik" ; "I"
+	line "had een kans..." ; "had a chance..."
 	prompt
 
 _VictoryRoad1FCooltrainerMAfterBattleText::

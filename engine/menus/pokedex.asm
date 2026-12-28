@@ -336,10 +336,10 @@ DrawPokedexVerticalLine:
 	ret
 
 PokedexSeenText:
-	db "GEZIEN@" ; "SEEN@"
+	db "GEZ@" ; "SEEN@"
 
 PokedexOwnText:
-	db "BEZIT@" ; "OWN@"
+	db "BEZ@" ; "OWN@"
 
 PokedexContentsText:
 	db "INHOUD@" ; "CONTENTS@"
@@ -349,7 +349,7 @@ PokedexMenuItemsText:
 	next "GIL" ; "CRY"
 	next "GBD" ; "AREA"
 	next "PRNT" ; "PRNT"
-	next "SLUIT@" ; "QUIT@"
+	next "STOP@" ; "QUIT@"
 
 Pokedex_PlacePokemonList:
 	xor a

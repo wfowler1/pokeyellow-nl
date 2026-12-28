@@ -28,9 +28,8 @@ _SSAnne2FRoomsGentleman1BattleText::
 	done
 
 _SSAnne2FRoomsGentleman1EndBattleText::
-	text "Goed gevecht!" ; "Good"
-	line "Ah, ik voel me" ; "fight! Ah, I feel"
-	cont "weer jong!" ; "young again!"
+	text "Goed zo! Ah," ; "Good"
+	line "ik voel me jong!" ; "fight! Ah, I feel"
 	prompt
 
 _SSAnne2FRoomsGentleman1AfterBattleText::

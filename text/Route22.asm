@@ -1,6 +1,6 @@
 _Route22Rival1DefeatedText::
-	text "Awww! Je had" ; "Awww!"
-	line "gewoon geluk!" ; "You just lucked"
+	text "Awww! Je" ; "Awww!"
+	line "had gewoon geluk!" ; "You just lucked"
 	prompt
 
 _Route22Rival1VictoryText::

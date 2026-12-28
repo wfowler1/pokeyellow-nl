@@ -48,9 +48,8 @@ _ViridianForestYoungster4BattleText::
 	done
 
 _ViridianForestYoungster4EndBattleText::
-	text "Ik geef op!" ; "I"
-	line "Je bent hier" ; "give! You're good"
-	cont "goed in!" ; "at this!"
+	text "Ik" ; "I"
+	line "geef op! Goed zo!" ; "give! You're good"
 	prompt
 
 _ViridianForestYoungster4AfterBattleText::
@@ -87,8 +86,8 @@ _ViridianForestYoungster5BattleText::
 	done
 
 _ViridianForestYoungster5EndBattleText::
-	text "Na alles wat" ; "After"
-	line "ik heb gedaan..." ; "all I did..."
+	text "Na" ; "After"
+	line "dit alles..." ; "all I did..."
 	prompt
 
 _ViridianForestYoungster5AfterBattleText::

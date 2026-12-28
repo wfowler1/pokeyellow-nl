@@ -98,8 +98,8 @@ _ViridianGymCooltrainerM1BattleText::
 	done
 
 _ViridianGymCooltrainerM1EndBattleText::
-	text "Ik heb geen" ; "I"
-	line "energie meer!" ; "ran out of gas!"
+	text "Ik" ; "I"
+	line "ben m'n puf kwijt!" ; "ran out of gas!"
 	prompt
 
 _ViridianGymCooltrainerM1AfterBattleText::
@@ -132,8 +132,8 @@ _ViridianGymRocker1BattleText::
 	done
 
 _ViridianGymRocker1EndBattleText::
-	text "Je bent in per-" ; "You are in"
-	line "fecte harmonie!" ; "perfect harmony!"
+	text "Perfecte" ; "You are in"
+	line "harmonie!" ; "perfect harmony!"
 	prompt
 
 _ViridianGymRocker1AfterBattleText::
@@ -149,7 +149,8 @@ _ViridianGymHiker2BattleText::
 	done
 
 _ViridianGymHiker2EndBattleText::
-	text "Hatsjoe!" ; "Atcho!"
+	text "Ha-" ; "Atcho!"
+	line "tsjoe!"
 	prompt
 
 _ViridianGymHiker2AfterBattleText::
@@ -165,8 +166,8 @@ _ViridianGymCooltrainerM2BattleText::
 	done
 
 _ViridianGymCooltrainerM2EndBattleText::
-	text "Ik verloor" ; "I"
-	line "mijn grip!" ; "lost my grip!"
+	text "Ik" ; "I"
+	line "verloor m'n grip!" ; "lost my grip!"
 	prompt
 
 _ViridianGymCooltrainerM2AfterBattleText::
@@ -217,8 +218,8 @@ _ViridianGymCooltrainerM3BattleText::
 	done
 
 _ViridianGymCooltrainerM3EndBattleText::
-	text "Ik ben" ; "I"
-	line "verslagen?" ; "was beaten?"
+	text "Ik" ; "I"
+	line "ben verslagen?" ; "was beaten?"
 	prompt
 
 _ViridianGymCooltrainerM3AfterBattleText::

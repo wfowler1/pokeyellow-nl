@@ -23,7 +23,7 @@ _Route12Fisher1BattleText::
 	done
 
 _Route12Fisher1EndBattleText::
-	text "Tsh! Het is maar" ; "Tch!"
+	text "Tsh! Maar" ; "Tch!"
 	line "een kleintje!" ; "Just a small fry!"
 	prompt
 
@@ -70,7 +70,8 @@ _Route12SuperNerdBattleText::
 	done
 
 _Route12SuperNerdEndBattleText::
-	text "De stekker eruit!" ; "Unplugged!"
+	text "De stekker" ; "Unplugged!"
+	line "eruit!"
 	prompt
 
 _Route12SuperNerdAfterBattleText::

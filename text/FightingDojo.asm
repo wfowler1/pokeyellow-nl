@@ -13,7 +13,7 @@ _FightingDojoKarateMasterText::
 	done
 
 _FightingDojoKarateMasterDefeatedText::
-	text "Huwaa!" ; "Hwa!"
+	text "Huwa!" ; "Hwa!"
 	line "Arrg! Verslagen!" ; "Arrgh! Beaten!"
 	prompt
 
@@ -47,8 +47,8 @@ _FightingDojoBlackbelt1BattleText::
 	done
 
 _FightingDojoBlackbelt1EndBattleText::
-	text "Ik geef" ; "I give"
-	line "op!" ; "up!"
+	text "Ik" ; "I give"
+	line "geef op!" ; "up!"
 	prompt
 
 _FightingDojoBlackbelt1AfterBattleText::
@@ -83,8 +83,8 @@ _FightingDojoBlackbelt3BattleText::
 	done
 
 _FightingDojoBlackbelt3EndBattleText::
-	text "Jij! Gekneusde" ; "Yow!"
-	line "vingers!" ; "Stubbed fingers!"
+	text "Ai!" ; "Yow!"
+	line "Gekneusde vinger!" ; "Stubbed fingers!"
 	prompt
 
 _FightingDojoBlackbelt3AfterBattleText::

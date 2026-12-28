@@ -14,8 +14,8 @@ _PokemonTowerJessieJamesText2::
 	done
 
 _PokemonTowerJessieJamesText3::
-	text "Je zal hier spijt" ; "You"
-	line "van krijgen!" ; "will regret this!"
+	text "Je krijgt" ; "You"
+	line "hier spijt van!" ; "will regret this!"
 	prompt
 
 _PokemonTowerJessieJamesText4::
