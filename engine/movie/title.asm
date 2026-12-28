@@ -119,7 +119,7 @@ DisplayTitleScreen:
 
 ; place tiles for title screen copyright
 .WriteCopyrightTiles
-	hlcoord 1, 17
+	hlcoord 2, 17
 	ld de, .tileScreenCopyrightTiles
 .titleScreenCopyrightTilesLoop
 	ld a, [de]
@@ -258,9 +258,9 @@ LoadCopyrightTiles:
 	jp PlaceString
 
 CopyrightTextString:
-	db   $60,$61,$62,$63,$7c,$7d,$64,$7f,$65,$66,$67,$68,$69,$6a             ; ©1995-2026  Nintendo
-	next $60,$61,$62,$63,$7c,$7d,$64,$7f,$6b,$6c,$6d,$6e,$6f,$70,$71,$72     ; ©1995-2026  Creatures inc.
-	next $60,$61,$62,$63,$7c,$7d,$64,$7f,$73,$74,$75,$76,$77,$78,$79,$7a,$7b ; ©1995-2026  GAME FREAK inc.
+	db   $60,$61,$62,$63,$7c,$7d,$64,$7f,$65,$66,$67,$68,$69,$6a             ; ©1995-2027  Nintendo
+	next $60,$61,$62,$63,$7c,$7d,$64,$7f,$6b,$6c,$6d,$6e,$6f,$70,$71,$72     ; ©1995-2027  Creatures inc.
+	next $60,$61,$62,$63,$7c,$7d,$64,$7f,$73,$74,$75,$76,$77,$78,$79,$7a,$7b ; ©1995-2027  GAME FREAK inc.
 	db   "@"
 
 TitleScreen_PlayPikachuPCM:
