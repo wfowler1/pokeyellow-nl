@@ -43,7 +43,7 @@ Trade_PrintEnemyMonInfoText:
 	jp PrintNumber
 
 Trade_MonInfoText:
-	db   "──№<DOT>" ; "──№<DOT>"
+	db   "──№." ; "──№<DOT>"
 	next ""
 	next "OT/" ; "OT/"
-	next "<ID>№<DOT>@" ; "<ID>№<DOT>@"
+	next "<ID>№.@" ; "<ID>№<DOT>@"
