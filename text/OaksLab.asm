@@ -420,7 +420,7 @@ _OaksLabRivalLeaveItAllToMeText::
 	para "Ik zal haar zeggen" ; "I'll tell her not"
 	line "om er jou geen" ; "to lend you one,"
 	cont "te lenen," ; "<PLAYER>! Hahaha!"
-	cont "<PLAYER>! Hahaha!"
+	cont "<PLAYER>! Hahaha!" ; "<PLAYER>! Hahaha!"
 	done
 
 _OaksLabScientistText::

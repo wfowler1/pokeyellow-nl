@@ -23,8 +23,8 @@ _Route14CooltrainerM2BattleText::
 	done
 
 _Route14CooltrainerM2EndBattleText::
-	text "Nog niet" ; "Not"
-	line "klaar!" ; "ready yet!"
+	text "Nog" ; "Not"
+	line "niet klaar!" ; "ready yet!"
 	prompt
 
 _Route14CooltrainerM2AfterBattleText::
@@ -58,8 +58,8 @@ _Route14CooltrainerM4BattleText::
 	done
 
 _Route14CooltrainerM4EndBattleText::
-	text "In vlammen" ; "Shot"
-	line "neergehaald!" ; "down in flames!"
+	text "In" ; "Shot"
+	line "vuur en vlam!" ; "down in flames!"
 	prompt
 
 _Route14CooltrainerM4AfterBattleText::
@@ -74,8 +74,8 @@ _Route14CooltrainerM5BattleText::
 	done
 
 _Route14CooltrainerM5EndBattleText::
-	text "Waarom? Waarom" ; "Why?"
-	line "heb ik verloren?" ; "Why'd I lose?"
+	text "Waa-" ; "Why?"
+	line "rom verloor ik?" ; "Why'd I lose?"
 	prompt
 
 _Route14CooltrainerM5AfterBattleText::
@@ -107,8 +107,8 @@ _Route14Biker1BattleText::
 	done
 
 _Route14Biker1EndBattleText::
-	text "Arrg! Verloren!" ; "Arrg!"
-	line "Opzouten!" ; "Lost! Get lost!"
+	text "Arrg!" ; "Arrg!"
+	line "Verloren! Ga weg!" ; "Lost! Get lost!"
 	prompt
 
 _Route14Biker1AfterBattleText::
@@ -138,7 +138,8 @@ _Route14Biker3BattleText::
 	done
 
 _Route14Biker3EndBattleText::
-	text "Uit de bocht!" ; "Wipe out!"
+	text "Uit de" ; "Wipe out!"
+	line "bocht!"
 	prompt
 
 _Route14Biker3AfterBattleText::

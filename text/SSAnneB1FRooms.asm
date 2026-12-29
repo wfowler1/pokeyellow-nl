@@ -11,8 +11,8 @@ _SSAnneB1FRoomsSailor1BattleText::
 	done
 
 _SSAnneB1FRoomsSailor1EndBattleText::
-	text "Juist! Goed" ; "Right!"
-	line "gevecht, maat!" ; "Good fight, mate!"
+	text "Juist!" ; "Right!"
+	line "Goed gedaan maat!" ; "Good fight, mate!"
 	prompt
 
 _SSAnneB1FRoomsSailor1AfterBattleText::
@@ -28,8 +28,8 @@ _SSAnneB1FRoomsSailor2BattleText::
 	done
 
 _SSAnneB1FRoomsSailor2EndBattleText::
-	text "Je energie deed" ; "Your"
-	line "me zinken!" ; "spirit sank me!"
+	text "Wat een" ; "Your"
+	line "energie!" ; "spirit sank me!"
 	prompt
 
 _SSAnneB1FRoomsSailor2AfterBattleText::
@@ -45,8 +45,8 @@ _SSAnneB1FRoomsSailor3BattleText::
 	done
 
 _SSAnneB1FRoomsSailor3EndBattleText::
-	text "Oké, je bent" ; "OK, "
-	line "niet slecht." ; "you're not bad."
+	text "Oké, je" ; "OK, "
+	line "bent niet slecht." ; "you're not bad."
 	prompt
 
 _SSAnneB1FRoomsSailor3AfterBattleText::
@@ -79,8 +79,8 @@ _SSAnneB1FRoomsSailor5BattleText::
 	done
 
 _SSAnneB1FRoomsSailor5EndBattleText::
-	text "Argh! Verslagen" ; "Argh!"
-	line "door een kind!" ; "Beaten by a kid!"
+	text "Argh!" ; "Argh!"
+	line "Door een kind!" ; "Beaten by a kid!"
 	prompt
 
 _SSAnneB1FRoomsSailor5AfterBattleText::
@@ -98,9 +98,8 @@ _SSAnneB1FRoomsFisherBattleText::
 	done
 
 _SSAnneB1FRoomsFisherEndBattleText::
-	text "Verdorie! Ik" ; "Darn!"
-	line "liet die" ; "I let that one"
-	cont "ontsnappen!" ; "get away!"
+	text "Verdorie!" ; "Darn!"
+	line "Ik liet 'm gaan!" ; "I let that one"
 	prompt
 
 _SSAnneB1FRoomsFisherAfterBattleText::

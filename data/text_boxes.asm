@@ -76,7 +76,7 @@ SafariZoneBattleMenuText:
 SwitchStatsCancelText:
 	db   "WISSEL" ; "SWITCH"
 	next "STATS" ; "STATS"
-	next "SLUITEN@" ; "CANCEL@"
+	next "SLUIT@" ; "CANCEL@"
 
 JapaneseAhText:
 	db "アッ！@" ; "アッ！@"

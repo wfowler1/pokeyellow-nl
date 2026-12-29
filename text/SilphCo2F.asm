@@ -38,8 +38,8 @@ _SilphCo2FScientist1BattleText::
 	done
 
 _SilphCo2FScientist1EndBattleText::
-	text "Hoe wist je" ; "How"
-	line "dat ik een" ; "did you know I"
+	text "Hoe wist" ; "How"
+	line "je dat ik een" ; "did you know I"
 	cont "ROCKET was?" ; "was a ROCKET?"
 	prompt
 
@@ -89,7 +89,8 @@ _SilphCo2FRocket2BattleText::
 	done
 
 _SilphCo2FRocket2EndBattleText::
-	text "Ik heb gefaald!" ; "I goofed!"
+	text "Ik heb" ; "I goofed!"
+	line "gefaald!"
 	prompt
 
 _SilphCo2FRocket2AfterBattleText::

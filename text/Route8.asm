@@ -20,8 +20,8 @@ _Route8Gambler1BattleText::
 	done
 
 _Route8Gambler1EndBattleText::
-	text "Verdikkie! Te laag" ; "Drat!"
-	line "gegooid!" ; "Came up short!"
+	text "Verdikkie!" ; "Drat!"
+	line "Te laag gegooid!" ; "Came up short!"
 	prompt
 
 _Route8Gambler1AfterBattleText::
@@ -35,8 +35,8 @@ _Route8SuperNerd2BattleText::
 	done
 
 _Route8SuperNerd2EndBattleText::
-	text "Het is niet" ; "It's"
-	line "logisch!" ; "not logical!"
+	text "Het is" ; "It's"
+	line "niet logisch!" ; "not logical!"
 	prompt
 
 _Route8SuperNerd2AfterBattleText::
@@ -51,7 +51,8 @@ _Route8CooltrainerF1BattleText::
 	done
 
 _Route8CooltrainerF1EndBattleText::
-	text "Waarom? Waarom??" ; "Why? Why??"
+	text "Waarom?" ; "Why? Why??"
+	line "Waarom??"
 	prompt
 
 _Route8CooltrainerF1AfterBattleText::
@@ -67,8 +68,8 @@ _Route8SuperNerd3BattleText::
 	done
 
 _Route8SuperNerd3EndBattleText::
-	text "Ik hou het bij" ; "I'll"
-	line "school." ; "stay with school."
+	text "Ik hou" ; "I'll"
+	line "het bij school." ; "stay with school."
 	prompt
 
 _Route8SuperNerd3AfterBattleText::
@@ -99,8 +100,8 @@ _Route8CooltrainerF3BattleText::
 	done
 
 _Route8CooltrainerF3EndBattleText::
-	text "Kijk nou wat je" ; "Look what"
-	line "doet!" ; "you did!"
+	text "Kijk wat je" ; "Look what"
+	line "hebt gedaan!" ; "you did!"
 	prompt
 
 _Route8CooltrainerF3AfterBattleText::
@@ -116,8 +117,8 @@ _Route8Gambler2BattleText::
 	done
 
 _Route8Gambler2EndBattleText::
-	text "De hoofdprijs" ; "Missed"
-	line "gemist!" ; "the big score!"
+	text "De grote" ; "Missed"
+	line "prijs gemist!" ; "the big score!"
 	prompt
 
 _Route8Gambler2AfterBattleText::

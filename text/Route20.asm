@@ -47,8 +47,8 @@ _Route20Swimmer4BattleText::
 	done
 
 _Route20Swimmer4EndBattleText::
-	text "Überhaupt geen" ; "No"
-	line "medelijden!" ; "mercy at all!"
+	text "Geen" ; "No"
+	line "medelijden hier!" ; "mercy at all!"
 	prompt
 
 _Route20Swimmer4AfterBattleText::
@@ -108,8 +108,8 @@ _Route20Swimmer7BattleText::
 	done
 
 _Route20Swimmer7EndBattleText::
-	text "Blijf van mijn" ; "Don't"
-	line "parels af!" ; "touch my pearls!"
+	text "Blijf" ; "Don't"
+	line "van m'n parels af!" ; "touch my pearls!"
 	prompt
 
 _Route20Swimmer7AfterBattleText::
@@ -124,8 +124,8 @@ _Route20Swimmer8BattleText::
 	done
 
 _Route20Swimmer8EndBattleText::
-	text "Ik ben zo" ; "I'm"
-	line "teleurgesteld!" ; "so disappointed!"
+	text "Ik" ; "I'm"
+	line "baal hiervan!" ; "so disappointed!"
 	prompt
 
 _Route20Swimmer8AfterBattleText::

@@ -28,7 +28,8 @@ _LancesRoomLanceBeforeBattleText::
 	done
 
 _LancesRoomLanceEndBattleText::
-	text "En dat was dat!" ; "That's it!"
+	text "En dat was" ; "That's it!"
+	line "dat!"
 
 	para "Ik geef het niet" ; "I hate to admit"
 	line "graag toe, maar" ; "it, but you are a"

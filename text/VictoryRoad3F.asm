@@ -5,8 +5,8 @@ _VictoryRoad3FCooltrainerM1BattleText::
 	done
 
 _VictoryRoad3FCooltrainerM1EndBattleText::
-	text "De geruchten" ; "The"
-	line "waren waar!" ; "rumors were true!"
+	text "Het" ; "The"
+	line "gerucht was waar!" ; "rumors were true!"
 	prompt
 
 _VictoryRoad3FCooltrainerM1AfterBattleText::
@@ -22,8 +22,8 @@ _VictoryRoad3FCooltrainerF1BattleText::
 	done
 
 _VictoryRoad3FCooltrainerF1EndBattleText::
-	text "Ik ben" ; "I'm"
-	line "woedend!" ; "furious!"
+	text "Ik" ; "I'm"
+	line "ben woedend!" ; "furious!"
 	prompt
 
 _VictoryRoad3FCooltrainerF1AfterBattleText::
@@ -38,8 +38,8 @@ _VictoryRoad3FCooltrainerM2BattleText::
 	done
 
 _VictoryRoad3FCooltrainerM2EndBattleText::
-	text "Ik kan het" ; "I"
-	line "niet geloven!" ; "don't believe it!"
+	text "On-" ; "I"
+	line "gelofelijk!" ; "don't believe it!"
 	prompt
 
 _VictoryRoad3FCooltrainerM2AfterBattleText::

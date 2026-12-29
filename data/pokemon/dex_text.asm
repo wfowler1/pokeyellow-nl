@@ -5,7 +5,7 @@ _BulbasaurDexEntry::
 
 	page "In de knop op de" ; "In the bulb on"
 	next "rug wordt energie" ; "its back, it"
-	next "opgeslagen." ; "stores energy"
+	next "opgeslagen" ; "stores energy"
 	dex
 
 _IvysaurDexEntry::
@@ -15,7 +15,7 @@ _IvysaurDexEntry::
 
 	page "en verspreidt een" ; "It gives off an"
 	next "aroma zodra deze" ; "aroma when it is"
-	next "kan gaan bloeien." ; "ready to bloom"
+	next "kan gaan bloeien" ; "ready to bloom"
 	dex
 
 _VenusaurDexEntry::
@@ -25,7 +25,7 @@ _VenusaurDexEntry::
 
 	page "wordt geabsorbeerd" ; "The sunlight is"
 	next "en gebruikt als" ; "then absorbed and"
-	next "bron van energie." ; "used for energy"
+	next "bron van energie" ; "used for energy"
 	dex
 
 _CharmanderDexEntry::
@@ -35,7 +35,7 @@ _CharmanderDexEntry::
 
 	page "brandt. Je kan het" ; "it burns. You can"
 	next "alleen op stille" ; "only hear it in"
-	next "plekken horen." ; "quiet places"
+	next "plekken horen" ; "quiet places"
 	dex
 
 _CharmeleonDexEntry::
@@ -45,7 +45,7 @@ _CharmeleonDexEntry::
 
 	page "Soms worden dan" ; "excited, it may"
 	next "blauwwitte vlammen" ; "blow out bluish-"
-	next "uitgeblazen." ; "white flames"
+	next "uitgeblazen" ; "white flames"
 	dex
 
 _CharizardDexEntry::
@@ -55,7 +55,7 @@ _CharizardDexEntry::
 
 	page "vlam op het puntje" ; "flame at the tip"
 	next "van de staart" ; "of its tail burns"
-	next "intenser branden." ; "more intensely"
+	next "intenser branden" ; "more intensely"
 	dex
 
 _SquirtleDexEntry::
@@ -65,7 +65,7 @@ _SquirtleDexEntry::
 
 	page "ter is. Trekt zich" ; "Withdraws into"
 	next "in het schild te-" ; "its shell when in"
-	next "rug bij gevaar." ; "danger"
+	next "rug bij gevaar" ; "danger"
 	dex
 
 _WartortleDexEntry::
@@ -75,7 +75,7 @@ _WartortleDexEntry::
 
 	page "De staart blijft" ; "its tail will"
 	next "echter een klein" ; "still stick out a"
-	next "stukje uitsteken." ; "little bit"
+	next "stukje uitsteken" ; "little bit"
 	dex
 
 _BlastoiseDexEntry::
@@ -85,7 +85,7 @@ _BlastoiseDexEntry::
 
 	page "ter geschoten met" ; "with even more"
 	next "meer kracht dan" ; "force than a fire"
-	next "een brandslang." ; "hose"
+	next "een brandslang" ; "hose"
 	dex
 
 _CaterpieDexEntry::
@@ -95,7 +95,7 @@ _CaterpieDexEntry::
 
 	page "scheiden als je de" ; "release a horrible"
 	next "voelspriet op het" ; "stink to protect"
-	next "hoofd aanraakt." ; "itself"
+	next "hoofd aanraakt" ; "itself"
 	dex
 
 _MetapodDexEntry::
@@ -105,7 +105,7 @@ _MetapodDexEntry::
 
 	page "springt deze #-" ; "impact may cause"
 	next "MON er bij harde" ; "it to pop out of"
-	next "klappen soms uit." ; "its shell"
+	next "klappen soms uit" ; "its shell"
 	dex
 
 _ButterfreeDexEntry::
@@ -115,7 +115,7 @@ _ButterfreeDexEntry::
 
 	page "Hierdoor kan het" ; "water. This"
 	next "door de regen" ; "allows it to fly"
-	next "vliegen." ; "in the rain"
+	next "vliegen" ; "in the rain"
 	dex
 
 _WeedleDexEntry::
@@ -125,7 +125,7 @@ _WeedleDexEntry::
 
 	page "#MON verstopt" ; "hides in grass"
 	next "in gras om blad-" ; "and bushes where"
-	next "eren te eten." ; "it eats leaves"
+	next "eren te eten" ; "it eats leaves"
 	dex
 
 _KakunaDexEntry::
@@ -135,7 +135,7 @@ _KakunaDexEntry::
 
 	page "uitgestoken angel" ; "may stick out its"
 	next "de tegenstander" ; "stinger and poison"
-	next "vergiftigen." ; "its enemy"
+	next "vergiftigen" ; "its enemy"
 	dex
 
 _BeedrillDexEntry::
@@ -145,7 +145,7 @@ _BeedrillDexEntry::
 
 	page "staart om tegen-" ; "tail. They are"
 	next "standers herhaal-" ; "used to jab its"
-	next "delijk te steken." ; "enemy repeatedly"
+	next "delijk te steken" ; "enemy repeatedly"
 	dex
 
 _PidgeyDexEntry::
@@ -155,7 +155,7 @@ _PidgeyDexEntry::
 
 	page "ming veelal zand" ; "sand to protect"
 	next "op in plaats van" ; "itself rather"
-	next "terug te vechten." ; "than fight back"
+	next "terug te vechten" ; "than fight back"
 	dex
 
 _PidgeottoDexEntry::
@@ -165,7 +165,7 @@ _PidgeottoDexEntry::
 
 	page "door het territo-" ; "flies around its"
 	next "rium om prooien te" ; "large territory in"
-	next "vinden." ; "search of prey"
+	next "vinden" ; "search of prey"
 	dex
 
 _PidgeotDexEntry::
@@ -175,7 +175,7 @@ _PidgeotDexEntry::
 
 	page "klauwen zijn ge-" ; "Its large talons"
 	next "vreesd als gemene" ; "are feared as"
-	next "wapens." ; "wicked weapons"
+	next "wapens" ; "wicked weapons"
 	dex
 
 _RattataDexEntry::
@@ -185,7 +185,7 @@ _RattataDexEntry::
 
 	page "leven er minstens" ; "one, it is certain"
 	next "40 meer nabij in" ; "that 40 more live"
-	next "het gebied." ; "in the area"
+	next "het gebied" ; "in the area"
 	dex
 
 _RaticateDexEntry::
@@ -195,7 +195,7 @@ _RaticateDexEntry::
 
 	page "en kan RATICATE in" ; "it can swim in"
 	next "rivieren zwemmen" ; "rivers and hunt"
-	next "en jagen." ; "for prey"
+	next "en jagen" ; "for prey"
 	dex
 
 _SpearowDexEntry::
@@ -205,7 +205,7 @@ _SpearowDexEntry::
 
 	page "rondvliegen om het" ; "very fast to"
 	next "territorium te be-" ; "protect its ter-"
-	next "schermen." ; "ritory"
+	next "schermen" ; "ritory"
 	dex
 
 _FearowDexEntry::
@@ -215,7 +215,7 @@ _FearowDexEntry::
 
 	page "vliegt deze #-" ; "senses danger, it"
 	next "MON meteen omhoog" ; "flies high and"
-	next "om te vluchten." ; "away, instantly"
+	next "om te vluchten" ; "away, instantly"
 	dex
 
 _EkansDexEntry::
@@ -225,7 +225,7 @@ _EkansDexEntry::
 
 	page "wikkelt het lijf" ; "it wraps its long"
 	next "zich om boomtak-" ; "body around tree"
-	next "ken om te rusten." ; "branches to rest"
+	next "ken om te rusten" ; "branches to rest"
 	dex
 
 _ArbokDexEntry::
@@ -235,7 +235,7 @@ _ArbokDexEntry::
 
 	page "de buik van deze" ; "studied. Six"
 	next "#MON zijn zes" ; "variations have"
-	next "variaties ontdekt." ; "been confirmed"
+	next "variaties ontdekt" ; "been confirmed"
 	dex
 
 _PikachuDexEntry::
@@ -245,7 +245,7 @@ _PikachuDexEntry::
 
 	page "ten. Als je eraan" ; "If you yank its"
 	next "trekt, word je" ; "tail, it will try"
-	next "gebeten." ; "to bite you"
+	next "gebeten" ; "to bite you"
 	dex
 
 _RaichuDexEntry::
@@ -255,7 +255,7 @@ _RaichuDexEntry::
 
 	page "RAICHU opgewonden." ; "becomes feisty."
 	next "Gloeit daarnaast" ; "It also glows in"
-	next "in het donker." ; "the dark"
+	next "in het donker" ; "the dark"
 	dex
 
 _SandshrewDexEntry::
@@ -265,7 +265,7 @@ _SandshrewDexEntry::
 
 	page "het 's nachts koud" ; "hide is said to"
 	next "is met een fijne" ; "become coated with"
-	next "dauw bedekt wordt." ; "a fine dew"
+	next "dauw bedekt wordt" ; "a fine dew"
 	dex
 
 _SandslashDexEntry::
@@ -275,7 +275,7 @@ _SandslashDexEntry::
 
 	page "een breuk beginnen" ; "If broken, they"
 	next "ze een dag later" ; "start to grow back"
-	next "terug te groeien." ; "in a day"
+	next "terug te groeien" ; "in a day"
 	dex
 
 _NidoranFDexEntry::
@@ -285,7 +285,7 @@ _NidoranFDexEntry::
 
 	page "uit: de kleine" ; "fight. Beware, its"
 	next "hoorns scheiden" ; "small horns"
-	next "gif af." ; "secrete venom"
+	next "gif af" ; "secrete venom"
 	dex
 
 _NidorinaDexEntry::
@@ -295,7 +295,7 @@ _NidorinaDexEntry::
 
 	page "getrokken. Dit is" ; "retract."
 	next "een bewijs van" ; "This is proof that"
-	next "ontspanning." ; "it is relaxed"
+	next "ontspanning" ; "it is relaxed"
 	dex
 
 _NidoqueenDexEntry::
@@ -305,7 +305,7 @@ _NidoqueenDexEntry::
 
 	page "Het lijkt erop dat" ; "It appears that"
 	next "de schubben in cy-" ; "the scales grow"
-	next "cli groeien." ; "in cycles"
+	next "cli groeien" ; "in cycles"
 	dex
 
 _NidoranMDexEntry::
@@ -315,7 +315,7 @@ _NidoranMDexEntry::
 
 	page "vaar valt deze" ; "senses danger, it"
 	next "#MON met een" ; "will attack with a"
-	next "giftige angel aan." ; "poisonous sting"
+	next "giftige angel aan" ; "poisonous sting"
 	dex
 
 _NidorinoDexEntry::
@@ -325,7 +325,7 @@ _NidorinoDexEntry::
 
 	page "ken wordt, lekt" ; "an enemy, the"
 	next "het gif er door de" ; "impact makes the"
-	next "impact uit." ; "poison leak out"
+	next "impact uit" ; "poison leak out"
 	dex
 
 _NidokingDexEntry::
@@ -335,7 +335,7 @@ _NidokingDexEntry::
 
 	page "zijn zo hard dat" ; "Its horns are so"
 	next "deze diamant kun-" ; "hard, they can"
-	next "nen doorboren." ; "pierce a diamond"
+	next "nen doorboren" ; "pierce a diamond"
 	dex
 
 _ClefairyDexEntry::
@@ -345,7 +345,7 @@ _ClefairyDexEntry::
 
 	page "ze niet vaak ver-" ; "are thought to be"
 	next "schijnen, lijken" ; "rare, as they do"
-	next "ze zeldzaam." ; "not appear often"
+	next "ze zeldzaam" ; "not appear often"
 	dex
 
 _ClefableDexEntry::
@@ -355,7 +355,7 @@ _ClefableDexEntry::
 
 	page "Het is een soort" ; "It is a kind of"
 	next "fee die maar zel-" ; "fairy, rarely seen"
-	next "den wordt gezien." ; "by people"
+	next "den wordt gezien" ; "by people"
 	dex
 
 _VulpixDexEntry::
@@ -365,7 +365,7 @@ _VulpixDexEntry::
 
 	page "opgroeit, splitsen" ; "grows, the tails"
 	next "de staarten in" ; "split and form"
-	next "nieuwe varianten." ; "more tails"
+	next "nieuwe varianten" ; "more tails"
 	dex
 
 _NinetalesDexEntry::
@@ -375,7 +375,7 @@ _NinetalesDexEntry::
 
 	page "enigd en gereïn-" ; "were united and"
 	next "carneerd als deze" ; "reincarnated as"
-	next "#MON." ; "this #MON"
+	next "#MON" ; "this #MON"
 	dex
 
 _JigglypuffDexEntry::
@@ -385,7 +385,7 @@ _JigglypuffDexEntry::
 
 	page "waarna een aange-" ; "sings a pleasing"
 	next "name melodie ze in" ; "melody that lulls"
-	next "slaap zingt." ; "the foe to sleep"
+	next "slaap zingt" ; "the foe to sleep"
 	dex
 
 _WigglytuffDexEntry::
@@ -395,7 +395,7 @@ _WigglytuffDexEntry::
 
 	page "ademen kan WIGGLY-" ; "it can continue"
 	next "TUFF zichzelf ein-" ; "to inflate itself"
-	next "deloos opblazen." ; "without limit"
+	next "deloos opblazen" ; "without limit"
 	dex
 
 _ZubatDexEntry::
@@ -405,7 +405,7 @@ _ZubatDexEntry::
 
 	page "werken als sonar" ; "as a sonar used"
 	next "om objecten in de" ; "to check for ob-"
-	next "weg te vinden." ; "jects in its way"
+	next "weg te vinden" ; "jects in its way"
 	dex
 
 _GolbatDexEntry::
@@ -415,7 +415,7 @@ _GolbatDexEntry::
 
 	page "scherpe hoektanden" ; "Its sharp fangs"
 	next "wordt gebeten en" ; "are used to bite"
-	next "bloed gezogen." ; "and suck blood"
+	next "bloed gezogen" ; "and suck blood"
 	dex
 
 _OddishDexEntry::
@@ -425,7 +425,7 @@ _OddishDexEntry::
 
 	page "ODDISH die je uit" ; "to yank it out of"
 	next "de grond trekt" ; "the ground, it"
-	next "gilt afgrijselijk." ; "shrieks horribly"
+	next "gilt afgrijselijk" ; "shrieks horribly"
 	dex
 
 _GloomDexEntry::
@@ -435,7 +435,7 @@ _GloomDexEntry::
 
 	page "mensen vindt die" ; "1,000 people enjoy"
 	next "stank heerlijk" ; "sniffing its nose-"
-	next "ruiken." ; "bending stink"
+	next "ruiken" ; "bending stink"
 	dex
 
 _VileplumeDexEntry::
@@ -445,7 +445,7 @@ _VileplumeDexEntry::
 
 	page "verspreiden. Dit" ; "poisonous pollen."
 	next "flapperen is ont-" ; "The flapping sound"
-	next "zettend luid." ; "is very loud"
+	next "zettend luid" ; "is very loud"
 	dex
 
 _ParasDexEntry::
@@ -455,7 +455,7 @@ _ParasDexEntry::
 
 	page "op de rug absorbe-" ; "mushrooms on its"
 	next "ren de meeste voe-" ; "back absorb most"
-	next "dingsstoffen." ; "of the nutrition"
+	next "dingsstoffen" ; "of the nutrition"
 	dex
 
 _ParasectDexEntry::
@@ -465,7 +465,7 @@ _ParasectDexEntry::
 
 	page "paddenstoelen, die" ; "on its back. They"
 	next "al het denken lij-" ; "appear to do all"
-	next "ken te doen." ; "the thinking"
+	next "ken te doen" ; "the thinking"
 	dex
 
 _VenonatDexEntry::
@@ -475,7 +475,7 @@ _VenonatDexEntry::
 
 	page "te zien dat het" ; "can see that they"
 	next "clusters van vele" ; "are clusters of"
-	next "kleine ogen zijn." ; "many tiny eyes"
+	next "kleine ogen zijn" ; "many tiny eyes"
 	dex
 
 _VenomothDexEntry::
@@ -485,7 +485,7 @@ _VenomothDexEntry::
 
 	page "verwijderen. Bij" ; "They also contain"
 	next "contact lekt er" ; "poison that leaks"
-	next "ook gif uit." ; "out on contact"
+	next "ook gif uit" ; "out on contact"
 	dex
 
 _DiglettDexEntry::
@@ -495,7 +495,7 @@ _DiglettDexEntry::
 
 	page "dergronds, maar" ; "underground,"
 	next "verschijnt soms in" ; "though it may pop"
-	next "een grot." ; "up in caves"
+	next "een grot" ; "up in caves"
 	dex
 
 _DugtrioDexEntry::
@@ -505,7 +505,7 @@ _DugtrioDexEntry::
 
 	page "Sommige mensen" ; "Due to this, some"
 	next "denken dat het" ; "people think it's"
-	next "een aardbeving is." ; "an earthquake"
+	next "een aardbeving is" ; "an earthquake"
 	dex
 
 _MeowthDexEntry::
@@ -515,7 +515,7 @@ _MeowthDexEntry::
 
 	page "dingen. Kan niet" ; "and shiny things."
 	next "ophouden ze op te" ; "It can't stop from"
-	next "rapen." ; "picking them up"
+	next "rapen" ; "picking them up"
 	dex
 
 _PersianDexEntry::
@@ -525,7 +525,7 @@ _PersianDexEntry::
 
 	page "met alle elegantie" ; "with all the grace"
 	next "van een trotse" ; "and elegance of a"
-	next "koningin." ; "proud queen"
+	next "koningin" ; "proud queen"
 	dex
 
 _PsyduckDexEntry::
@@ -535,7 +535,7 @@ _PsyduckDexEntry::
 
 	page "sche krachten, al" ; "powers, but it is"
 	next "is de vraag of dat" ; "not known if it"
-	next "bewust is." ; "intends to do so"
+	next "bewust is" ; "intends to do so"
 	dex
 
 _GolduckDexEntry::
@@ -545,7 +545,7 @@ _GolduckDexEntry::
 
 	page "Hiermee kunnen ze" ; "are used for swim-"
 	next "gracieus in meren" ; "ming gracefully"
-	next "zwemmen." ; "in lakes"
+	next "zwemmen" ; "in lakes"
 	dex
 
 _MankeyDexEntry::
@@ -555,7 +555,7 @@ _MankeyDexEntry::
 
 	page "boos en aarzelt" ; "easily and will"
 	next "niet om alles aan" ; "not hesitate to"
-	next "te vallen." ; "attack anything"
+	next "te vallen" ; "attack anything"
 	dex
 
 _PrimeapeDexEntry::
@@ -565,7 +565,7 @@ _PrimeapeDexEntry::
 
 	page "buurt is. Dit mo-" ; "around. To view"
 	next "ment aanschouwen" ; "this moment is"
-	next "is erg moeilijk." ; "very difficult"
+	next "is erg moeilijk" ; "very difficult"
 	dex
 
 _GrowlitheDexEntry::
@@ -575,7 +575,7 @@ _GrowlitheDexEntry::
 
 	page "blaft tegen alles" ; "bark fiercely at"
 	next "dat het territo-" ; "anything invading"
-	next "rium binnendringt." ; "its territory"
+	next "rium binnendringt" ; "its territory"
 	dex
 
 _ArcanineDexEntry::
@@ -585,7 +585,7 @@ _ArcanineDexEntry::
 
 	page "schoonheid tijdens" ; "charmed by its"
 	next "het rennen heeft" ; "grace and beauty"
-	next "al velen betoverd." ; "while running"
+	next "al velen betoverd" ; "while running"
 	dex
 
 _PoliwagDexEntry::
@@ -595,7 +595,7 @@ _PoliwagDexEntry::
 
 	page "gebied. Beter in" ; "area. It is more"
 	next "zwemmen dan in" ; "adept at swimming"
-	next "lopen." ; "than walking"
+	next "lopen" ; "than walking"
 	dex
 
 _PoliwhirlDexEntry::
@@ -605,7 +605,7 @@ _PoliwhirlDexEntry::
 
 	page "spiraal op de buik" ; "foe to sleep. It"
 	next "om de vijand in" ; "then makes its"
-	next "slaap te sussen." ; "escape"
+	next "slaap te sussen" ; "escape"
 	dex
 
 _PoliwrathDexEntry::
@@ -615,7 +615,7 @@ _PoliwrathDexEntry::
 
 	page "lichaam. Kan zelfs" ; "body. It can even"
 	next "zwemkampioenen" ; "overtake champion"
-	next "inhalen." ; "swimmers"
+	next "inhalen" ; "swimmers"
 	dex
 
 _AbraDexEntry::
@@ -625,7 +625,7 @@ _AbraDexEntry::
 
 	page "#MON zichzelf" ; "teleport itself to"
 	next "zelfs slapend in" ; "safety even as it"
-	next "veiligheid." ; "sleeps"
+	next "veiligheid" ; "sleeps"
 	dex
 
 _KadabraDexEntry::
@@ -635,7 +635,7 @@ _KadabraDexEntry::
 
 	page "Klokken gaan" ; "by. For example,"
 	next "bijvoorbeeld" ; "it makes clocks"
-	next "achteruitlopen." ; "run backwards"
+	next "achteruitlopen" ; "run backwards"
 	dex
 
 _AlakazamDexEntry::
@@ -645,7 +645,7 @@ _AlakazamDexEntry::
 
 	page "iets vergeet--" ; "what it learns--"
 	next "daarom is deze" ; "that's why this"
-	next "#MON zo slim." ; "#MON is smart"
+	next "#MON zo slim" ; "#MON is smart"
 	dex
 
 _MachopDexEntry::
@@ -655,7 +655,7 @@ _MachopDexEntry::
 
 	page "vele vechtsporten" ; "of many types of"
 	next "maakt MACHOP zeer" ; "martial arts makes"
-	next "taai." ; "it very tough"
+	next "taai" ; "it very tough"
 	dex
 
 _MachokeDexEntry::
@@ -665,7 +665,7 @@ _MachokeDexEntry::
 
 	page "#MON. Zonder" ; "Without it, this"
 	next "zou MACHOKE niet" ; "#MON would be"
-	next "te stoppen zijn." ; "unstoppable"
+	next "te stoppen zijn" ; "unstoppable"
 	dex
 
 _MachampDexEntry::
@@ -675,7 +675,7 @@ _MachampDexEntry::
 
 	page "deze #MON ge-" ; "arms, this #MON"
 	next "weldige stoten" ; "fires off awesome"
-	next "uitvoeren." ; "punches"
+	next "uitvoeren" ; "punches"
 	dex
 
 _BellsproutDexEntry::
@@ -685,7 +685,7 @@ _BellsproutDexEntry::
 
 	page "de stengels kleine" ; "insects with its"
 	next "insecten om te" ; "vines and devours"
-	next "verslinden." ; "them"
+	next "verslinden" ; "them"
 	dex
 
 _WeepinbellDexEntry::
@@ -695,7 +695,7 @@ _WeepinbellDexEntry::
 
 	page "opgeslokt en daar-" ; "hapless prey is"
 	next "na met een sterk" ; "melted inside by"
-	next "zuur opgelost." ; "strong acids"
+	next "zuur opgelost" ; "strong acids"
 	dex
 
 _VictreebelDexEntry::
@@ -705,7 +705,7 @@ _VictreebelDexEntry::
 
 	page "prooien worden in" ; "whole, the prey is"
 	next "een dag opgelost," ; "melted in a day,"
-	next "botten en al." ; "bones and all"
+	next "botten en al" ; "bones and all"
 	dex
 
 _TentacoolDexEntry::
@@ -715,7 +715,7 @@ _TentacoolDexEntry::
 
 	page "worden. Gooi ze" ; "on a beach. Toss"
 	next "terug in zee om ze" ; "it back into the"
-	next "te doen herleven." ; "sea to revive it"
+	next "te doen herleven" ; "sea to revive it"
 	dex
 
 _TentacruelDexEntry::
@@ -725,7 +725,7 @@ _TentacruelDexEntry::
 
 	page "zich om prooien en" ; "They wrap around"
 	next "verzwakken deze" ; "prey and weaken"
-	next "met vergif." ; "it with poison"
+	next "met vergif" ; "it with poison"
 	dex
 
 _GeodudeDexEntry::
@@ -735,7 +735,7 @@ _GeodudeDexEntry::
 
 	page "ongeluk op een" ; "If you step on"
 	next "GEODUDE stapt," ; "one by accident,"
-	next "wordt deze boos." ; "it gets angry"
+	next "wordt deze boos" ; "it gets angry"
 	dex
 
 _GravelerDexEntry::
@@ -745,7 +745,7 @@ _GravelerDexEntry::
 
 	page "zijn er om over-" ; "are just things to"
 	next "heen te rollen en" ; "roll straight"
-	next "niet te ontwijken." ; "over, not avoid"
+	next "niet te ontwijken" ; "over, not avoid"
 	dex
 
 _GolemDexEntry::
@@ -755,7 +755,7 @@ _GolemDexEntry::
 
 	page "De huid verhardt" ; "whitish. Its hide"
 	next "bij contact met" ; "hardens when it's"
-	next "lucht." ; "exposed to air"
+	next "lucht" ; "exposed to air"
 	dex
 
 _PonytaDexEntry::
@@ -765,7 +765,7 @@ _PonytaDexEntry::
 
 	page "poten absorberen" ; "sturdy legs absorb"
 	next "de impact van de" ; "the impact of a"
-	next "harde landing." ; "hard landing"
+	next "harde landing" ; "hard landing"
 	dex
 
 _RapidashDexEntry::
@@ -775,7 +775,7 @@ _RapidashDexEntry::
 
 	page "spot, dan" ; "itself, it will"
 	next "achtervolgt het op" ; "give chase at top"
-	next "topsnelheid." ; "speed"
+	next "topsnelheid" ; "speed"
 	dex
 
 _SlowpokeDexEntry::
@@ -785,7 +785,7 @@ _SlowpokeDexEntry::
 
 	page "rondhangen zonder" ; "to loll about"
 	next "zich zorgen te ma-" ; "without worrying"
-	next "ken over de tijd." ; "about the time"
+	next "ken over de tijd" ; "about the time"
 	dex
 
 _SlowbroDexEntry::
@@ -795,7 +795,7 @@ _SlowbroDexEntry::
 
 	page "van de staart los," ; "tail comes off,"
 	next "dan wordt SLOWBRO" ; "it becomes a"
-	next "weer een SLOWPOKE." ; "SLOWPOKE again"
+	next "weer een SLOWPOKE" ; "SLOWPOKE again"
 	dex
 
 _MagnemiteDexEntry::
@@ -805,7 +805,7 @@ _MagnemiteDexEntry::
 
 	page "Zweeft met sterke" ; "floats in air on"
 	next "elektromagnetische" ; "powerful electro-"
-	next "golven." ; "magnetic waves"
+	next "golven" ; "magnetic waves"
 	dex
 
 _MagnetonDexEntry::
@@ -815,7 +815,7 @@ _MagnetonDexEntry::
 
 	page "tuur binnen een" ; "perature by 3.6F"
 	next "kilometer met 2" ; "degrees within"
-	next "graden stijgen." ; "3,300 feet"
+	next "graden stijgen" ; "3,300 feet"
 	dex
 
 _FarfetchdDexEntry::
@@ -825,7 +825,7 @@ _FarfetchdDexEntry::
 
 	page "zelden gezien, dus" ; "so it's thought"
 	next "men denkt dat hun" ; "their numbers are"
-	next "nummers afnemen." ; "decreasing"
+	next "nummers afnemen" ; "decreasing"
 	dex
 
 _DoduoDexEntry::
@@ -835,7 +835,7 @@ _DoduoDexEntry::
 
 	page "#MON met hoge" ; "this #MON runs"
 	next "snelheid op goed" ; "at high speed on"
-	next "ontwikkelde poten." ; "developed legs"
+	next "ontwikkelde poten" ; "developed legs"
 	dex
 
 _DodrioDexEntry::
@@ -845,7 +845,7 @@ _DodrioDexEntry::
 
 	page "te vormen die met" ; "species. It runs"
 	next "bijna 60 km/h over" ; "close to 40 MPH"
-	next "prairies rent." ; "in prairies"
+	next "prairies rent" ; "in prairies"
 	dex
 
 _SeelDexEntry::
@@ -855,7 +855,7 @@ _SeelDexEntry::
 
 	page "een kil klimaat" ; "in a frigid cli-"
 	next "van zo rond de -10" ; "mate of around 14F"
-	next "graden celsius." ; "degrees"
+	next "graden celsius" ; "degrees"
 	dex
 
 _DewgongDexEntry::
@@ -865,7 +865,7 @@ _DewgongDexEntry::
 
 	page "door ijswater en" ; "intense cold, it"
 	next "is ook bij intense" ; "swims powerfully"
-	next "kou ongedeerd." ; "in icy waters"
+	next "kou ongedeerd" ; "in icy waters"
 	dex
 
 _GrimerDexEntry::
@@ -875,7 +875,7 @@ _GrimerDexEntry::
 
 	page "raken. Zelfs on-" ; "touch."
 	next "kruid groeit niet" ; "Even weeds won't"
-	next "in hun pad." ; "grow in its path"
+	next "in hun pad" ; "grow in its path"
 	dex
 
 _MukDexEntry::
@@ -885,7 +885,7 @@ _MukDexEntry::
 
 	page "eigen verval het" ; "degeneration, it"
 	next "reukvermogen" ; "lost its sense of"
-	next "kwijtgeraakt." ; "smell"
+	next "kwijtgeraakt" ; "smell"
 	dex
 
 _ShellderDexEntry::
@@ -895,7 +895,7 @@ _ShellderDexEntry::
 
 	page "open, dan wordt" ; "when it is open,"
 	next "het weke lichaam" ; "the tender body"
-	next "blootgesteld." ; "is exposed"
+	next "blootgesteld" ; "is exposed"
 	dex
 
 _CloysterDexEntry::
@@ -905,7 +905,7 @@ _CloysterDexEntry::
 
 	page "Ook worden er ste-" ; "shell. It also"
 	next "kels uit de schelp" ; "shoots spikes from"
-	next "geschoten." ; "the shell"
+	next "geschoten" ; "the shell"
 	dex
 
 _GastlyDexEntry::
@@ -915,7 +915,7 @@ _GastlyDexEntry::
 
 	page "#MON lijkt van" ; "no real shape as"
 	next "gas te zijn en" ; "it appears to be"
-	next "heeft geen vorm." ; "made of a gas"
+	next "heeft geen vorm" ; "made of a gas"
 	dex
 
 _HaunterDexEntry::
@@ -925,7 +925,7 @@ _HaunterDexEntry::
 
 	page "Hierdoor schudt" ; "shaking that won't"
 	next "het slachtoffer" ; "stop until the"
-	next "tot het overlijdt." ; "victim's demise"
+	next "tot het overlijdt" ; "victim's demise"
 	dex
 
 _GengarDexEntry::
@@ -935,7 +935,7 @@ _GengarDexEntry::
 
 	page "Misschien probeert" ; "It may be trying"
 	next "deze #MON je te" ; "to lay a curse"
-	next "vervloeken." ; "on you"
+	next "vervloeken" ; "on you"
 	dex
 
 _OnixDexEntry::
@@ -945,7 +945,7 @@ _OnixDexEntry::
 
 	page "gebruiken de ont-" ; "tunnels it leaves"
 	next "stane tunnels als" ; "are used as homes"
-	next "woonplaats." ; "by DIGLETTs"
+	next "woonplaats" ; "by DIGLETTs"
 	dex
 
 _DrowzeeDexEntry::
@@ -955,7 +955,7 @@ _DrowzeeDexEntry::
 
 	page "dromen hebben die" ; "show you dreams"
 	next "deze #MON ooit" ; "it has eaten in"
-	next "heeft opgegeten." ; "the past"
+	next "heeft opgegeten" ; "the past"
 	dex
 
 _HypnoDexEntry::
@@ -965,7 +965,7 @@ _HypnoDexEntry::
 
 	page "MON zal je met het" ; "to put you to"
 	next "pendulum in slaap" ; "sleep by using"
-	next "pogen te brengen." ; "its pendulum"
+	next "pogen te brengen" ; "its pendulum"
 	dex
 
 _KrabbyDexEntry::
@@ -975,7 +975,7 @@ _KrabbyDexEntry::
 
 	page "ken ze soms, maar" ; "break off during"
 	next "ze groeien daarna" ; "battle, but they"
-	next "snel weer terug." ; "grow back fast"
+	next "snel weer terug" ; "grow back fast"
 	dex
 
 _KinglerDexEntry::
@@ -985,7 +985,7 @@ _KinglerDexEntry::
 
 	page "De klauw is 10.000" ; "It has 10,000-HP"
 	next "PK sterk, maar ei-" ; "strength. However,"
-	next "genlijk te zwaar." ; "it is too heavy"
+	next "genlijk te zwaar" ; "it is too heavy"
 	dex
 
 _VoltorbDexEntry::
@@ -995,7 +995,7 @@ _VoltorbDexEntry::
 
 	page "fleert. Blaast" ; "will self-destruct"
 	next "zichzelf bij mini-" ; "with very little"
-	next "male prikkels op." ; "stimulus"
+	next "male prikkels op" ; "stimulus"
 	dex
 
 _ElectrodeDexEntry::
@@ -1005,7 +1005,7 @@ _ElectrodeDexEntry::
 
 	page "lichtste schok kan" ; "slightest shock"
 	next "een enorme explo-" ; "could trigger a"
-	next "sie ontketenen." ; "huge explosion"
+	next "sie ontketenen" ; "huge explosion"
 	dex
 
 _ExeggcuteDexEntry::
@@ -1015,7 +1015,7 @@ _ExeggcuteDexEntry::
 
 	page "zijn er zes nodig" ; "There must be 6"
 	next "voor het houden" ; "heads for it to"
-	next "van balans." ; "maintain balance"
+	next "van balans" ; "maintain balance"
 	dex
 
 _ExeggutorDexEntry::
@@ -1025,7 +1025,7 @@ _ExeggutorDexEntry::
 
 	page "drie hoofden denkt" ; "the 3 heads thinks"
 	next "aan wat het ook" ; "about whatever it"
-	next "maar leuk vindt." ; "likes"
+	next "maar leuk vindt" ; "likes"
 	dex
 
 _CuboneDexEntry::
@@ -1035,7 +1035,7 @@ _CuboneDexEntry::
 
 	page "huil als droevige" ; "echo inside the"
 	next "melodie doorheen" ; "skull and come out"
-	next "echoot." ; "as a sad melody"
+	next "echoot" ; "as a sad melody"
 	dex
 
 _MarowakDexEntry::
@@ -1045,7 +1045,7 @@ _MarowakDexEntry::
 
 	page "tenknots. Over de" ; "bone club. It has"
 	next "jaren is de ge-" ; "grown more vicious"
-	next "meenheid gegroeid." ; "over the ages"
+	next "meenheid gegroeid" ; "over the ages"
 	dex
 
 _HitmonleeDexEntry::
@@ -1055,7 +1055,7 @@ _HitmonleeDexEntry::
 
 	page "diamant en vernie-" ; "a diamond on im-"
 	next "tigt deze de te-" ; "pact and destroys"
-	next "genstander." ; "its enemy"
+	next "genstander" ; "its enemy"
 	dex
 
 _HitmonchanDexEntry::
@@ -1065,7 +1065,7 @@ _HitmonchanDexEntry::
 
 	page "muur slaan op de-" ; "through a concrete"
 	next "zelfde manier als" ; "wall in the same"
-	next "een boor zou doen." ; "way as a drill"
+	next "een boor zou doen" ; "way as a drill"
 	dex
 
 _LickitungDexEntry::
@@ -1075,7 +1075,7 @@ _LickitungDexEntry::
 
 	page "dan de voorpoten." ; "than its forelegs."
 	next "Verlamming volgt" ; "Its licks can"
-	next "op gelikt worden." ; "cause paralysis"
+	next "op gelikt worden" ; "cause paralysis"
 	dex
 
 _KoffingDexEntry::
@@ -1094,7 +1094,7 @@ _WeezingDexEntry::
 
 	page "gas in giftig af-" ; "gases that are"
 	next "val en vuilnis te" ; "contained in toxic"
-	next "absorberen." ; "waste and garbage"
+	next "absorberen" ; "waste and garbage"
 	dex
 
 _RhyhornDexEntry::
@@ -1104,7 +1104,7 @@ _RhyhornDexEntry::
 
 	page "Stopt pas met" ; "it won't stop"
 	next "rennen als het in" ; "running until it"
-	next "slaap valt." ; "falls asleep"
+	next "slaap valt" ; "falls asleep"
 	dex
 
 _RhydonDexEntry::
@@ -1114,7 +1114,7 @@ _RhydonDexEntry::
 
 	page "ligentie. De huid" ; "Its armor-like"
 	next "weerstaat zelfs" ; "hide even repels"
-	next "lava." ; "molten lava"
+	next "lava" ; "molten lava"
 	dex
 
 _ChanseyDexEntry::
@@ -1124,7 +1124,7 @@ _ChanseyDexEntry::
 
 	page "ren die gedeeld" ; "nutritious eggs"
 	next "worden zodra een" ; "if it sees an"
-	next "#MON gewond is." ; "injured #MON"
+	next "#MON gewond is" ; "injured #MON"
 	dex
 
 _TangelaDexEntry::
@@ -1134,7 +1134,7 @@ _TangelaDexEntry::
 
 	page "zegt dat de ranken" ; "vines. The vines"
 	next "nooit ophouden te" ; "are said to never"
-	next "groeien." ; "stop growing"
+	next "groeien" ; "stop growing"
 	dex
 
 _KangaskhanDexEntry::
@@ -1144,7 +1144,7 @@ _KangaskhanDexEntry::
 
 	page "niet van gevechten" ; "from any fight"
 	next "om het jong te be-" ; "to keep its young"
-	next "schermen." ; "protected"
+	next "schermen" ; "protected"
 	dex
 
 _HorseaDexEntry::
@@ -1154,7 +1154,7 @@ _HorseaDexEntry::
 
 	page "enthousiast water" ; "water or a special"
 	next "of een speciaal" ; "type of ink from"
-	next "soort inkt." ; "its mouth"
+	next "soort inkt" ; "its mouth"
 	dex
 
 _SeadraDexEntry::
@@ -1164,7 +1164,7 @@ _SeadraDexEntry::
 
 	page "weg te drijven. De" ; "its tail to coral"
 	next "achtervin aanra-" ; "to stay in place"
-	next "ken verdooft je." ; "while sleeping"
+	next "ken verdooft je" ; "while sleeping"
 	dex
 
 _GoldeenDexEntry::
@@ -1174,7 +1174,7 @@ _GoldeenDexEntry::
 
 	page "in grote groepen" ; "seen swimming up"
 	next "rivieren en water-" ; "rivers and falls"
-	next "vallen op." ; "in large groups"
+	next "vallen op" ; "in large groups"
 	dex
 
 _SeakingDexEntry::
@@ -1184,7 +1184,7 @@ _SeakingDexEntry::
 
 	page "stroom uit te ker-" ; "out boulders in a"
 	next "ven met de hoorn" ; "stream using the"
-	next "op zijn hoofd." ; "horn on its head"
+	next "op zijn hoofd" ; "horn on its head"
 	dex
 
 _StaryuDexEntry::
@@ -1194,7 +1194,7 @@ _StaryuDexEntry::
 
 	page "ne stukjes gehakte" ; "grow back fully"
 	next "STARMIE volledig" ; "even if it is"
-	next "teruggroeien." ; "chopped to bits"
+	next "teruggroeien" ; "chopped to bits"
 	dex
 
 _StarmieDexEntry::
@@ -1204,7 +1204,7 @@ _StarmieDexEntry::
 
 	page "ren oplichten" ; "is communicating"
 	next "denkt men dat het" ; "when it glows in"
-	next "communicatie is." ; "7 colors"
+	next "communicatie is" ; "7 colors"
 	dex
 
 _MrMimeDexEntry::
@@ -1214,7 +1214,7 @@ _MrMimeDexEntry::
 
 	page "geloven dat iets" ; "believe something"
 	next "bestaat dat er" ; "exists that"
-	next "eigenlijk niet is." ; "really doesn't"
+	next "eigenlijk niet is" ; "really doesn't"
 	dex
 
 _ScytherDexEntry::
@@ -1224,7 +1224,7 @@ _ScytherDexEntry::
 
 	page "pe armen. De bewe-" ; "scythes. The move-"
 	next "ging lijkt op die" ; "ment looks like"
-	next "van een ninja." ; "that of a ninja"
+	next "van een ninja" ; "that of a ninja"
 	dex
 
 _JynxDexEntry::
@@ -1234,7 +1234,7 @@ _JynxDexEntry::
 
 	page "dans. Tijdens het" ; "were dancing. It"
 	next "lopen schudt deze" ; "wiggles its hips"
-	next "#MON de heupen." ; "as it walks"
+	next "#MON de heupen" ; "as it walks"
 	dex
 
 _ElectabuzzDexEntry::
@@ -1244,7 +1244,7 @@ _ElectabuzzDexEntry::
 
 	page "#MON stroom" ; "this #MON has"
 	next "van een centrale" ; "eaten electricity"
-	next "heeft opgepeuzeld." ; "at a power plant"
+	next "heeft opgepeuzeld" ; "at a power plant"
 	dex
 
 _MagmarDexEntry::
@@ -1254,7 +1254,7 @@ _MagmarDexEntry::
 
 	page "in vlammen gehuld" ; "in flames, so it"
 	next "en ziet er uit als" ; "looks like a big"
-	next "grote vuurbal." ; "ball of fire"
+	next "grote vuurbal" ; "ball of fire"
 	dex
 
 _PinsirDexEntry::
@@ -1264,7 +1264,7 @@ _PinsirDexEntry::
 
 	page "verlamt PINSIR," ; "can't move if it's"
 	next "dus leven ze op" ; "cold, so it lives"
-	next "warme plekken." ; "in warm places"
+	next "warme plekken" ; "in warm places"
 	dex
 
 _TaurosDexEntry::
@@ -1274,7 +1274,7 @@ _TaurosDexEntry::
 
 	page "gen. Stopt pas met" ; "running, it won't"
 	next "rennen als iets" ; "stop until it hits"
-	next "geraakt wordt." ; "something"
+	next "geraakt wordt" ; "something"
 	dex
 
 _MagikarpDexEntry::
@@ -1284,7 +1284,7 @@ _MagikarpDexEntry::
 
 	page "zwemmend in zeeën," ; "swimming in seas,"
 	next "rivieren, meren en" ; "lakes, rivers and"
-	next "ondiepe plassen." ; "shallow puddles"
+	next "ondiepe plassen" ; "shallow puddles"
 	dex
 
 _GyaradosDexEntry::
@@ -1294,7 +1294,7 @@ _GyaradosDexEntry::
 
 	page "in het verleden" ; "Known for totally"
 	next "complete steden" ; "destroying cities"
-	next "vernietigd." ; "in ancient times"
+	next "vernietigd" ; "in ancient times"
 	dex
 
 _LaprasDexEntry::
@@ -1304,7 +1304,7 @@ _LaprasDexEntry::
 
 	page "Het kan mensen op" ; "ferry people"
 	next "de rug over zee" ; "across the sea on"
-	next "vervoeren." ; "its back"
+	next "vervoeren" ; "its back"
 	dex
 
 _DittoDexEntry::
@@ -1314,7 +1314,7 @@ _DittoDexEntry::
 
 	page "kopie van de te-" ; "an almost perfect"
 	next "stander zodra deze" ; "copy of its oppo-"
-	next "wordt gespot." ; "nent"
+	next "wordt gespot" ; "nent"
 	dex
 
 _EeveeDexEntry::
@@ -1324,7 +1324,7 @@ _EeveeDexEntry::
 
 	page "meerdere opties." ; "a variety of ways."
 	next "Er zijn slechts" ; "There are only a"
-	next "enkelen in leven." ; "few alive"
+	next "enkelen in leven" ; "few alive"
 	dex
 
 _VaporeonDexEntry::
@@ -1334,7 +1334,7 @@ _VaporeonDexEntry::
 
 	page "smelt deze #MON" ; "It will melt away"
 	next "weg om onzichtbaar" ; "and become invis-"
-	next "te worden." ; "ible in water"
+	next "te worden" ; "ible in water"
 	dex
 
 _JolteonDexEntry::
@@ -1344,7 +1344,7 @@ _JolteonDexEntry::
 
 	page "wordt. Iedere" ; "angry. Every time"
 	next "stemmingswisseling" ; "its mood changes,"
-	next "laadt energie op." ; "it charges power"
+	next "laadt energie op" ; "it charges power"
 	dex
 
 _FlareonDexEntry::
@@ -1354,7 +1354,7 @@ _FlareonDexEntry::
 
 	page "ademen vlammen van" ; "then blows out"
 	next "meer 1500 graden C" ; "fire that is over"
-	next "kan uitblazen." ; "3,000F degrees"
+	next "kan uitblazen" ; "3,000F degrees"
 	dex
 
 _PorygonDexEntry::
@@ -1364,7 +1364,7 @@ _PorygonDexEntry::
 
 	page "in kan vliegen." ; "space. None has"
 	next "Niet dat eentje" ; "managed the feat"
-	next "het al gelukt is." ; "yet, however"
+	next "het al gelukt is" ; "yet, however"
 	dex
 
 _OmanyteDexEntry::
@@ -1374,7 +1374,7 @@ _OmanyteDexEntry::
 
 	page "Zwemt door 10 ten-" ; "swims by cleverly"
 	next "takels snugger" ; "twisting its 10"
-	next "rond te draaien." ; "tentacles about"
+	next "rond te draaien" ; "tentacles about"
 	dex
 
 _OmastarDexEntry::
@@ -1384,7 +1384,7 @@ _OmastarDexEntry::
 
 	page "zwaar om vrij te" ; "for it to move"
 	next "bewegen, wat leid-" ; "freely, so it"
-	next "de tot uitsterven." ; "became extinct"
+	next "de tot uitsterven" ; "became extinct"
 	dex
 
 _KabutoDexEntry::
@@ -1394,7 +1394,7 @@ _KabutoDexEntry::
 
 	page "op de rug verstopt" ; "the eyes on its"
 	next "deze #MON zich" ; "back while hiding"
-	next "op de zeebodem." ; "on the sea floor"
+	next "op de zeebodem" ; "on the sea floor"
 	dex
 
 _KabutopsDexEntry::
@@ -1404,7 +1404,7 @@ _KabutopsDexEntry::
 
 	page "pe sikkels om hun" ; "sharp sickles and"
 	next "lichaamssappen op" ; "drinks the body"
-	next "te drinken." ; "fluids"
+	next "te drinken" ; "fluids"
 	dex
 
 _AerodactylDexEntry::
@@ -1414,7 +1414,7 @@ _AerodactylDexEntry::
 
 	page "maar met DNA uit" ; "was resurrected"
 	next "barnsteen weer tot" ; "using DNA taken"
-	next "leven is gewekt." ; "from amber"
+	next "leven is gewekt" ; "from amber"
 	dex
 
 _SnorlaxDexEntry::
@@ -1424,7 +1424,7 @@ _SnorlaxDexEntry::
 
 	page "is. Deze #MON" ; "little moldy. It"
 	next "heeft echter nooit" ; "never gets an"
-	next "maagklachten." ; "upset stomach"
+	next "maagklachten" ; "upset stomach"
 	dex
 
 _ArticunoDexEntry::
@@ -1434,7 +1434,7 @@ _ArticunoDexEntry::
 
 	page "winterlucht be-" ; "that is contained"
 	next "vriest om sneeuw" ; "in winter air and"
-	next "te maken." ; "makes it snow"
+	next "te maken" ; "makes it snow"
 	dex
 
 _ZapdosDexEntry::
@@ -1444,7 +1444,7 @@ _ZapdosDexEntry::
 
 	page "nen als de lucht" ; "when the sky turns"
 	next "donker wordt en de" ; "dark and lightning"
-	next "bliksem neerslaat." ; "showers down"
+	next "bliksem neerslaat" ; "showers down"
 	dex
 
 _MoltresDexEntry::
@@ -1454,7 +1454,7 @@ _MoltresDexEntry::
 
 	page "vleugels te klap-" ; "wings, even the"
 	next "peren de nachthe-" ; "night sky will"
-	next "mel rood kleurt." ; "turn red"
+	next "mel rood kleurt" ; "turn red"
 	dex
 
 _DratiniDexEntry::
@@ -1464,7 +1464,7 @@ _DratiniDexEntry::
 
 	page "cent bevestigd" ; "recently confirmed"
 	next "door een visser" ; "by a fisherman"
-	next "die er één ving." ; "who caught one"
+	next "die er één ving" ; "who caught one"
 	dex
 
 _DragonairDexEntry::
@@ -1474,7 +1474,7 @@ _DragonairDexEntry::
 
 	page "vreemd aura dat" ; "a strange aura"
 	next "de #MON er mys-" ; "that gave it a"
-	next "tiek deed uitzien." ; "mystical look"
+	next "tiek deed uitzien" ; "mystical look"
 	dex
 
 _DragoniteDexEntry::
@@ -1484,7 +1484,7 @@ _DragoniteDexEntry::
 
 	page "leeft en kan vlie-" ; "sea and that it"
 	next "gen. Dat is echter" ; "flies. However, it"
-	next "maar een gerucht." ; "is only a rumor"
+	next "maar een gerucht" ; "is only a rumor"
 	dex
 
 _MewtwoDexEntry::
@@ -1494,7 +1494,7 @@ _MewtwoDexEntry::
 
 	page "de grootte en aard" ; "and disposition"
 	next "van deze #MON" ; "are vastly dif-"
-	next "zeer verschillend." ; "ferent"
+	next "zeer verschillend" ; "ferent"
 	dex
 
 _MewDexEntry::
@@ -1504,5 +1504,5 @@ _MewDexEntry::
 
 	page "licate haren van" ; "#MON's short,"
 	next "deze #MON wor-" ; "fine, delicate"
-	next "den gezien." ; "hair can be seen"
+	next "den gezien" ; "hair can be seen"
 	dex

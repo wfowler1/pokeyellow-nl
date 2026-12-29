@@ -111,8 +111,8 @@ _Route21Fisher3BattleText::
 	done
 
 _Route21Fisher3EndBattleText::
-	text "Sorry! Dat meende" ; "Sorry!"
-	line "ik niet!" ; "I didn't mean it!"
+	text "Sorry! Dat" ; "Sorry!"
+	line "meende ik niet!" ; "I didn't mean it!"
 	prompt
 
 _Route21Fisher3AfterBattleText::

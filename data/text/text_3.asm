@@ -45,7 +45,7 @@ _PlayerMon1Text::
 
 _PlayerMon2Text::
 	text_ram wBattleMonNick
-	text "@" ; " @"
+	text " @" ; " @"
 	text_end
 
 _EnoughText::

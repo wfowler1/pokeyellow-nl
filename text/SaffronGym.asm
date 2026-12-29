@@ -107,8 +107,8 @@ _SaffronGymChanneler1BattleText::
 	done
 
 _SaffronGymChanneler1EndBattleText::
-	text "Niet goed" ; "Not"
-	line "genoeg!" ; "good enough!"
+	text "Niet" ; "Not"
+	line "goed genoeg!" ; "good enough!"
 	prompt
 
 _SaffronGymChanneler1AfterBattleText::
@@ -128,8 +128,8 @@ _SaffronGymYoungster1BattleText::
 	done
 
 _SaffronGymYoungster1EndBattleText::
-	text "Dit had ik niet" ; "I never"
-	line "voorspeld!" ; "foresaw this!"
+	text "Niet" ; "I never"
+	line "voorspeld dit!" ; "foresaw this!"
 	prompt
 
 _SaffronGymYoungster1AfterBattleText::
@@ -164,8 +164,8 @@ _SaffronGymYoungster2BattleText::
 	done
 
 _SaffronGymYoungster2EndBattleText::
-	text "Ik geloof" ; "I don't"
-	line "dit niet!" ; "believe this!"
+	text "Ik" ; "I don't"
+	line "geloof dit niet!" ; "believe this!"
 	prompt
 
 _SaffronGymYoungster2AfterBattleText::
@@ -181,8 +181,8 @@ _SaffronGymChanneler3BattleText::
 	done
 
 _SaffronGymChanneler3EndBattleText::
-	text "Ik heb toch" ; "I lost"
-	line "verloren!" ; "after all!"
+	text "Ik heb" ; "I lost"
+	line "toch verloren!" ; "after all!"
 	prompt
 
 _SaffronGymChanneler3AfterBattleText::
@@ -201,8 +201,8 @@ _SaffronGymYoungster3BattleText::
 	done
 
 _SaffronGymYoungster3EndBattleText::
-	text "Ik verloor mijn" ; "I lost"
-	line "concentratie!" ; "my concentration!"
+	text "Conc-" ; "I lost"
+	line "entratie kwijt!" ; "my concentration!"
 	prompt
 
 _SaffronGymYoungster3AfterBattleText::

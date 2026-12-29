@@ -4,8 +4,8 @@ _Route13CooltrainerM1BattleText::
 	done
 
 _Route13CooltrainerM1EndBattleText::
-	text "Mijn vogel-combi" ; "My"
-	line "heeft verloren?" ; "bird combo lost?"
+	text "Mijn" ; "My"
+	line "vogels verloren?" ; "bird combo lost?"
 	prompt
 
 _Route13CooltrainerM1AfterBattleText::
@@ -53,8 +53,8 @@ _Route13CooltrainerF3BattleText::
 	done
 
 _Route13CooltrainerF3EndBattleText::
-	text "Wow! Je hebt" ; "Wow!"
-	line "me ingemaakt!" ; "You totally won!"
+	text "Wow!" ; "Wow!"
+	line "Je maakte me in!" ; "You totally won!"
 	prompt
 
 _Route13CooltrainerF3AfterBattleText::
@@ -69,8 +69,8 @@ _Route13CooltrainerF4BattleText::
 	done
 
 _Route13CooltrainerF4EndBattleText::
-	text "Ik heb het" ; "Just"
-	line "verprutst!" ; "messed up!"
+	text "Ik" ; "Just"
+	line "verprutste het!" ; "messed up!"
 	prompt
 
 _Route13CooltrainerF4AfterBattleText::
@@ -85,8 +85,8 @@ _Route13CooltrainerM2BattleText::
 	done
 
 _Route13CooltrainerM2EndBattleText::
-	text "De wind is" ; "The"
-	line "gedraaid!" ; "wind turned!"
+	text "De" ; "The"
+	line "wind is gedraaid!" ; "wind turned!"
 	prompt
 
 _Route13CooltrainerM2AfterBattleText::
@@ -100,8 +100,8 @@ _Route13Beauty1BattleText::
 	done
 
 _Route13Beauty1EndBattleText::
-	text "Oh. Jij" ; "Oh!"
-	line "kleine bruut!" ; "You little brute!"
+	text "Oh." ; "Oh!"
+	line "Jij kleine bruut!" ; "You little brute!"
 	prompt
 
 _Route13Beauty1AfterBattleText::
@@ -116,8 +116,8 @@ _Route13Beauty2BattleText::
 	done
 
 _Route13Beauty2EndBattleText::
-	text "Is het nu al" ; "It's over"
-	line "voorbij?" ; "already?"
+	text "Is het" ; "It's over"
+	line "nu al voorbij?" ; "already?"
 	prompt
 
 _Route13Beauty2AfterBattleText::
@@ -133,8 +133,8 @@ _Route13BikerBattleText::
 	done
 
 _Route13BikerEndBattleText::
-	text "Verdikkie!" ; "Dang!"
-	line "De ketting eraf!" ; "Stripped gears!"
+	text "Bah!" ; "Dang!"
+	line "Ketting eraf!" ; "Stripped gears!"
 	prompt
 
 _Route13BikerAfterBattleText::
@@ -147,8 +147,8 @@ _Route13CooltrainerM3BattleText::
 	done
 
 _Route13CooltrainerM3EndBattleText::
-	text "Ik heb er geen" ; "Out"
-	line "kracht meer voor!" ; "of power!"
+	text "Geen" ; "Out"
+	line "kracht meer!" ; "of power!"
 	prompt
 
 _Route13CooltrainerM3AfterBattleText::

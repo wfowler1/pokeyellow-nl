@@ -13,7 +13,7 @@ _RocketHideoutJessieJamesText2::
 	done
 
 _RocketHideoutJessieJamesText3::
-	text "Zo'n vreselijke" ; "Such"
+	text "Zo'n grote" ; "Such"
 	line "sukkel!" ; "a dreadful twerp!"
 	prompt
 
@@ -58,7 +58,7 @@ _RocketHideoutB4FRocketBattleText::
 	done
 
 _RocketHideoutB4FRocketEndBattleText::
-	text "Nee!" ; "No!"
+	text "Ah, neeee!" ; "No!"
 	prompt
 
 _RocketHideoutB4FRocketAfterBattleText::

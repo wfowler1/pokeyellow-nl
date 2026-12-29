@@ -6,8 +6,8 @@ _RocketHideoutB2FRocketBattleText::
 	done
 
 _RocketHideoutB2FRocketEndBattleText::
-	text "Ik geef mij" ; "I"
-	line "over!" ; "surrender!"
+	text "Ik geef" ; "I"
+	line "mij over!" ; "surrender!"
 	prompt
 
 _RocketHideoutB2FRocketAfterBattleText::

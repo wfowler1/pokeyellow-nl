@@ -39,8 +39,8 @@ TwoOptionMenuStrings:
 
 .TradeCancelMenu:
 	db   "RUIL" ; "TRADE"
-	next "SLUITEN@" ; "CANCEL@"
+	next "STOP@" ; "CANCEL@"
 
 .HealCancelMenu:
 	db   "GENEES" ; "HEAL"
-	next "ANNULEER@" ; "CANCEL@"
+	next "STOP@" ; "CANCEL@"

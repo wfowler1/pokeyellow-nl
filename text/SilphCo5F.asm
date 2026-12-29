@@ -35,7 +35,7 @@ _SilphCo5FScientistBattleText::
 	done
 
 _SilphCo5FScientistEndBattleText::
-	text "Drommels!" ; "Dang!"
+	text "Bah!" ; "Dang!"
 	line "Verdraaid!" ; "Blast it!"
 	prompt
 

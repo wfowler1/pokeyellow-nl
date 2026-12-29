@@ -31,8 +31,8 @@ _PokemonTower6FChanneler2BattleText::
 	done
 
 _PokemonTower6FChanneler2EndBattleText::
-	text "Nu komt de aap" ; "Some-"
-	line "uit de mouw!" ; "thing fell out!"
+	text "De aap" ; "Some-"
+	line "komt uit de mouw!" ; "thing fell out!"
 	prompt
 
 _PokemonTower6FChanneler2AfterBattleText::

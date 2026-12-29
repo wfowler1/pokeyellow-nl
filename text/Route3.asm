@@ -14,8 +14,8 @@ _Route3Youngster1BattleText::
 	done
 
 _Route3Youngster1EndBattleText::
-	text "Je hebt me nu" ; "You"
-	line "alwéér verslagen!" ; "beat me again!"
+	text "Je" ; "You"
+	line "won alweer!" ; "beat me again!"
 	prompt
 
 _Route3Youngster1AfterBattleText::
@@ -32,8 +32,8 @@ _Route3Youngster2BattleText::
 	done
 
 _Route3Youngster2EndBattleText::
-	text "Ik geloof het" ; "I don't"
-	line "niet!" ; "believe it!"
+	text "Ik geloof" ; "I don't"
+	line "het niet!" ; "believe it!"
 	prompt
 
 _Route3Youngster2AfterBattleText::
@@ -49,8 +49,8 @@ _Route3CooltrainerF1BattleText::
 	done
 
 _Route3CooltrainerF1EndBattleText::
-	text "Jij bent echt zooo" ; "You're"
-	line "gemeen!" ; "mean!"
+	text "Jij bent" ; "You're"
+	line "echt zooo gemeen!" ; "mean!"
 	prompt
 
 _Route3CooltrainerF1AfterBattleText::
@@ -65,9 +65,9 @@ _Route3Youngster3BattleText::
 	done
 
 _Route3Youngster3EndBattleText::
-	text "Had ik maar nieuwe" ; "If I"
-	line "#MON! Dan had" ; "had new #MON,"
-	cont "ik vast gewonnen!" ; "I would've won!"
+	text "Met" ; "If I"
+	line "nieuwe #MON" ; "had new #MON,"
+	cont "had ik gewonnen!" ; "I would've won!"
 	prompt
 
 _Route3Youngster3AfterBattleText::
@@ -84,7 +84,8 @@ _Route3CooltrainerF2BattleText::
 	done
 
 _Route3CooltrainerF2EndBattleText::
-	text "Doe eens beleefd!" ; "Be nice!"
+	text "Doe eens" ; "Be nice!"
+	line "beleefd!"
 	prompt
 
 _Route3CooltrainerF2AfterBattleText::
@@ -99,8 +100,8 @@ _Route3Youngster4BattleText::
 	done
 
 _Route3Youngster4EndBattleText::
-	text "Verloren! Bah!" ; "Lost!"
-	line "Bah! Bah!" ; "Lost! Lost!"
+	text "Verloren!" ; "Lost!"
+	line "Bah! Bah! Bah!" ; "Lost! Lost!"
 	prompt
 
 _Route3Youngster4AfterBattleText::
@@ -115,8 +116,8 @@ _Route3Youngster5BattleText::
 	done
 
 _Route3Youngster5EndBattleText::
-	text "Ik zit met de" ; "Done"
-	line "gebakken peren!" ; "like dinner!"
+	text "Ik" ; "Done"
+	line "ben afgebakken!" ; "like dinner!"
 	prompt
 
 _Route3Youngster5AfterBattleText::
@@ -131,7 +132,8 @@ _Route3CooltrainerF3BattleText::
 	done
 
 _Route3CooltrainerF3EndBattleText::
-	text "Dat was het al?" ; "That's it?"
+	text "Dat was het" ; "That's it?"
+	line "al?"
 	prompt
 
 _Route3CooltrainerF3AfterBattleText::

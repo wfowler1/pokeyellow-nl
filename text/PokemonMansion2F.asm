@@ -5,8 +5,8 @@ _PokemonMansion2FSuperNerdBattleText::
 	done
 
 _PokemonMansion2FSuperNerdEndBattleText::
-	text "Oh nee! Mijn" ; "Oh no!"
-	line "tas met buit!" ; "My bag of loot!"
+	text "Oh nee!" ; "Oh no!"
+	line "M'n tas met buit!" ; "My bag of loot!"
 	prompt
 
 _PokemonMansion2FSuperNerdAfterBattleText::

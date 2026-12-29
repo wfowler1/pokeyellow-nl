@@ -5,8 +5,8 @@ _Route15CooltrainerF1BattleText::
 	done
 
 _Route15CooltrainerF1EndBattleText::
-	text "Niet goed" ; "Not"
-	line "genoeg!" ; "good enough!"
+	text "Niet" ; "Not"
+	line "goed genoeg!" ; "good enough!"
 	prompt
 
 _Route15CooltrainerF1AfterBattleText::
@@ -59,8 +59,8 @@ _Route15CooltrainerM2BattleText::
 	done
 
 _Route15CooltrainerM2EndBattleText::
-	text "Precies als" ; "Just"
-	line "ik dacht!" ; "as I thought!"
+	text "Net" ; "Just"
+	line "zo gedacht!" ; "as I thought!"
 	prompt
 
 _Route15CooltrainerM2AfterBattleText::
@@ -76,8 +76,8 @@ _Route15Beauty1BattleText::
 	done
 
 _Route15Beauty1EndBattleText::
-	text "Je zag er zo" ; "You looked"
-	line "schattig uit!" ; "so cute too!"
+	text "Je zag" ; "You looked"
+	line "er schattig uit!" ; "so cute too!"
 	prompt
 
 _Route15Beauty1AfterBattleText::
@@ -92,8 +92,8 @@ _Route15Beauty2BattleText::
 	done
 
 _Route15Beauty2EndBattleText::
-	text "Ik vroeg hier" ; "I didn't"
-	line "niet om!" ; "ask for this!"
+	text "Vroeg" ; "I didn't"
+	line "hier niet om!" ; "ask for this!"
 	prompt
 
 _Route15Beauty2AfterBattleText::
@@ -126,8 +126,8 @@ _Route15Biker2BattleText::
 	done
 
 _Route15Biker2EndBattleText::
-	text "Dat kan niet" ; "That"
-	line "waar zijn!" ; "can't be true!"
+	text "Dat kan" ; "That"
+	line "niet waar zijn!" ; "can't be true!"
 	prompt
 
 _Route15Biker2AfterBattleText::
@@ -141,8 +141,8 @@ _Route15CooltrainerF3BattleText::
 	done
 
 _Route15CooltrainerF3EndBattleText::
-	text "Ik zei" ; "I"
-	line "ruilen!" ; "said trade!"
+	text "Ik" ; "I"
+	line "zei ruilen!" ; "said trade!"
 	prompt
 
 _Route15CooltrainerF3AfterBattleText::
@@ -156,8 +156,8 @@ _Route15CooltrainerF4BattleText::
 	done
 
 _Route15CooltrainerF4EndBattleText::
-	text "Ik was te" ; "I was"
-	line "ongeduldig!" ; "too impatient!"
+	text "Ik" ; "I was"
+	line "was te haastig!" ; "too impatient!"
 	prompt
 
 _Route15CooltrainerF4AfterBattleText::

@@ -18,8 +18,8 @@ _PokemonMansionB1FScientistBattleText::
 	done
 
 _PokemonMansionB1FScientistEndBattleText::
-	text "Waar was dat" ; "What"
-	line "voor nodig?" ; "was that for?"
+	text "Waar was" ; "What"
+	line "dat voor nodig?" ; "was that for?"
 	prompt
 
 _PokemonMansionB1FScientistAfterBattleText::

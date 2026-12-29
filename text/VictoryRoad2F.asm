@@ -9,7 +9,8 @@ _VictoryRoad2FHikerBattleText::
 	done
 
 _VictoryRoad2FHikerEndBattleText::
-	text "Ai, ai!" ; "Aiyah!"
+	text "Ai," ; "Aiyah!"
+	line "ai!"
 	prompt
 
 _VictoryRoad2FHikerAfterBattleText::
@@ -25,8 +26,8 @@ _VictoryRoad2FSuperNerd1BattleText::
 	done
 
 _VictoryRoad2FSuperNerd1EndBattleText::
-	text "Je hebt" ; "You"
-	line "me!" ; "got me!"
+	text "Je" ; "You"
+	line "hebt me!" ; "got me!"
 	prompt
 
 _VictoryRoad2FSuperNerd1AfterBattleText::

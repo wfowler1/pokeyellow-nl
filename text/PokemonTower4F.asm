@@ -4,8 +4,8 @@ _PokemonTower4FChanneler1BattleText::
 	done
 
 _PokemonTower4FChanneler1EndBattleText::
-	text "Waar is die GEEST" ; "Where"
-	line "toch gebleven?" ; "is the GHOST?"
+	text "Waar is" ; "Where"
+	line "die GEEST toch?" ; "is the GHOST?"
 	prompt
 
 _PokemonTower4FChanneler1AfterBattleText::
@@ -19,7 +19,7 @@ _PokemonTower4FChanneler2BattleText::
 	done
 
 _PokemonTower4FChanneler2EndBattleText::
-	text "Warempel!" ; "What!"
+	text "Jemig!" ; "What!"
 	prompt
 
 _PokemonTower4FChanneler2AfterBattleText::

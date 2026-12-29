@@ -973,7 +973,7 @@ _TrainerAboutToUseText::
 
 _TrainerSentOutText::
 	text_ram wTrainerName
-	text " stuurde" ; " sent"
+	text " koos" ; " sent"
 	line "@" ; "out @"
 	text_ram wEnemyMonNick
 	text "!" ; "!"

@@ -19,7 +19,7 @@ _VermilionOldRodHouseFishingGuruTakeThisText::
 	para "<PLAYER> ontving" ; "<PLAYER> received"
 	line "een @" ; "an @"
 	text_ram wStringBuffer ; MaxLength MaxItemNameLength
-	text "!@"
+	text "!@" ; "!@"
 	text_end
 
 _VermilionOldRodHouseFishingGuruFishingIsAWayOfLifeText::
@@ -41,7 +41,7 @@ _VermilionOldRodHouseFishingGuruThatsSoDisappointingText::
 
 _VermilionOldRodHouseFishingGuruHowAreTheFishBitingText::
 	text "Hallo daar," ; "Hello there,"
-	line "<PLAYER>!"
+	line "<PLAYER>!" ; "<PLAYER>!"
 
 	para "Bijten de vissen" ; "How are the fish"
 	line "nog een beetje?" ; "biting?"

@@ -32,8 +32,8 @@ _SilphCo3FScientistBattleText::
 	done
 
 _SilphCo3FScientistEndBattleText::
-	text "Je had me echt" ; "You"
-	line "te pakken!" ; "really got me!"
+	text "Je had" ; "You"
+	line "me te pakken!" ; "really got me!"
 	prompt
 
 _SilphCo3FScientistAfterBattleText::
