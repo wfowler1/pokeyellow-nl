@@ -3,7 +3,7 @@ _ViridianForestYoungster1Text::
 	line "wat vrienden!" ; "some friends!"
 
 	para "Ze zoeken naar" ; "They're out for"
-	line "#MONgevechten!" ; "#MON fights!"
+	line "#MON-gevechten!" ; "#MON fights!"
 	done
 
 _ViridianForestYoungster2BattleText::
