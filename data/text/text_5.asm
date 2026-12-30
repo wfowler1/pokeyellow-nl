@@ -48,11 +48,11 @@ _MonsStatsRoseText::
 	text_end
 
 _GreatlyRoseText::
-	text "<SCROLL>steeg@" ; "<SCROLL>greatly@"
+	text "<SCROLL>flink@" ; "<SCROLL>greatly@"
 	text_end
 
 _RoseText::
-	text " flink!" ; " rose!"
+	text "omhoog!" ; " rose!"
 	prompt
 
 _MonsStatsFellText::
@@ -63,11 +63,11 @@ _MonsStatsFellText::
 	text_end
 
 _GreatlyFellText::
-	text "<SCROLL>daalde@" ; "<SCROLL>greatly@"
+	text "<SCROLL>flink@" ; "<SCROLL>greatly@"
 	text_end
 
 _FellText::
-	text " flink!" ; " fell!"
+	text "omlaag!" ; " fell!"
 	prompt
 
 _RanFromBattleText::

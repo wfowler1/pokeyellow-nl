@@ -6,7 +6,7 @@ _Route8SuperNerd1BattleText::
 
 _Route8SuperNerd1EndBattleText::
 	text "Auw!" ; "Ow!"
-	line "Meltdown!"
+	line "Meltdown!" ; "Meltdown!"
 	prompt
 
 _Route8SuperNerd1AfterBattleText::
